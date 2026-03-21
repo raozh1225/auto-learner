@@ -1,0 +1,1651 @@
+{
+  "topic": "技术栈选型",
+  "topic_id": "tech-stack-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.techpowerup.com/",
+      "title": "TechPowerUp",
+      "content": "Leading tech publication with fast news, thorough reviews and a strong community.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.techpowerup.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://os-system.com/blog/tech-stack-how-to-choose-and-not-to-make-a-mistake/",
+      "title": "How to Choose a Tech Stack for a Project in 4 Steps | OS-System",
+      "content": "23 Sept 2025 ... The skills and experience of your development team are a major factor in stack selection. Choosing a technology that aligns with your team's ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "os-system.com",
+        "/blog/tech-stack-how-to-choose-and-not-to-make-a-mistake/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2025/01/industries-in-the-intelligent-age-ai-tech-theme-davos-2025/",
+      "title": "'Industries in the Intelligent Age': AI, tech & more at Davos 2025",
+      "content": "Jan 20, 2025 · 'Industries in the Intelligent Age' is one of the key themes at the World Economic Forum's Annual Meeting 2025 in Davos. Here's what you need to know about AI, tech and the intelligent age.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2025/01/industries-in-the-intelligent-age-ai-tech-theme-davos-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@domaindrifter/how-to-choose-a-tech-stack-for-web-development-in-2026-2c3682087136",
+      "title": "How to Choose a Tech Stack for Web Development in 2026 - Medium",
+      "content": "Selecting the right one is a major task as it represents scalability, performance, development cost, and time to market for your product/website ...",
+      "publishedDate": "2026-01-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@domaindrifter/how-to-choose-a-tech-stack-for-web-development-in-2026-2c3682087136",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2026-01-20 00:00:00"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2025/12/the-top-frontier-tech-stories-from-2025/",
+      "title": "From quantum to climate: the frontier tech stories that defined 2025",
+      "content": "Dec 22, 2025 · Technological developments were a key topic in 2025. From quantum shifts to spatial computing advances, here are some of our must-read stories from the year.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2025/12/the-top-frontier-tech-stories-from-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://sumerge.com/choosing-the-right-tech-stack-a-guide-to-building-successful-software/",
+      "title": "Choosing the Right Tech Stack: A Guide to Building Successful ...",
+      "content": "By selecting the appropriate technologies, developers can optimize efficiency and ensure a seamless user experience. Moreover, a well-aligned ...",
+      "publishedDate": "2025-08-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "sumerge.com",
+        "/choosing-the-right-tech-stack-a-guide-to-building-successful-software/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-08-20 00:00:00"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2025/02/space-12-transformative-technologies/",
+      "title": "Space tech: Experts name the 12 transformative technologies reshaping ...",
+      "content": "Experts at Davos 2025 revealed space-based solar power and other emerging technologies that could revolutionize energy production, sustainability, and our ability to harness resources beyond our planet.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2025/02/space-12-transformative-technologies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.11132",
+      "title": "Rethinking Technology Stack Selection with AI Coding Proficiency",
+      "content": "14 Sept 2025 ... Abstract:Large language models (LLMs) are now an integral part of software development workflows and are reshaping the whole process.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "arxiv.org",
+        "/abs/2509.11132",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2025/12/7-ways-tech-sector-lead-nature-positive-transition/",
+      "title": "7 ways the tech sector can lead the nature-positive transition",
+      "content": "Dec 4, 2025 · The tech sector could unlock $800 billion by leading a nature-positive transition through sustainable water, energy, supply chains and policy innovation.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2025/12/7-ways-tech-sector-lead-nature-positive-transition/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://syncapptech.com/blog/tech-stack-selection-guide.html",
+      "title": "Tech Stack Selection Guide: Choose Technologies That Scale 2026",
+      "content": "The 5 Tech Stack Selection Criteria · 1. Scalability (Most Critical) · 2. Team Expertise · 3. Development Speed · 4. Long-Term Maintenance · 5. Cost.",
+      "publishedDate": "2026-02-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "syncapptech.com",
+        "/blog/tech-stack-selection-guide.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2026-02-07 00:00:00"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2026/01/race-for-tech-sovereignty-is-a-balancing-act/",
+      "title": "Here's why the race for tech sovereignty is a balancing act",
+      "content": "Jan 13, 2026 · Tech sovereignty has risen to the top of political and public agendas, yet the debate often lacks nuance. In a hyper-connected digital world, no nation is truly sovereign.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2026/01/race-for-tech-sovereignty-is-a-balancing-act/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.researchgate.net/publication/347766734_Technology_Stack_Selection_Model_for_Software_Design_of_Digital_Platforms",
+      "title": "(PDF) Technology Stack Selection Model for Software Design of ...",
+      "content": "The task of selecting a stack of technologies is formulated as the task of selecting elements from sets of possible solutions. This allows us to ...",
+      "publishedDate": "2021-02-04T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.researchgate.net",
+        "/publication/347766734_Technology_Stack_Selection_Model_for_Software_Design_of_Digital_Platforms",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2021-02-04 00:00:00"
+    },
+    {
+      "url": "https://www.weforum.org/videos/top-ten-tech-2025/",
+      "title": "Tech poised to change the world: Top Ten Emerging Technologies 2025",
+      "content": "For the 13th consecutive year, the World Economic Forum releases its report on the top ten technologies set to change the world for the better. These technologies will speed our efforts to tackle …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/videos/top-ten-tech-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://bix-tech.com/how-to-select-the-best-tech-stack-a-ctos-roadmap-to-sustainable-growth/",
+      "title": "How to Select the Best Tech Stack: A CTO's Roadmap to ... - BIX Tech",
+      "content": "Your initial technology stack forms the foundation for your entire software ecosystem. It influences everything from system performance and ...",
+      "publishedDate": "2025-06-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "bix-tech.com",
+        "/how-to-select-the-best-tech-stack-a-ctos-roadmap-to-sustainable-growth/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-06-23 00:00:00"
+    },
+    {
+      "url": "https://www.weforum.org/stories/2025/06/top-10-emerging-technologies-of-2025/",
+      "title": "These are the Top 10 Emerging Technologies of 2025",
+      "content": "Jun 24, 2025 · The World Economic Forum’s latest Top 10 Emerging Technologies report explores the tech on the cusp of making a massive impact on our lives.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.weforum.org",
+        "/stories/2025/06/top-10-emerging-technologies-of-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://testrigor.com/blog/how-to-choose-the-right-tech-stack-for-engineering/",
+      "title": "How to Choose the Right Tech Stack for Engineering? - testRigor",
+      "content": "In software development, selecting the right technology (or tech) stack is the most important decision that significantly impacts the project's ...",
+      "publishedDate": "2025-08-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "testrigor.com",
+        "/blog/how-to-choose-the-right-tech-stack-for-engineering/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-08-14 00:00:00"
+    },
+    {
+      "url": "https://www.techpowerup.com/download/visual-c-redistributable-runtime-package-all-in-one/",
+      "title": "Visual C++ Redistributable Runtimes All-in-One - TechPowerUp",
+      "content": "Dec 4, 2025 · This archive contains the latest version (December 2025) of all VCRedist Visual Studio C++ runtimes, installable with a single click by running the i",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.techpowerup.com",
+        "/download/visual-c-redistributable-runtime-package-all-in-one/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://kms-technology.com/blog/a-comprehensive-guide-to-build-the-right-tech-stack/",
+      "title": "Comprehensive Guide to Building the Right Tech Stack",
+      "content": "Then your development team should choose a tech stack that facilitates the introduction of new interactive features as well as user growth. Given that ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "kms-technology.com",
+        "/blog/a-comprehensive-guide-to-build-the-right-tech-stack/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.techpowerup.com/download/intel-graphics-drivers/",
+      "title": "Latest Intel Graphics Drivers 101.8531 Beta Download",
+      "content": "Feb 26, 2026 · This download provides the latest drivers for Intel Arc discrete GPUs and the Integrated Graphics (iGPU) in Processors like Core 100 and 200, C",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.techpowerup.com",
+        "/download/intel-graphics-drivers/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.diva-portal.org/smash/get/diva2:1681404/FULLTEXT01.pdf",
+      "title": "Technology stack selection - Diva-Portal.org",
+      "content": "This thesis was conducted to develop guidelines for organisations to use during the technology stack selection process by identifying the ...",
+      "publishedDate": "2022-06-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.diva-portal.org",
+        "/smash/get/diva2:1681404/FULLTEXT01.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2022-06-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/pin/1974981100280492200",
+      "title": "如何使用CC快速优化前端设计？ | 最简单的方法：使用 ...",
+      "content": "如何使用CC快速优化前端设计？ | 最简单的方法：使用官方本周提供的前端设计插件【frontend-design】。 1. frontend-design 是什么？ 是个 Agent Skill，能够生成独特的、生产级前端界面，避免通用的 AI …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/pin/1974981100280492200",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://roadmap.sh/frontend/frameworks",
+      "title": "Top 7 Frontend Frameworks to Use in 2026: Pro Advice",
+      "content": "While its community is smaller compared to React, Vue, or Angular, it's highly engaged and growing steadily. Svelte has fewer third-party libraries and tools, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "roadmap.sh",
+        "/frontend/frameworks",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://academy.hsoub.com/programming/general/%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9-frontend-web-development/",
+      "title": "تطوير الواجهة الأمامية لمواقع الويب ...",
+      "content": "Sep 17, 2023 · تطوير الواجهة الأمامية لمواقع الويب Frontend Web Development واجهة أمامية frontend تطوير الويب تعلم البرمجة بواسطة Ola Saleh 17 سبتمبر 2023 مشاركة متابعون 1",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/programming/general/%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9-frontend-web-development/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://2024.stateofjs.com/en-US/libraries/front-end-frameworks/",
+      "title": "Front-end Frameworks - State of JavaScript 2024",
+      "content": "While there are no substantial income differences based on which frontend frameworks respondents used at work, company size tells a different story. New ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "2024.stateofjs.com",
+        "/en-US/libraries/front-end-frameworks/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/23725-%D9%83%D9%8A%D9%81-%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84-frontend-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D8%9F/",
+      "title": "كيف أتعلم ال frontend من الصفر - أكاديمية حسوب",
+      "content": "Mar 26, 2023 · هناك العديد من المواقع والمصادر التي تقدم دورات تعليمية مجانية لتعلم الـ Frontend بمهارة وإحترافية، ومن أهم هذه المواقع: اليوتيوب : يوجد في اليوتيوب العديد من القنوات العربية التي تشرح مسار الـ Frontend بالكامل مثل قناة \"Elzero ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/23725-%D9%83%D9%8A%D9%81-%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84-frontend-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D8%9F/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks",
+      "title": "Comparison of JavaScript-based web frameworks - Wikipedia",
+      "content": "This is a comparison of web frameworks for front-end web development that are reliant on JavaScript code for their behavior.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Comparison_of_JavaScript-based_web_frameworks",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/494648754",
+      "title": "python中的frontend模块该怎样去安装？ - 知乎",
+      "content": "python中的frontend模块该怎样去安装？ 一直报这个错，ModuleNotFoundError: No module named 'frontend'，用了网上很多方法都不行（pip inst… 显示全部 关注者 5 被浏览",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/494648754",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://strapi.io/blog/comprehensive-review-of-top-javascript-frontend-frameworks",
+      "title": "JavaScript Frontend Frameworks Review - Strapi",
+      "content": "Inconsistent browser support: While JavaScript is compatible with most browsers, there are some differences in how different browser versions ...",
+      "publishedDate": "2026-02-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "strapi.io",
+        "/blog/comprehensive-review-of-top-javascript-frontend-frameworks",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2026-02-01 00:00:00"
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/27201-%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-backend-%D9%88-frontend/",
+      "title": "الفرق بين backend و frontend - تطوير الواجهات ...",
+      "content": "Feb 3, 2024 · ما هو الفرق بين Frontend & Backend؟ السلام عليكم هل كورس تطوير واجهات المستخدم هو خاص فقط ب Frontend صحيح؟ و frontend هي فقط المنظر الأمامي فقط صحيح؟",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/27201-%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-backend-%D9%88-frontend/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/sveltejs/comments/xtyziu/frameworks_comparison_website/",
+      "title": "Frameworks comparison website : r/sveltejs - Reddit",
+      "content": "hey guys you know this website where you can see code comparison of multiple javascript frameworks side by side... can you share the link?",
+      "publishedDate": "2022-10-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/sveltejs/comments/xtyziu/frameworks_comparison_website/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2022-10-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/402257257",
+      "title": "LemuHyperv Headless Frontend这个程序是啥，占了我40%的CPU ...",
+      "content": "LemuHyperv Headless Frontend这个程序是啥，占了我40%的CPU？",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/402257257",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/lissy93/i-built-an-app-in-every-frontend-framework-4a9g",
+      "title": "I built an app in every frontend framework - DEV Community",
+      "content": "A detailed comparison of performance, dev experience and viability of frontend web frameworks in 2026. Tagged with performance, webdev, ...",
+      "publishedDate": "2026-01-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/lissy93/i-built-an-app-in-every-frontend-framework-4a9g",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-01-05 00:00:00"
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/5412-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D9%83%D9%84%D9%85%D8%A9-front-end-%D9%81%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D9%8A%D8%A8%D8%9F/",
+      "title": "ماذا تعني كلمة Front-end في تطوير الويب؟",
+      "content": "Feb 5, 2016 · تعني كلمة Front-end أو الواجهة الأماميّة في مجال تطوير الويب مجموع العمليات التي تتم في جهة المُتصفح، إذ تتم العمليات في تطبيقات الويب على مرحلتين، مرحلة الخادوم التي تقوم بالتعامل مع قواعد البيانات بلغات برمجة مثل ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/5412-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D9%83%D9%84%D9%85%D8%A9-front-end-%D9%81%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D9%8A%D8%A8%D8%9F/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/blogs/top-front-end-frameworks/",
+      "title": "Top 10 Front-End Frameworks in 2025 - GeeksforGeeks",
+      "content": "A front-end development framework is a pre-written collection of standardized HTML, CSS, and JavaScript code that developers can use to ...",
+      "publishedDate": "2025-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/blogs/top-front-end-frameworks/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-23 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/590708259",
+      "title": "如何解决 Could not get lock /var/lib/dpkg/lock 问题？ - 知乎",
+      "content": "删除 lock-frontend 文件可能会再次导致“Could not get lock /var/lib/dpkg/lock”错误，因此，您将不得不继续删除相关锁定文件。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/590708259",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@drew.robi/frontend-framework-performance-comparison-382dbf20b9de",
+      "title": "Frontend Framework Performance Comparison | by Andrew Robinson",
+      "content": "I was disappointed to find limited benchmarks comparing frontend frameworks in scenarios that reflect real business applications — specifically, ...",
+      "publishedDate": "2025-12-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@drew.robi/frontend-framework-performance-comparison-382dbf20b9de",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-12-13 00:00:00"
+    },
+    {
+      "url": "https://academy.hsoub.com/learn/front-end-web-development/",
+      "title": "دورة تطوير واجهات المستخدم - أكاديمية ...",
+      "content": "ابدأ رحلتك في تعلم تطوير واجهات المستخدم Front end من الصفر وحتى الاحتراف، وابدأ عملك الحر بتطوير واجهات المواقع والمتاجر الإلكترونية فور انتهائك من الدورة",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/learn/front-end-web-development/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sitepoint.com/most-popular-frontend-frameworks-compared/",
+      "title": "The 5 Most Popular Front-end Frameworks Compared - SitePoint",
+      "content": "Key Takeaways · How Did I Measure Popularity? · How Are We Defining Front-end Framework? · 1. React · 2. Angular · 3. Vue.js · 4. Svelte · 5. Ember.js ...",
+      "publishedDate": "2024-11-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sitepoint.com",
+        "/most-popular-frontend-frameworks-compared/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-11-13 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/654185926",
+      "title": "一个dockerfile如何同时部署前后端应用？ - 知乎",
+      "content": "Dockerを使用してフロントエンドとバックエンドのアプリケーションを同時にデプロイする方法について解説します。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/654185926",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://smile.eu/en/publications-and-events/what-frontend-framework-fastest",
+      "title": "What frontend framework is the fastest ? | Smile",
+      "content": "In this article, our primary focus will be on comparing the performance of the following frameworks: Client Side Rendering (CSR): Server Side Rendering (SSR):",
+      "publishedDate": "2024-03-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "smile.eu",
+        "/en/publications-and-events/what-frontend-framework-fastest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-03-07 00:00:00"
+    },
+    {
+      "url": "https://ell.stackexchange.com/questions/117383/what-is-the-correct-term-back-end-back-end-or-backend",
+      "title": "What is the correct term \"back-end\", \"back end\" or \"backend\"?",
+      "content": "Jan 28, 2017 · The Ngram is misleading, as back end can refer to the literal back end of a town, or a house, or other things where you would not use backend. Pairing it with developer or software or …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ell.stackexchange.com",
+        "/questions/117383/what-is-the-correct-term-back-end-back-end-or-backend",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/developerbishwas/best-backend-frameworks-for-2025-a-developers-guide-to-making-the-right-choice-45i0",
+      "title": "Best Backend Frameworks for 2025: A Developer's Guide to Making ...",
+      "content": "The stakes for choosing the right backend framework have never been higher. With the explosion of AI-powered applications, real-time processing ...",
+      "publishedDate": "2025-02-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/developerbishwas/best-backend-frameworks-for-2025-a-developers-guide-to-making-the-right-choice-45i0",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-02-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/464289233",
+      "title": "更新了新版win10和新版edge浏览器为何频繁闪屏？ - 知乎",
+      "content": "方式一：推荐。 在edge地址栏输入 edge://flags/ 在上面搜索栏输入 Choose ANGLE 找到 Choose ANGLE graphics backend 根据自己的硬件，去选择， 老电脑，直接选择 D3D9， 新电脑，只推荐你 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/464289233",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@danieltaylor2120/emerging-backend-technologies-for-2025-the-future-of-backend-frameworks-8cf41561c882",
+      "title": "Emerging Backend Technologies for 2025: The Future of ... - Medium",
+      "content": "As backend development evolves in 2025, developers must adapt to emerging technologies and frameworks that offer greater flexibility, ...",
+      "publishedDate": "2025-02-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@danieltaylor2120/emerging-backend-technologies-for-2025-the-future-of-backend-frameworks-8cf41561c882",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-02-18 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1900530672952665568",
+      "title": "问一下大佬们pycharm安装Matplotlib后报这个错是什么意思 ...",
+      "content": "大概率是 matplotlib 与某些编辑器（如 PyCharm）或其自定义的后端（backend）之间不兼容时，尤其是用到了 PyCharm 自带的 backend_interagg.py 文件。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1900530672952665568",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://thinkpalm.com/blogs/how-to-choose-the-right-backend-framework-for-ai-powered-software-a-business-leaders-guide/",
+      "title": "How to Choose the Best Backend Frameworks in 2026 for AI ...",
+      "content": "Key Factors to Evaluate When Selecting a Backend Framework · Performance and scalability: · Security and Compliance · Developer Ecosystem and ...",
+      "publishedDate": "2025-12-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "thinkpalm.com",
+        "/blogs/how-to-choose-the-right-backend-framework-for-ai-powered-software-a-business-leaders-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-12-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/660651204",
+      "title": "有大佬知道，维多利亚3中出现Failed creating render backend",
+      "content": "维多利亚3游戏中遇到“Failed creating render backend”问题的解决方法讨论。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/660651204",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.coderio.com/blog/software-development/backend-frameworks-2025-modern-apps/",
+      "title": "Backend Frameworks 2025: The Powerhouses Behind Modern Apps",
+      "content": "A robust backend framework ensures that every app works smoothly. By 2025, these frameworks will be essential to software success.",
+      "publishedDate": "2025-06-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.coderio.com",
+        "/blog/software-development/backend-frameworks-2025-modern-apps/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-06-18 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/455552227",
+      "title": "请问pycharm运行程序出现Using tensorflow backend是怎么回事 ...",
+      "content": "请问pycharm运行程序出现Using tensorflow backend是怎么回事？ 在pycharm上跑程序，之前因为配置的问题出现了各种错误，后来都解决了。 但是现在一运行就显示Using tensorflow backend，百度 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/455552227",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://radixweb.com/blog/best-backend-frameworks",
+      "title": "10 Best Backend Frameworks in 2026 - Radixweb",
+      "content": "A backend framework is an ecosystem that helps speed up and automate the steps of the web development process. Explore the best backend ...",
+      "publishedDate": "2026-02-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "radixweb.com",
+        "/blog/best-backend-frameworks",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2026-02-23 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/633881436",
+      "title": "为什么pytorch lightning不使用GPU？ - 知乎",
+      "content": "或者在模型的开题添加 device = torch.device ('cuda' if torch.cuda.is_available () else 'cpu') model = Model ().to (device) 3、使用分布式训练时，需要确保每个进程都有自己的GPU。 可以通过设置 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/633881436",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.boundev.com/blog/best-backend-frameworks-comparison-guide",
+      "title": "Best Backend Frameworks: Node.js vs Django vs Spring Boot",
+      "content": "Choosing the wrong backend framework locks your team into a technology stack that doesn't match your product requirements.",
+      "publishedDate": "2026-03-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.boundev.com",
+        "/blog/best-backend-frameworks-comparison-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-03-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/628839188",
+      "title": "TBtools可以做kegg富集气泡图嘛？ - 知乎",
+      "content": "是的， TBtools 可以做 KEGG 富集气泡图。 您可以使用 TBtools 进行 KEGG Pathway 通路富集分析，首先打开对应功能，设置一个 KEGG 数据库文件，一般在 TBtools 中，叫做 .KEGG.BackEnd 文件， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/628839188",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.bnxt.ai/blog/what-are-the-top-10-backend-frameworks-to-explore-in-2025",
+      "title": "Top 10 Backend Frameworks in 2025 for Scalable Web Applications",
+      "content": "1 Sept 2025 ... From startups launching MVPs to enterprises managing complex digital platforms, the right backend framework plays a crucial role in ensuring ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.bnxt.ai",
+        "/blog/what-are-the-top-10-backend-frameworks-to-explore-in-2025",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/504605557",
+      "title": "Wayland和Xorg内部是不是调用/dev/fb0实现的？ - 知乎",
+      "content": "Wayland的话没太多精力去了解，印象里有人提到这个东西是和DRM关系比较近。 查了下Weston支持的常见backend有这些： drm-backend（DRM） fbdev-backend（你要的Frame Buffer） headless …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/504605557",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zibtek.com/blog/best-backend-languages-and-frameworks-for-web-projects-in-2025/",
+      "title": "Best Backend Languages and Frameworks for Web Projects in 2025",
+      "content": "It's a decision that affects performance, security, future scalability, hiring, and even your development costs. With so many backend developer ...",
+      "publishedDate": "2025-08-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zibtek.com",
+        "/blog/best-backend-languages-and-frameworks-for-web-projects-in-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-08-18 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/632056818",
+      "title": "DeepXDE? - 知乎",
+      "content": "deepxde介绍 DeepXDE是一个基于Python的深度学习库，专注于解决偏微分方程（PDE）、积分方程（IE）和以数据为中心的科学计算问题。它基于TensorFlow和PyTorch，提供了一个高度模块化和可 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/632056818",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/blogs/how-to-choose-the-right-backend-technology/",
+      "title": "How to Choose the Right Backend Technology? - GeeksforGeeks",
+      "content": "It comprises all the databases, authentication tools, application programming interfaces (APIs) and other server-side functionalities like ...",
+      "publishedDate": "2025-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/blogs/how-to-choose-the-right-backend-technology/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-07-23 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/662788775",
+      "title": "求助，Termux安装numpy库时故障? - 知乎",
+      "content": "求助，Termux安装numpy库时故障? [图片] 安装 [图片] [图片] 安装numpy时，前面半段一切顺利，后面显示 installing backend ,dependencies时报… 显示全部 关注者 3 被浏览",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/662788775",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.jellyfishtechnologies.com/top-backend-technologies/",
+      "title": "Top 15 Backend Technologies in 2026: A Comprehensive Overview",
+      "content": "A thriving developer community guarantees better support, comprehensive documentation, and continuous backend programming languages and framework improvement.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.jellyfishtechnologies.com",
+        "/top-backend-technologies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:35:37.107139"
+}

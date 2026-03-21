@@ -1,0 +1,1640 @@
+{
+  "topic": "压力测试与性能测试",
+  "topic_id": "testing-05",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.larousse.fr/dictionnaires/anglais-francais/load/592625",
+      "title": "Traduction : load - Dictionnaire anglais-français Larousse",
+      "content": "load - Traduction Anglais-Français : Retrouvez la traduction de load, mais également la conjugaison de load, sa prononciation, la traduction des expressions à partir de load : load, load, load, ....",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.larousse.fr",
+        "/dictionnaires/anglais-francais/load/592625",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/software-testing/software-testing-load-testing/",
+      "title": "Load Testing - Software Testing - GeeksforGeeks",
+      "content": "Load testing is a type of performance testing that checks how a system or application behaves under real-world user loads.",
+      "publishedDate": "2026-03-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/software-testing/software-testing-load-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2026-03-09 00:00:00"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/717137/50-ohm-vs-hiz-setting-on-function-generator",
+      "title": "load - 50 ohm vs HiZ setting on function generator? - Electrical ...",
+      "content": "Jun 22, 2024 · I got my first function generator today. The generator is a SDG1032X. It gives you the option to switch between 50 Ω output and HiZ (high impedance) output by long pressing the output …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/717137/50-ohm-vs-hiz-setting-on-function-generator",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.browserstack.com/guide/load-testing",
+      "title": "What is Load Testing: Process, Tools, & Best Practices - BrowserStack",
+      "content": "Load testing is a type of performance testing that evaluates how a system behaves when subjected to expected or peak user loads. It simulates multiple users ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.browserstack.com",
+        "/guide/load-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/15465/what-is-the-exact-meaning-of-load",
+      "title": "What is the exact meaning of Load?",
+      "content": "Load is the generic term for something in the circuit that will draw power. The characteristics of a \"Load\" can vary widely. It is normally the largest power draw and most components in the circuit are there to …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/15465/what-is-the-exact-meaning-of-load",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://grafana.com/load-testing/types-of-load-testing/",
+      "title": "Types of load testing | Grafana Labs",
+      "content": "How many types of load tests are there? · 1. Smoke test · 2. Average-load test · 3. Stress test · 4. Spike test · 5. Breakpoint test · 6. Soak test.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "grafana.com",
+        "/load-testing/types-of-load-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/91975/what-does-load-mean-and-what-are-the-different-types",
+      "title": "What does \"load\" mean and what are the different types?",
+      "content": "What are all the different types of \"load\" and what are the key important facts to know about each?",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/91975/what-does-load-mean-and-what-are-the-different-types",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://loadninja.com/load-testing/",
+      "title": "Load Testing Best Practices | LoadNinja",
+      "content": "Load Testing Best Practices · Create Realistic Scenarios. Think like a user would. · Test Early, Test Often. Whether your team is adopting an agile, devops, or ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "loadninja.com",
+        "/load-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://jingyan.baidu.com/article/86112f1362743e2736978747.html",
+      "title": "怎么用matlab函数load导入数据-百度经验",
+      "content": "May 16, 2016 · 实际上上面的方法使用了load命令 load (filename） 打开matlab，将当前工作空间指向相应的数据存放文件夹，然后在command window中输入load（filename）导入文件，这里 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jingyan.baidu.com",
+        "/article/86112f1362743e2736978747.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.tricentis.com/learn/load-testing",
+      "title": "Load testing guide: How to carry out testing - Tricentis",
+      "content": "A load test is a type of non-functional test that is a subset of a performance test. It's used to identify bottlenecks by simulating user queries from within ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tricentis.com",
+        "/learn/load-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/754884/why-does-load-placement-matter-for-transistors",
+      "title": "circuit design - Why does load placement matter for transistors ...",
+      "content": "Sep 3, 2025 · Conclusions Collector load If the input voltage is applied directly to the base-emitter junction of the transistor, it does not matter where in the output circuit the load is connected (whether …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/754884/why-does-load-placement-matter-for-transistors",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://cassolution.com/load-testing-and-stress-testing/",
+      "title": "Load Testing and Stress Testing - CASSolution",
+      "content": "Load testing is a type of performance testing that simulates real-world usage of a software application by generating a specified number of virtual users to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "cassolution.com",
+        "/load-testing-and-stress-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/744211/how-to-protect-relay-contact-when-use-inductive-load",
+      "title": "How to protect relay contact when use inductive load?",
+      "content": "Apr 18, 2025 · To protect the relay contacts from the inductive kickback from the solenoid switching off, add a diode like this: simulate this circuit – Schematic created using CircuitLab Unfortunately, this will …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/744211/how-to-protect-relay-contact-when-use-inductive-load",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.radview.com/glossary/load-testing/",
+      "title": "Advanced Guide to Load Testing - RadView Software",
+      "content": "Load testing measures the response of a system under an increased user volume in order to verify it can handle an expected traffic of users. To test your ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.radview.com",
+        "/glossary/load-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/713900/three-phase-to-single-phase-converter-to-power-a-single-phase-load-larger-than-o",
+      "title": "Three-phase to single-phase converter to power a single phase load ...",
+      "content": "May 21, 2024 · A honking three phase DC supply + a 3.4 kW single phase inverter. You are looking at a few thousand €. Try to find a different solution, limit the current to 10 A, use slow fuses or split your load.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/713900/three-phase-to-single-phase-converter-to-power-a-single-phase-load-larger-than-o",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://shiftasia.com/column/what-is-load-testing-overview-tools-best-practices/",
+      "title": "What is Load Testing? Overview, Tools & Best Practices - Shift Asia",
+      "content": "Load testing is an essential process to optimize system performance and improve scalability. Load testing is a vital technique that helps ...",
+      "publishedDate": "2024-11-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "shiftasia.com",
+        "/column/what-is-load-testing-overview-tools-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-11-13 00:00:00"
+    },
+    {
+      "url": "https://electronics.stackexchange.com/questions/761864/is-the-reason-of-low-load-inefficiency-of-large-power-supplies-that-they-are-for",
+      "title": "Is the reason of low-load inefficiency of large power supplies that ...",
+      "content": "Dec 7, 2025 · Another example of base load: many supplies have an inrush limiter element (usually an NTC resistor, sometimes a plain wirewound), and many have a bypass circuit to disable the element …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "electronics.stackexchange.com",
+        "/questions/761864/is-the-reason-of-low-load-inefficiency-of-large-power-supplies-that-they-are-for",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sap.com/documents/2016/09/eebe0170-877c-0010-82c7-eda71af511fa.html",
+      "title": "Planning High Volume Load Tests – A Methodology - SAP",
+      "content": "This document provides load test project teams with tips and best practices ... Planning High Volume Load Tests – A Methodology. In this document we ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sap.com",
+        "/documents/2016/09/eebe0170-877c-0010-82c7-eda71af511fa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://jingyan.baidu.com/article/9989c746c1b90bf648ecfeef.html",
+      "title": "Application load error S:0000065432解决方法-百度经验",
+      "content": "Jan 2, 2017 · 一:首先在游戏安装目录找到文件夹“_CommonRedist”,并打开。 二:找到文件夹“DirectX”并打开 三:找到“DXSETUP”应用程序,点击 运行安装完成后即可解决此问题。 附：DirectX，是由微软公司 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jingyan.baidu.com",
+        "/article/9989c746c1b90bf648ecfeef.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.dynatrace.com/resources/ebooks/javabook/load-testing-essential-not-difficult/",
+      "title": "Load Testing — Essential and Not Difficult! - Dynatrace",
+      "content": "Figure 3.15: Modern web load testing includes global end-user performance analysis and highlights the geographical regions as well as specific browsers, with ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.dynatrace.com",
+        "/resources/ebooks/javabook/load-testing-essential-not-difficult/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://scholar.google.com/",
+      "title": "Google Scholar",
+      "content": "Google Scholar provides a simple way to broadly search for scholarly literature. Search across a wide variety of disciplines and sources: articles, theses, books, abstracts and court opinions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "scholar.google.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://k6.io/",
+      "title": "Grafana k6: Load testing for engineering teams",
+      "content": "k6 is an open-source tool and cloud service that makes load testing easy for developers and QA engineers.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "k6.io",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://blog.naver.com/helloaisong/224060050777",
+      "title": "구글 스칼라 사용법 7단계 완전 정복 - 네이버 블로그",
+      "content": "구글 스칼라 사용법만 제대로 익히면 논문 검색 시간 절반 단축! 검색·인용·관리까지 7단계로 정리한 최신 실전 가이드입니다.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.naver.com",
+        "/helloaisong/224060050777",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://grafana.com/docs/k6/latest/",
+      "title": "Grafana k6 documentation",
+      "content": "Using k6, you can test the reliability and performance of your application and infrastructure. k6 helps engineering teams prevent errors and SLO breaches, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "grafana.com",
+        "/docs/k6/latest/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://gang-e.com/%ea%b5%ac%ea%b8%80%ec%8a%a4%ec%b9%bc%eb%9d%bc-%ec%82%ac%ec%9a%a9%eb%b2%95-%ec%a0%95%eb%a6%ac-%eb%85%bc%eb%ac%b8-%ea%b2%80%ec%83%89%eb%b6%80%ed%84%b0-%ec%9d%b8%ec%9a%a9-pdf-%ec%b0%be%eb%8a%94-%eb%b0%a9/",
+      "title": "구글스칼라 사용법 정리 – 논문 검색부터 인용, PDF 찾는 방법까지",
+      "content": "Apr 16, 2025 · 구글스칼라는 구글에서 제공하는 학술 논문 전문 검색 서비스다. 일반 구글과 달리 학술지, 논문, 특허, 학위논문 등 학문적인 자료만 선별해서 보여주는 플랫폼 이다. 특히 논문이나 리포트를 작성할 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "gang-e.com",
+        "/%ea%b5%ac%ea%b8%80%ec%8a%a4%ec%b9%bc%eb%9d%bc-%ec%82%ac%ec%9a%a9%eb%b2%95-%ec%a0%95%eb%a6%ac-%eb%85%bc%eb%ac%b8-%ea%b2%80%ec%83%89%eb%b6%80%ed%84%b0-%ec%9d%b8%ec%9a%a9-pdf-%ec%b0%be%eb%8a%94-%eb%b0%a9/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://k6.io/modern-load-testing-for-engineering-teams/",
+      "title": "Modern Load Testing for Engineering Teams - Grafana k6",
+      "content": "k6 provides a rich ecosystem to support various team workflows and multiple choices when creating tests. And you can create tests easily with a scripting ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "k6.io",
+        "/modern-load-testing-for-engineering-teams/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://authenticity-seoul.kr/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95-%EC%97%B0%EC%82%B0%EC%9E%90-%EC%A0%95%EB%A6%AC/",
+      "title": "구글 스칼라 사용방법, 연산자 정리 - 미르블로그",
+      "content": "6 days ago · 구글 스칼라에서는 사용자가 특정 주제나 키워드를 입력하여 관련된 자료를 검색하는 데 유용한 다양한 기능과 옵션 을 제공합니다. 사용방법은 간단합니다. 먼저 구글 스칼라 웹사이트에 접속하여 원하는 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "authenticity-seoul.kr",
+        "/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95-%EC%97%B0%EC%82%B0%EC%9E%90-%EC%A0%95%EB%A6%AC/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/grafana/k6",
+      "title": "grafana/k6: A modern load testing tool, using Go and JavaScript",
+      "content": "k6 is a modern load-testing tool, built on our years of experience in the performance and testing industries. It's built to be powerful, extensible, and full- ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/grafana/k6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://notavoid.tistory.com/613",
+      "title": "구글스칼라 완전 활용법: 논문 검색부터 인용 관리까지",
+      "content": "Sep 21, 2025 · 이 글에서는 구글스칼라 사용법 부터 Google Scholar 논문 검색 팁, 구글 스칼라 인용 만들기, Google Scholar 고급검색 방법까지 체계적으로 알아보겠습니다. 특히 논문 찾는 법 을 완벽히 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "notavoid.tistory.com",
+        "/613",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://k6.io/hybrid-performance-testing/",
+      "title": "Hybrid Performance Testing for Websites - Grafana k6",
+      "content": "End-to-end browser testing and load testing in the same k6 script. Use the same tool for frontend and backend performance testing.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "k6.io",
+        "/hybrid-performance-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://itreebook.com/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B8%B0%EB%8A%A5-%ED%95%9C%EA%B3%84-%EB%B0%8F-%ED%99%9C%EC%9A%A9-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C/",
+      "title": "구글 스칼라 사용법: 기능, 한계 및 활용 완벽 가이드",
+      "content": "Mar 10, 2026 · 구글 스칼라는 학술 자료를 검색할 수 있는 구글의 서비스로, 학술 논문, 학위 논문, 서적, 특허 등 다양한 종류의 자료를 제공합니다. 구글의 일반 검색과는 달리, 오로지 학술적인 콘텐츠에 중점을 두고 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "itreebook.com",
+        "/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%82%AC%EC%9A%A9%EB%B2%95-%EA%B8%B0%EB%8A%A5-%ED%95%9C%EA%B3%84-%EB%B0%8F-%ED%99%9C%EC%9A%A9-%EC%99%84%EB%B2%BD-%EA%B0%80%EC%9D%B4%EB%93%9C/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ghuo8m7AXEM",
+      "title": "How to do Performance Testing with k6 - YouTube",
+      "content": "... performance testing and how to do them using k6. Video Transcript: https://www.alexhyett.com/performance-testing/ Free Newsletter ...",
+      "publishedDate": "2023-10-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=ghuo8m7AXEM",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2023-10-06 00:00:00"
+    },
+    {
+      "url": "https://blog.kemongsa.co.kr/%ec%83%9d%ed%99%9c%ec%a0%95%eb%b3%b4/%ea%b5%ac%ea%b8%80-%ec%8a%a4%ec%b9%bc%eb%9d%bc%ec%9d%98-%ea%b8%b0%eb%8a%a5-%ed%95%9c%ea%b3%84-%ea%b7%b8%eb%a6%ac%ea%b3%a0-%ed%99%9c%ec%9a%a9%eb%b2%95-%ec%b4%9d%ec%a0%95%eb%a6%ac/",
+      "title": "구글 스칼라의 기능, 한계, 그리고 활용법 총정리",
+      "content": "Mar 17, 2025 · 구글 스칼라를 잘 활용하면 연구의 질을 높이고 효율성을 극대화할 수 있어요. 결론적으로, 구글 스칼라는 단순한 검색 엔진이 아니라 연구자의 중요한 동반자입니다. 사용자의 목적에 맞게 활용하면 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.kemongsa.co.kr",
+        "/%ec%83%9d%ed%99%9c%ec%a0%95%eb%b3%b4/%ea%b5%ac%ea%b8%80-%ec%8a%a4%ec%b9%bc%eb%9d%bc%ec%9d%98-%ea%b8%b0%eb%8a%a5-%ed%95%9c%ea%b3%84-%ea%b7%b8%eb%a6%ac%ea%b3%a0-%ed%99%9c%ec%9a%a9%eb%b2%95-%ec%b4%9d%ec%a0%95%eb%a6%ac/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/software-testing/performance-testing-with-k6/",
+      "title": "Performance testing with k6 - GeeksforGeeks",
+      "content": "k6 is an open-source load testing tool for testing the performance of APIs, microservices, and websites.",
+      "publishedDate": "2025-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/software-testing/performance-testing-with-k6/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-23 00:00:00"
+    },
+    {
+      "url": "https://stom100.com/entry/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EB%85%BC%EB%AC%B8-%EB%AC%B4%EB%A3%8C-%EA%B2%80%EC%83%89-%EC%95%B1-%EC%98%A4%EB%A5%98-%EC%8B%A0%EA%B3%A0-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95",
+      "title": "구글 스칼라 오류 해결 방법 총정리 | 논문 무료 검색 앱 오류 ...",
+      "content": "1 day ago · 논문을 찾을 때 가장 많이 사용하는 서비스 중 하나가 바로 구글 스칼라(Google Scholar)입니다. 대학생, 대학원생, 연구자뿐 아니라 일반 사용자들도 논문을 찾기 위해 많이 이용하는 서비스입니다.하지만 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stom100.com",
+        "/entry/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95-%EC%B4%9D%EC%A0%95%EB%A6%AC-%EB%85%BC%EB%AC%B8-%EB%AC%B4%EB%A3%8C-%EA%B2%80%EC%83%89-%EC%95%B1-%EC%98%A4%EB%A5%98-%EC%8B%A0%EA%B3%A0-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EB%B2%95",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://circleci.com/blog/api-performance-testing-with-k6/",
+      "title": "API performance testing with k6 - CircleCI",
+      "content": "In this tutorial, you will use k6 to do load testing on a simple API hosted on the Heroku platform. Then you will learn how to interpret the results obtained ...",
+      "publishedDate": "2025-01-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "circleci.com",
+        "/blog/api-performance-testing-with-k6/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-01-29 00:00:00"
+    },
+    {
+      "url": "https://bs-net.kr/%EB%9D%BC%EC%9D%B4%ED%94%84/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%ED%99%9C%EC%9A%A9%EB%B2%95-%EA%B2%80%EC%83%89-%ED%8C%81%EA%B3%BC-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EA%B8%B0%EB%8A%A5-10%EA%B0%80%EC%A7%80/",
+      "title": "구글 스칼라 활용법: 검색 팁과 유용한 기능 10가지 - 비스넷",
+      "content": "구글 스칼라는 종합적인 학술정보 검색 플랫폼입니다. 사용자들은 쉽고 빠르게 다양한 분야의 학술자료에 접근할 수 있습니다. 하지만 구글 스칼라는 단순히 논문을 검색하는 것을 넘어서, 주제별 연구 경향을 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "bs-net.kr",
+        "/%EB%9D%BC%EC%9D%B4%ED%94%84/%EA%B5%AC%EA%B8%80-%EC%8A%A4%EC%B9%BC%EB%9D%BC-%ED%99%9C%EC%9A%A9%EB%B2%95-%EA%B2%80%EC%83%89-%ED%8C%81%EA%B3%BC-%EC%9C%A0%EC%9A%A9%ED%95%9C-%EA%B8%B0%EB%8A%A5-10%EA%B0%80%EC%A7%80/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://k6.io/open-source/",
+      "title": "Open-source load testing tool for developers | k6 OSS",
+      "content": "k6 Open Source · Easy to use APIs and CLI · Write tests in Javascript · Automated testing · High-performance tool · Multiple choices for storage · Beyond load testing.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "k6.io",
+        "/open-source/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.google.com/",
+      "title": "Google",
+      "content": "방문 중인 사이트에서 설명을 제공하지 않습니다.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/K6_(software)",
+      "title": "K6 (software) - Wikipedia",
+      "content": "K6 is an open-source load testing tool developed by Grafana Labs. ... It is designed to help developers and engineers test the performance and reliability of ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/K6_(software)",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/617500533",
+      "title": "什么是JMeter，为什么要用它呢？ - 知乎",
+      "content": "JMeter接口测试自学是完全可以学好的。JMeter作为一款开源的、纯Java编写的负载测试和性能测试工具，其设计初衷就是为了加载功能测试和测量性能。由于其易于使用且功能强大，许多测试人员选择自 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/617500533",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.browserstack.com/guide/stress-testing-using-jmeter",
+      "title": "JMeter Stress Testing: A Tutorial - BrowserStack",
+      "content": "Learn how to run stress tests using JMeter, analyze the test results, and understand the best practices and required JMeter components.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.browserstack.com",
+        "/guide/stress-testing-using-jmeter",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/column/p/26729512",
+      "title": "JMeter介绍 - 知乎",
+      "content": "JMeter是什么? Apache JMeter 最初由Apache软件基金会的 Stefano Mazzocchi 开发，是用来负载功能测试和性能测试的纯Java开源软件。您可以使用JMeter对web应用或各种各样服务的性能进行分析和度 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/column/p/26729512",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jmeter.apache.org/",
+      "title": "Apache JMeter - Apache JMeter™",
+      "content": "Apache JMeter may be used to test performance both on static and dynamic resources, Web dynamic applications. It can be used to simulate a heavy load on a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jmeter.apache.org",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/573898085",
+      "title": "Jmeter 做压力测试运行一段时间后就卡死了怎么办 ...",
+      "content": "Dec 22, 2022 · 12. JMeter 版本 更新 JMeter：确保使用的是最新版本的 JMeter，因为新版本通常包含性能改进和 bug 修复。 13. 社区和支持 查阅官方文档：JMeter 的官方文档提供了很多有用的技巧和最 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/573898085",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.blazemeter.com/blog/jmeter-stress-testing",
+      "title": "JMeter Stress Testing with BlazeMeter: A Tutorial",
+      "content": "Stress Testing is a type of software testing that evaluates how the software responds under extreme conditions. It verifies how robust a system ...",
+      "publishedDate": "2021-04-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.blazemeter.com",
+        "/blog/jmeter-stress-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2021-04-05 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/661403212",
+      "title": "jmeter连接mysql数据库运行后为什么报这个错？ - 知乎",
+      "content": "当然，我来详细解释一下在使用JMeter连接MySQL数据库时，可能会导致报错的原因以及如何解决这些问题。 一、前言 JMeter是一个非常流行的开源性能测试工具，广泛用于模拟负载、测试性能以及进 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/661403212",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://apifox.com/apiskills/jmeter-stress-test/",
+      "title": "JMeter 压力测试入门指南 - Apifox",
+      "content": "软件测试中：压力测试（Stress Test），也称为强度测试、负载测试。压力测试是模拟实际应用的软硬件环境及用户使用过程的系统负荷，长时间或超大负荷地运行测试软件，来测试 ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "apifox.com",
+        "/apiskills/jmeter-stress-test/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/425790175",
+      "title": "Jmeter多线程并发测试时 ，怎么传入唯一性的参数值 ...",
+      "content": "Oct 15, 2020 · JMeter 提供了 __Random 和 __RandomString 函数，可以生成随机数或随机字符串。 你可以将这些随机值用于生成唯一的参数值。 示例： 生成随机整数： Jmeter深色版本 $ {__Random …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/425790175",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@kaushikeva0026/apache-jmeter-stress-performance-testing-50e4be70dfdf",
+      "title": "Apache JMeter: Stress & Performance Testing | by Eva Kaushik",
+      "content": "Apache JMeter is an open-source load testing tool designed for analyzing and measuring the performance of various services, with a focus on web applications.",
+      "publishedDate": "2024-06-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@kaushikeva0026/apache-jmeter-stress-performance-testing-50e4be70dfdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-06-26 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/column/p/111512316",
+      "title": "【接口测试】JMeter中各组件执行顺序详解 - 知乎",
+      "content": "JMeter是我们测试人员使用越来越多的一种测试工具。本文就详细说明一下在JMeter的一个项目内，各个模块和组件的执行顺序是怎么样的。 执行顺序JMeter常用的各个组件的执行顺序是： 配置原件前置 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/column/p/111512316",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=O61k_Wz0gW0",
+      "title": "Stress Testing Using JMeter | Software Testing Training | Edureka",
+      "content": "Performance Testing Using JMeter: https://www.edureka.co/jmeter-training-performance-testing ** This Edureka video on \"Stress Testing using ...",
+      "publishedDate": "2019-04-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=O61k_Wz0gW0",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2019-04-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/573935310",
+      "title": "jmeter 如何实现多个请求并行执行？ - 知乎",
+      "content": "JMeter 将在同一时间点并行发送这些请求。 4. 使用多个线程组 (Multiple Thread Groups) 如果你需要模拟不同类型的用户或不同的行为模式，可以创建多个线程组。 每个线程组可以独立配置线程数 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/573935310",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jmeter.apache.org/usermanual/jmeter_distributed_testing_step_by_step.html",
+      "title": "Apache JMeter Distributed Testing Step-by-step",
+      "content": "25.2 Step-by-Step¶ · On the worker nodes, go to jmeter/bin directory and execute jmeter-server. · On controller node acting as the console, open windows explorer ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jmeter.apache.org",
+        "/usermanual/jmeter_distributed_testing_step_by_step.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/547878795",
+      "title": "jmeter压力测试怎么用一个用户去模拟1000个并发? - 知乎",
+      "content": "通过JMeter压力测试，使用一个用户模拟1000个并发的方法，解决手中只有一个账号的情况下进行高并发测试的问题。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/547878795",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.csdn.net/qq_73332379/article/details/154189247",
+      "title": "如何使用Jmeter进行压力测试？ 原创 - CSDN博客",
+      "content": "文章浏览阅读370次，点赞3次，收藏10次。压力测试软件测试中：压力测试（Stress Test），也称为强度测试、负载测试。压力测试是模拟实际应用的软硬件环境及 ...",
+      "publishedDate": "2025-10-31T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.csdn.net",
+        "/qq_73332379/article/details/154189247",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-10-31 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/334690563",
+      "title": "为什么jmeter请求后没有cookie返回，返回信息显示no ...",
+      "content": "4. 浏览器会话与JMeter会话不同 原因：有时人们会混淆浏览器会话和JMeter会话。 如果你在浏览器中登录了一个网站，并尝试用JMeter进行同样的操作，但没有获取到必要的认证Cookie，那是因为这两个 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/334690563",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/softwaretesting/comments/1jkxi8j/stress_testing_using_jmeter/",
+      "title": "Stress testing using Jmeter : r/softwaretesting - Reddit",
+      "content": "To my knowledge, the objective of a stress test is to force the system to break and produce errors, then see if the system manages to recover by ...",
+      "publishedDate": "2025-03-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/softwaretesting/comments/1jkxi8j/stress_testing_using_jmeter/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-03-27 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/573946350",
+      "title": "接口工具 postman 与 jmeter 之间如何选择？ - 知乎",
+      "content": "Postman适合快速调试和测试单个接口，但是性能测试能力有限； JMeter针对单接口性能测试强大，但是不能作为接口管理工具来使用 其实用一款软件实现两个软件的功能，比如我们公司使用到的开源免 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/573946350",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.astralweb.com.tw/jmeter-website-stress-testing-tutorial/",
+      "title": "JMeter-網頁壓力測試教學- Astral Web 歐斯瑞有限公司",
+      "content": "上次我們說到JMeter的安裝，這次來說說網頁壓力測試。一起來看看吧！ JMeter壓力測試主要是指定頁面裡在時間內有多少人進入頁面。",
+      "publishedDate": "2021-11-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.astralweb.com.tw",
+        "/jmeter-website-stress-testing-tutorial/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2021-11-30 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:28.163732"
+}

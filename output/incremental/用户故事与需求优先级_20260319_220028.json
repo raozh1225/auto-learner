@@ -1,0 +1,846 @@
+{
+  "topic": "用户故事与需求优先级",
+  "topic_id": "product-planning-08",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://zhidao.baidu.com/question/559744708026455884.html",
+      "title": "USER的意思是什么？ - 百度知道",
+      "content": "USER的意思是：用户，使用者;吸毒 成瘾 者。互联网中的“USER”的意思是：用户 USER 读法 英 [ˈju:zə (r)] 美 [ˈjuzɚ] 短语： 1、user demand 用户需求 2、user group 用户组，用户集团 3、user account 用 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/559744708026455884.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/314752840.html",
+      "title": "电脑中的User是什么意思 - 百度知道",
+      "content": "电脑种的User是“用户”的意思。 在计算机中，User是普通用户使用的帐户，级别与权限在“Administrator”和“Guest”之间。 即是这个帐户没有修改系统设置和进行安装程序的权限，但拥有创建 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/314752840.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/2278915130017456068.html",
+      "title": "电脑中的User是什么意思 - 百度知道",
+      "content": "Sep 8, 2024 · 在电脑中，User指的是用户账户，它是为普通用户设计的，其权限和级别通常介于系统管理员（Administrator）和来宾账户（Guest）之间。 User账户允许用户创建和修改文档、程序等内 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/2278915130017456068.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1379820914369546099.html",
+      "title": "怎样将C盘的【用户】文件夹改为【user】？_百度知道",
+      "content": "Dec 20, 2024 · C盘根目录下的【用户】文件夹实际上是【users】文件夹，如果你在资源管理器中打开它，会看到地址栏显示的是【c:\\用户】。但实际上，这个文件夹名为【users】。出现这种情况的原因 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1379820914369546099.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1895608820748771828.html",
+      "title": "user ticket invalid 无法添加好友_百度知道",
+      "content": "Jan 21, 2025 · user ticket invalid 无法添加好友“User ticket invalid 无法添加好友” 这个错误通常意味着你的用户凭证无效，导致你无法添加好友。这个问题可能有几个原因：账号问题：你的账号可能出现了 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1895608820748771828.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/572507939.html",
+      "title": "C:\\users这个文件夹在哪_百度知道",
+      "content": "1、users 文件夹 在有些版本的系统里不能直接找到，因为有时是以中文名字出现的。先打开“计算机”。 2、再双击C盘盘符。 3、在C盘 根目录 里有个“用户”文件夹，这就是users文件夹。 4、打开它后， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/572507939.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/earth/?hl=en",
+      "title": "Google Earth Help",
+      "content": "Official Google Earth Help Center where you can find tips and tutorials on using Google Earth and other answers to frequently asked questions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/earth/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/chrome/?hl=en",
+      "title": "Google Chrome Help",
+      "content": "Get help from the Chrome community Google Chrome Forum Share suggestions, ask questions, and connect with other users and top contributors in the Google Chrome help forum.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/android/answer/2865483?hl=en",
+      "title": "Delete, switch, or add users - Android Help - Google Help",
+      "content": "A user who isn't the device owner is the profile type for someone who may use your device a lot, like a family member. All users have their own spaces on the device for personal, custom Home screens, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/android/answer/2865483",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/12253918?hl=en",
+      "title": "[GA4] Understand user metrics - Analytics Help - Google Help",
+      "content": "Google Analytics offers a few user metrics that provide different ways of understanding how many people visit your website or app. Differences at a glance The following core user metrics are used to …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/12253918",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Moscow",
+      "title": "Moscow - Wikipedia",
+      "content": "Other big ice hockey clubs from Moscow are HC Dynamo Moscow, which was the second most titled team in the Soviet Union, and HC Spartak Moscow. The most titled Soviet, Russian, and one of the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Moscow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.britannica.com/place/Moscow",
+      "title": "Moscow | History, Geography, Population, & Map | Britannica",
+      "content": "Mar 10, 2026 · Moscow, city, capital of Russia since the late 13th century. It is not only the political center of Russia but also the country’s most populous city and its industrial, cultural, scientific, and …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.britannica.com",
+        "/place/Moscow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.tripadvisor.com/Attractions-g298484-Activities-Moscow_Central_Russia.html",
+      "title": "THE 15 BEST Things to Do in Moscow (2026) - Tripadvisor",
+      "content": "Some travelers suggested exploring the Moscow Metro system, which is noted for its ornate design and efficient service. A self-guided tour of the Metro's most beautiful stations is considered a worthwhile …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tripadvisor.com",
+        "/Attractions-g298484-Activities-Moscow_Central_Russia.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://travelertopia.com/destinations/europe-en-en/russia/top-30-places-to-visit-in-moscow/",
+      "title": "Top 30 Places to Visit in Moscow | Travelertopia",
+      "content": "Mar 16, 2025 · History, art, and architecture come together in perfect harmony in Moscow, creating an enchanting atmosphere at every corner. The grandeur of Red Square…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "travelertopia.com",
+        "/destinations/europe-en-en/russia/top-30-places-to-visit-in-moscow/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.holidify.com/places/moscow/sightseeing-and-things-to-do.html",
+      "title": "30 Best Things to do in Moscow Russia 2026 | Holidify",
+      "content": "See most popular tourist places to visit in Moscow, top things to do, shopping and nightlife in Moscow, find entry timings, fees about various attractions in Moscow, Russia",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.holidify.com",
+        "/places/moscow/sightseeing-and-things-to-do.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikivoyage.org/wiki/Moscow",
+      "title": "Moscow – Travel guide at Wikivoyage",
+      "content": "Moscow is the second most populous city in Europe, after Istanbul, and has the most populous metropolitan area in Europe, with some 21 million residents, comprising roughly one-seventh of the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikivoyage.org",
+        "/wiki/Moscow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.nationalgeographic.com/travel/destination/moscow",
+      "title": "Moscow Travel Guide - National Geographic",
+      "content": "Its Cold War history and massive size might give it an intimidating image, but at its core Moscow is every bit the European city offering wealth of history and culture coupled with modernity and...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nationalgeographic.com",
+        "/travel/destination/moscow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.mos.ru/en/",
+      "title": "The official portal of the Moscow Mayor and Moscow Government",
+      "content": "Tourist tips, city news, interesting events and historical facts, large projects - all about life in Moscow is on one portal.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.mos.ru",
+        "/en/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://foodandtravelutsav.com/must-visit-attractions-moscow/",
+      "title": "Top 20 Must-Visit Attractions in Moscow, Russia: Your Complete Guide",
+      "content": "Nov 29, 2024 · “Moscow is a city brimming with history, culture, and must-visit landmarks. Beyond the well-known sites, this guide takes you through some lesser-explored yet equally captivating attractions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "foodandtravelutsav.com",
+        "/must-visit-attractions-moscow/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://wikitravel.org/en/Moscow",
+      "title": "Moscow - Wikitravel",
+      "content": "Oct 2, 2025 · Moscow has several world-class theatres (Bolshoi, Maly, Moscow Art Theatre, to name a few), and it is definitely worth planning a visit to one of them, although it is neither easy, nor cheap.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "wikitravel.org",
+        "/en/Moscow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/22989667",
+      "title": "知乎 - 有问题，就会有答案",
+      "content": "1. 卡诺模型简介. 卡诺模型（KANO模型）是对用户需求分类和优先排序的有用工具，以分析用户需求对用户满意的影响为基础 ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22989667",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/368744509",
+      "title": "产品需求分析神器：KANO模型分析法（实战案例讲解）",
+      "content": "KANO 模型是东京理工大学教授狩野纪昭发明的对用户需求分类和优先排序的有用工具，以分析用户需求对用户满意的影响为基础，体现了产品性能和用户满意之间的非线性关系。 1、了解需求属性分类 通 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/368744509",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/topic/20659533/intro",
+      "title": "kano模型 - 知乎",
+      "content": "kano模型一般指KANO 模型。KANO 模型是东京理工大学教授狩野纪昭 (Noriaki Kano)发明的对用户需求分类和优先排序的有用工具，以分析用户需求对用户满意的影响为基础，体现了产品性能和用户满意 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/topic/20659533/intro",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/24913222",
+      "title": "如何评价魏德圣的《kano》？ - 知乎",
+      "content": "所以《KANO》在嘉义的封街首映活动吸引超过6万人参加以及获得的奖项和巨大的票房成功的转淚点就在于此。 二、《KANO》所反映的球魂以及热血归判 台湾人对棒球和《KANO》的热情，海外观众恐 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/24913222",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/22989667/answers/updated",
+      "title": "什么是卡诺KANO模型？ - 知乎",
+      "content": "Kano 模型解释 Kano 模型的历史和起源 Kano 模型由 Noriaki Kano 在 1980 年代开发，旨在提高产品开发和客户满意度。 此模型可帮助企业根据产品功能对客户满意度的影响来识别产品功能并确定其优 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22989667/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/496768367",
+      "title": "真的有产品经理用卡诺（KANO）模型来做需求分类和优先级评估吗？",
+      "content": "三、kano模型怎么操作？ 主要步骤： 1.根据想要探索的问题，设计问卷，让用户对于想要探索的产品功能或服务进行正向和反向评价 （注意问卷设置中关于功能的解释要容易理解，不然问卷是无效 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/496768367",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/23185464",
+      "title": "对于魏德圣的新片《KANO》 大家是怎么看的？ - 知乎",
+      "content": "首先，对于大部分中国大陆观众来说，KANO是历史片，但对于大部分台湾观众来说，KANO是体育片，而是题材是棒球这个绝对的台湾国民体育运动，台湾唯一有职业联赛的运动。 这两种不同的视角 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/23185464",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/market/pub/120332228/manuscript/1543195782626594817",
+      "title": "知乎盐选 | 9.5 KANO 模型",
+      "content": "9.5 KANO 模型 KANO 模型由东京理工大学的质量管理教授狩野纪昭博士于 1984 年提出。他在研究提升用户满意度和忠诚度因素的时候创建了这个模型。KANO 模型是对用户需求分类和需求优先级排序的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/market/pub/120332228/manuscript/1543195782626594817",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/599621550",
+      "title": "请问一下，如何用QFD模型来分析KANO模型得到的调查数据？",
+      "content": "客户需求来源于KANO调查问卷,产品特性根据KANO分类结果确定,并在QFD模型中标注相关KANO类型。 4. 确定每个客户需求的重要性。 根据KANO调查数据,确定每个客户需求的满意度与重要度,在QFD模型 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/599621550",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/277816366",
+      "title": "kano模型的局限性？ - 知乎",
+      "content": "May 19, 2018 · 严格的说，该模型不是一个测量 顾客满意 度的模型，而是对顾客需求或者说对 绩效指标 的分类，通常在满意度评价工作前期作为辅助研究模型， KANO模型 的目的是通过对顾客的不同需 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/277816366",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.xstory-fr.com/lire-histoire,feminisation,36025.html",
+      "title": "Histoire érotique de travestis - Ma féminisation (1) - XStory",
+      "content": "— Tu as raison. De ce jour, je ne portais plus que des culottes de femme sous mes vêtements. A partir de là, son rapport avec moi a changé. Je venais d’accepter sa décision et elle n’allait plus s’arrêter. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.xstory-fr.com",
+        "/lire-histoire,feminisation,36025.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    }
+  ],
+  "total_articles": 31,
+  "saved_at": "2026-03-19T22:00:28.890527"
+}

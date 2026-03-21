@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "description": "来源权威性权重配置",
+  
+  "domains": {
+    "high_authority": {
+      "wikipedia.org": 0.95,
+      "wikimedia.org": 0.9,
+      "w3.org": 0.95,
+      "ietf.org": 0.95,
+      "iso.org": 0.95,
+      "ieee.org": 0.95,
+      "acm.org": 0.95,
+      "nist.gov": 0.95,
+      "owasp.org": 0.95,
+      "rfc-editor.org": 0.95,
+      "github.com": 0.85
+    },
+    
+    "medium_authority": {
+      "medium.com": 0.65,
+      "dev.to": 0.65,
+      "stackoverflow.com": 0.7,
+      "reddit.com": 0.55,
+      "zhihu.com": 0.6,
+      "juejin.cn": 0.6,
+      "aliyun.com": 0.65,
+      "tencent.com": 0.7,
+      "36kr.com": 0.55,
+      "huxiu.com": 0.55
+    },
+    
+    "enterprise_official": {
+      "aws.amazon.com": 0.9,
+      "azure.microsoft.com": 0.9,
+      "cloud.google.com": 0.9,
+      "docs.microsoft.com": 0.9,
+      "spring.io": 0.9,
+      "reactjs.org": 0.9,
+      "vuejs.org": 0.9,
+      "angular.io": 0.9,
+      "typescriptlang.org": 0.9,
+      "nodejs.org": 0.85,
+      "python.org": 0.85,
+      "golang.org": 0.85,
+      "kubernetes.io": 0.9,
+      "docker.com": 0.85
+    },
+    
+    "low_authority": {
+      "blog": 0.4,
+      "个人部落格": 0.35,
+      "csdn.net": 0.45,
+      "cnblogs.com": 0.45,
+      "imooc.com": 0.4,
+      "imooc.com": 0.4,
+      "bilibili.com": 0.5
+    }
+  },
+  
+  "fallback_weights": {
+    "default": 0.5,
+    ".io_domain": 0.7,
+    ".com_cn": 0.55,
+    ".com": 0.55,
+    ".org": 0.7,
+    ".gov": 0.8,
+    ".edu": 0.85
+  },
+  
+  "quality_indicators": {
+    "official_doc": 0.2,
+    "has_author": 0.1,
+    "has_date": 0.05,
+    "has_citations": 0.1,
+    "has_code_examples": 0.1
+  }
+}

@@ -1,0 +1,819 @@
+{
+  "topic": "产品路线图制定",
+  "topic_id": "product-planning-05",
+  "is_full": true,
+  "articles": [
+    {
+      "url": "https://zhidao.baidu.com/question/478848838.html",
+      "title": "produce、product和production的区别_百度知道",
+      "content": "product,produce和production的区别在于指代用法，意思，词性不同。 一、指代用法不同 produce 主要指农产品； product 主要指工业产品，也可指农产品； production 通常不表示具体的产品，它主要指 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/478848838.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/?hl=en",
+      "title": "Google Help",
+      "content": "If you're having trouble accessing a Google product, there's a chance we're currently experiencing a temporary problem. You can check for outages and downtime on the Google Workspace Status …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/89344985.html",
+      "title": "commodity, goods, product的区别_百度知道",
+      "content": "3. product一般指工业产品，也可泛指各种各样的产品。 They touted their new product around. 他们四处兜售他们的新产品。 4. merchandise正式用词，指商业上销售或商家拥有货物的总称。 We delivered …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/89344985.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1713606454881475060.html",
+      "title": "product翻译成中文 - 百度知道",
+      "content": "Product翻译成中文的意思是产品, 结果, 乘积。 1、变换形式： 复数： products。 第三人称单数： produces。 现在分词： producing。 过去式： produced。 过去分词： produced。 现在进行 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1713606454881475060.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1938232828979212147.html",
+      "title": "苹果手机后面这个PRODUCT什么意思_百度知道",
+      "content": "Jun 6, 2025 · 苹果手机后面这个PRODUCT什么意思苹果手机后面的&rdquo;PRODUCT&rdquo;是一个慈善标签，表示这款手机是PRODUCT RED与苹果合作的特别版。以下是关于该标签的详细解释：慈 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1938232828979212147.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/430077666813550772.html",
+      "title": "苹果手机背后的苹果标志product是什么意思?_百度知道",
+      "content": "product red为一个慈善机构，发起人是U2的Bono，它经常与国际知名品牌合作，为此版本的商品都会打上这样的一个logo。 一般是红色版iphone，后面有PRODUCT，该款手机是和国外慈善组织合。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/430077666813550772.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/product-documentation/?hl=en",
+      "title": "Help",
+      "content": "Official Help Center where you can find tips and tutorials on using and other answers to frequently asked questions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/product-documentation/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/230367274.html",
+      "title": "英语中有几个表示商品的，goods,commodity,product,merchandise ...",
+      "content": "Feb 27, 2011 · goods,commodity,product,merchandise,wares这些名词都可表示“商品，货物”之意。 但是products是产品，goods是物品，commodity是日用品，merchandise是货物 详细点就是：goods一般 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/230367274.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/mail/community?hl=en",
+      "title": "Gmail Community",
+      "content": "Want to become a Product Expert? About the Community Community Overview Content Policy Not what you're looking for? Try posting to the public help community",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/mail/community",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/320643689",
+      "title": "半导体公司PE（Product)，AE，FAE的职业发展前景那个更 ...",
+      "content": "半导体公司PE（Product)，AE，FAE的职业发展前景那个更好呢？ 题主海外硕，目前收到了海外半导体公司的PE和国内半导体公司FAE的offer。 两地薪资和生活成本相差不大。 从职业发展的角度说，PE …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/320643689",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://stackoverflow.com/questions/79905870/backend-roadmap-with-python",
+      "title": "Backend Roadmap with python - Stack Overflow",
+      "content": "Mar 12, 2026 · I'm currently with minimal knowledge of python. I'm aspiring to become a heavy backend engineer using python language for the start, please I need a precise advice on how to start. And …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/79905870/backend-roadmap-with-python",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/527620020",
+      "title": "如何看待智源、清华等单位论文 A Roadmap for Big Model 中大量段落 …",
+      "content": "Apr 12, 2022 · 关于“A Roadmap for Big Model”综述报告问题的致歉信 今天我们从互联网上获悉，智源研究院在预印本网站arXiv发布的综述报告“A Roadmap for Big Model”（大模型路线图）涉嫌抄袭。对 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/527620020",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://stackoverflow.com/questions/79873127/what-is-the-recommended-learning-roadmap-for-hyperledger-fabric-in-2026",
+      "title": "blockchain - What is the recommended learning roadmap for …",
+      "content": "Jan 21, 2026 · I am looking for a clear and practical learning roadmap for Hyperledger Fabric. I already understand basic blockchain concepts (blocks, transactions, consensus), but I want to move into …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/79873127/what-is-the-recommended-learning-roadmap-for-hyperledger-fabric-in-2026",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jingyan.baidu.com/article/c35dbcb0ad2b808917fcbc41.html",
+      "title": "使用excel 制作roadmap - 百度经验",
+      "content": "Aug 6, 2018 · roadmap即路线图，按通常的理解，就是把一系列的事件按时间顺序排列在一个时间坐标轴上，是一种类似于时间轴的图表。下面具体介绍如何使用wps软件实现roadmap路线图图表，以一个 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jingyan.baidu.com",
+        "/article/c35dbcb0ad2b808917fcbc41.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/501195627",
+      "title": "请问构建车道级语义地图的算法有开源的吗，比如roadslam，roadmap …",
+      "content": "Nov 24, 2021 · 请问构建车道级语义地图的算法有开源的吗，比如roadslam，roadmap、avp-slam等？ 老师给拟定了这个课题方向，查了一下论文倒是有不少，有车道线分割做逆透视变换跟SLAM想结合 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/501195627",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jingyan.baidu.com/article/95c9d20d0e19e2ec4e7561f1.html",
+      "title": "ppt 怎样画roadmap-百度经验",
+      "content": "Sep 26, 2018 · roadmap又被称为产品线路图，是指一个产品从概念产生到最终生成之间经历的步骤规划线路情况，由于PPT的限制，小编建议通过EXCEL来完成后，直接复制到PPT中。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jingyan.baidu.com",
+        "/article/95c9d20d0e19e2ec4e7561f1.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/49575191",
+      "title": "国内有没有好用的产品路线图（roadmap）工具？类似 …",
+      "content": "了解您的团队如何利用 Jira Software 路线图中的新功能来提高其工作的可见性、更准确地计划并更有信心地报告进度。 当项目计划不可避免地发生变化时，团队需要在不影响大局的情况下迅速调整方 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/49575191",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/619776821",
+      "title": "显卡自带的录屏功能怎么使用？ - 知乎",
+      "content": "Aug 29, 2023 · 以英伟达显卡为例说明 英伟达显卡的录屏功能通常是通过其称为\"GeForce Experience\"的软件来实现的。以下是使用GeForce Experience录屏功能的基本步骤： 1. 确保你的显卡驱动已经安 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/619776821",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://stackoverflow.com/questions/4154374/whats-the-best-way-to-generate-a-nice-looking-roadmap",
+      "title": "What's the best way to generate a (nice looking) roadmap?",
+      "content": "Dec 2, 2010 · But that's not enough when it comes to present the roadmap to some powerpoint accustomed decision makers. Do you know of any techniques to generate (nice looking) development …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/4154374/whats-the-best-way-to-generate-a-nice-looking-roadmap",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://stackoverflow.com/questions/78216788/how-to-build-roadmap-ui-using-a-dotted-line",
+      "title": "How to build RoadMap UI using a dotted line - Stack Overflow",
+      "content": "Mar 25, 2024 · How to build RoadMap UI using a dotted line Asked 1 year, 11 months ago Modified 1 year, 11 months ago Viewed 648 times",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/78216788/how-to-build-roadmap-ui-using-a-dotted-line",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://forum.kerbalspaceprogram.com/topic/217396-112x-ztheme-v121-a-dark-theme-for-ksp-2025-07-26/",
+      "title": "[1.12.x] ZTheme v1.2.1 - A dark theme for KSP (2025-07-26)",
+      "content": "May 27, 2023 · A modern dark theme for KSP based on HUDReplacer's own example theme.Also check out for a dark retro look!(it's zed-theme)(navball not included, see below)# Dependencies # Download …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "forum.kerbalspaceprogram.com",
+        "/topic/217396-112x-ztheme-v121-a-dark-theme-for-ksp-2025-07-26/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://forum.kerbalspaceprogram.com/topic/217396-112x-ztheme-v121-a-dark-theme-for-ksp-2025-07-26/page/4/",
+      "title": "[1.12.x] ZTheme v1.2.1 - A dark theme for KSP (2025-07-26)",
+      "content": "May 27, 2023 · It appears the textures are directly loaded from the files, without passing through loaded KSP files. Will look at class GUI_DevPartsButton -> Inherits from GUI_TopRightButton -> loads …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "forum.kerbalspaceprogram.com",
+        "/topic/217396-112x-ztheme-v121-a-dark-theme-for-ksp-2025-07-26/page/4/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/381645136",
+      "title": "theme and rheme怎么区分？ - 知乎",
+      "content": "简单来说，句首的部分称为theme（主位），而剩余部分则称为rheme（述位）。 看两个例子。 The rain came down. Down came the rain. 很明显上面两个句子意思一样，但是前后调转了顺序。 在第一句 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/381645136",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/22450156",
+      "title": "Theme from Mission: Impossible 这首碟中谍的精典原声配乐 ...",
+      "content": "Jan 4, 2014 · Theme from Mission: Impossible 这首碟中谍的精典原声配乐出自哪里? 如题 出自哪 哪国 音乐人 都在什么知名电影中用过 和一些详细的信息 如果有这首无损的下载地址 最好也分享一个 谢 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22450156",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/66802374?theme=dark",
+      "title": "知乎（网页版）为什么不开发夜间模式（暗色模式）？",
+      "content": "从上述脚本界面里截的以前的样式！！！ 用开头地址栏的办法试过、油猴其他脚本也试过，样式都是这个样子，目测知乎的锅 现在的夜间模式又丑又伤眼，对比度突然被拉高=（ 原本是灰色调，现在直接变 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/66802374",
+        "",
+        "theme=dark",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/384601278",
+      "title": "奏鸣曲式里的主部主题，副部主题是theme 还是motif？",
+      "content": "Apr 2, 2020 · theme和motif是两个层级的概念。motif小，theme大，motif是theme的组成要素。 主部主题和 副部主题 可以有相似的motif材料，也可以有完全不同的motivic材料，但主副部主题必须有所对 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/384601278",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/486167891/answer/3124867803?theme=dark",
+      "title": "知乎网页版为啥不设置深色模式？ - 知乎",
+      "content": "可以设置呀。只需点击这个链接就可以了： 切换暗色模式： 知乎网页版为啥不设置深色模式？ P.S. 点击下面的链接又可以切换成亮色模式！ 觉得好用就给我点几个赞吧 ~ 谢谢！ 切回亮色模式： 知乎网页 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/486167891/answer/3124867803",
+        "",
+        "theme=dark",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/377234760",
+      "title": "求教main idea、theme和topic区别，尤其是在英语阅读理解 ...",
+      "content": "Theme （长篇著述或一系列独立讨论等的）题目，主题，主题思想，如: 5. The novel's central theme is the perennial conflict between men and women. 小说的主题是男人和女人之间永无休止的冲突。 6. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/377234760",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/67830025/answers/updated",
+      "title": "引入import 'element-ui/lib/theme-chalk/index.css' 报错？",
+      "content": "可以参考eleme给出的脚手架项目 ： ElementUI/element-starter 里面 webpack.config.js 文件中module配置有各种扩展后缀的处理器，将其放到你的对应的配置中就好。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/67830025/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/571392391",
+      "title": "主语（subject）和主位（theme）有何异同？ - 知乎",
+      "content": "总而言之，主位（theme）正如其名，是一句话的主题或者背景。 在第一句中，“我”是整个句子展开的起点，因此是主位；而在第二句中，是由“去二仙桥”这个已知信息展开而引出的新信息“我”的，因此“去 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/571392391",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    }
+  ],
+  "total_articles": 30,
+  "saved_at": "2026-03-19T19:00:34.487687"
+}

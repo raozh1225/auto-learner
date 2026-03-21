@@ -1,0 +1,1623 @@
+{
+  "topic": "AI/LLM 产品需求分析",
+  "topic_id": "req-analysis-03",
+  "is_full": true,
+  "articles": [
+    {
+      "url": "https://openai.com/",
+      "title": "OpenAI",
+      "content": "We believe our research will eventually lead to artificial general intelligence, a system that can solve human-level problems. Building safe and beneficial AGI is our mission.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "openai.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://firesidepm.substack.com/p/i-tested-5-ai-tools-to-write-a-prdheres",
+      "title": "I Tested 5 AI Tools to Write a PRD—Here's the Winner",
+      "content": "Here's what ChatGPT did well: It understood the basic structure of a PRD. It generated appropriate sections. The grammar and formatting were ...",
+      "publishedDate": "2025-12-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "firesidepm.substack.com",
+        "/p/i-tested-5-ai-tools-to-write-a-prdheres",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-12-15 00:00:00"
+    },
+    {
+      "url": "https://gemini.google.com/",
+      "title": "Google Gemini",
+      "content": "Meet Gemini, Google’s AI assistant. Get help with writing, planning, brainstorming, and more. Experience the power of generative AI.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "gemini.google.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.chatprd.ai/learn/using-ai-to-write-prd",
+      "title": "Using AI to write a product requirements document (PRD) - ChatPRD",
+      "content": "Learn how AI can help write a Product Requirements Document (PRD) with efficiency and precision. Discover tips, prompts, and tools like ChatPRD to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.chatprd.ai",
+        "/learn/using-ai-to-write-prd",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.britannica.com/technology/artificial-intelligence",
+      "title": "Artificial intelligence (AI) | Definition, Examples, Types ...",
+      "content": "6 days ago · Artificial intelligence (AI) is the ability of a digital computer or computer-controlled robot to perform tasks commonly associated with intelligent beings. The term is frequently applied to the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.britannica.com",
+        "/technology/artificial-intelligence",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://miro.com/ai/product-development/ai-prd/",
+      "title": "AI PRD Generator: Create Product Requirements Fast - Miro",
+      "content": "Skip the blank page problem. Generate comprehensive PRDs from your product ideas in minutes with Miro's AI PRD generator. Streamline requirements, align ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "miro.com",
+        "/ai/product-development/ai-prd/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://deepai.org/chat/what-is-ai",
+      "title": "What is AI - DeepAI",
+      "content": "What is AI, and how does it enable machines to perform tasks requiring human intelligence, like speech recognition and decision-making? AI learns and adapts through new data, integrating into daily life …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "deepai.org",
+        "/chat/what-is-ai",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@rahul.sikder3/we-used-ai-tools-to-write-our-prd-here-are-the-results-8c6043014a9b",
+      "title": "We Used AI Tools to Write Our PRD — Here Are the Results - Medium",
+      "content": "23 Sept 2025 ... Once we had content, Notion AI helped organize it into our team's PRD template. It summarized long sections, created bullet points, and even ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@rahul.sikder3/we-used-ai-tools-to-write-our-prd-here-are-the-results-8c6043014a9b",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/artificial-intelligence",
+      "title": "What is artificial intelligence (AI)? - IBM",
+      "content": "Artificial intelligence (AI) is technology that enables computers and machines to simulate human learning, comprehension, problem solving, decision-making, creativity and autonomy.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/artificial-intelligence",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/solutions/ai-prd-generator/",
+      "title": "AI PRD Generator: Write Better Product Requirements with AI - Figma",
+      "content": "Use the AI PRD Generator in Figma Make to create clear, structured product requirement documents with AI.",
+      "publishedDate": "2026-01-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/solutions/ai-prd-generator/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2026-01-22 00:00:00"
+    },
+    {
+      "url": "https://ai.google/",
+      "title": "Google AI - How we're making AI helpful for everyone",
+      "content": "Discover how Google AI is committed to enriching knowledge, solving complex challenges and helping people grow by building useful AI tools and technologies.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ai.google",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://beam.ai/skills/product-requirements-document",
+      "title": "Product Requirements Document | AI Agent Tools - Beam AI",
+      "content": "Speed up product planning with an AI PRD Generator that creates clear, consistent Product Requirements Documents in minutes. Beam's agentic platform uses AI ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "beam.ai",
+        "/skills/product-requirements-document",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://chatgpt.com/",
+      "title": "ChatGPT",
+      "content": "ChatGPT is your AI chatbot for everyday use. Chat with the most advanced AI to explore ideas, solve problems, and learn faster.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "chatgpt.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://quillbot.com/ai-writing-tools/ai-prd-generator",
+      "title": "Free AI PRD Generator - QuillBot",
+      "content": "Generate structured product requirements fast with QuillBot's AI PRD Generator. Perfect for PMs, startups, and devs - no templates or formatting needed.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "quillbot.com",
+        "/ai-writing-tools/ai-prd-generator",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://vnexpress.net/khoa-hoc-cong-nghe/ai",
+      "title": "Tổng hợp Tin tức AI - Trí tuệ nhân tạo mới nhất | VnExpress",
+      "content": "Tổng hợp các tin tức mới nhất về công nghệ AI - Trí tuệ nhân tạo đang được ứng dụng tại Việt Nam và trên thế giới.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vnexpress.net",
+        "/khoa-hoc-cong-nghe/ai",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.news.aakashg.com/p/ai-prd",
+      "title": "AI PRDs: Everything You Need to Know",
+      "content": "This guide shows product managers how to create concise, decision-focused requirements documents that work alongside AI prototyping tools.",
+      "publishedDate": "2025-08-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.news.aakashg.com",
+        "/p/ai-prd",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-08-16 00:00:00"
+    },
+    {
+      "url": "https://blogs.nvidia.com/blog/state-of-ai-report-2026/",
+      "title": "How AI Is Driving Revenue, Cutting Costs and Boosting Productivity for ...",
+      "content": "Mar 9, 2026 · NVIDIA’s annual “State of AI” reports show how AI is being adopted across industries, what it’s being used for and how companies are achieving ROI, as well as their challenges and goals …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blogs.nvidia.com",
+        "/blog/state-of-ai-report-2026/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=roE6MvcYGTw",
+      "title": "How to Create PRD with AI Tools in 2025 : Prompt Included - YouTube",
+      "content": "Discover how to streamline your product development process by generating Product Requirements Documents (PRDs) using AI. In this video ...",
+      "publishedDate": "2025-04-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=roE6MvcYGTw",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-04-30 00:00:00"
+    },
+    {
+      "url": "https://www.rapidnative.com/tools/prd-generator",
+      "title": "Free AI PRD Generator — Create Product Requirements Documents",
+      "content": "Generate a professional product requirements document in seconds. Free AI-powered PRD generator with structured output — user stories, features, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.rapidnative.com",
+        "/tools/prd-generator",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Large_language_model",
+      "title": "Large language model - Wikipedia",
+      "content": "Concretely, one can construct an LLM that can understand images as follows: take a trained LLM, and take a trained image encoder . Make a small multilayer perceptron , so that for any image , the post …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Large_language_model",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@vi.ha.engr/the-architects-guide-to-llm-system-design-from-prompt-to-production-8be21ebac8bc",
+      "title": "The Architect's Guide to LLM System Design: From Prompt ... - Medium",
+      "content": "At the heart of almost every sophisticated LLM application lies a single, indispensable architectural pattern: Retrieval-Augmented Generation ( ...",
+      "publishedDate": "2025-07-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@vi.ha.engr/the-architects-guide-to-llm-system-design-from-prompt-to-production-8be21ebac8bc",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-07-29 00:00:00"
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/artificial-intelligence/large-language-model-llm/",
+      "title": "What is a Large Language Model (LLM) - GeeksforGeeks",
+      "content": "Feb 23, 2026 · Environmental Impact: High energy consumption leading to significant carbon footprint. Ethical Concerns: Bias, misinformation risks and responsible deployment remains a major issue. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/artificial-intelligence/large-language-model-llm/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.blog/ai-and-ml/llms/the-architecture-of-todays-llm-applications/",
+      "title": "The architecture of today's LLM applications - The GitHub Blog",
+      "content": "Five steps to building an LLM app · User input which requires a UI, an LLM, and an app hosting platform. · Input enrichment and prompt ...",
+      "publishedDate": "2023-10-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.blog",
+        "/ai-and-ml/llms/the-architecture-of-todays-llm-applications/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2023-10-30 00:00:00"
+    },
+    {
+      "url": "https://aws.amazon.com/what-is/large-language-model/",
+      "title": "What is LLM? - Large Language Models Explained - AWS",
+      "content": "LLM are proficient in code generation from natural language prompts. Examples include Amazon CodeWhisperer and Open AI's codex used in GitHub Copilot, which can code in Python, JavaScript, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aws.amazon.com",
+        "/what-is/large-language-model/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://a16z.com/emerging-architectures-for-llm-applications/",
+      "title": "Emerging Architectures for LLM Applications | Andreessen Horowitz",
+      "content": "A reference architecture for the LLM app stack. It shows the most common systems, tools, and design patterns used by AI startups and tech ...",
+      "publishedDate": "2023-06-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "a16z.com",
+        "/emerging-architectures-for-llm-applications/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2023-06-20 00:00:00"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/large-language-models",
+      "title": "What are large language models (LLMs)? - IBM",
+      "content": "Building an LLM from scratch is a complex and resource-intensive process. The most popular LLMs are the result of immense amounts of data, GPUs, energy and human expertise, which is why most are …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/large-language-models",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://arxiv.org/html/2503.04596v2",
+      "title": "LLM Applications: Current Paradigms and the Next Frontier - arXiv",
+      "content": "This paper reviews and analyzes these paradigms, covering architecture design, application ecosystem, research progress, as well as the ...",
+      "publishedDate": "2025-10-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "arxiv.org",
+        "/html/2503.04596v2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-10-09 00:00:00"
+    },
+    {
+      "url": "https://www.datacamp.com/blog/what-is-an-llm-a-guide-on-large-language-models",
+      "title": "What is an LLM? A Guide on Large Language Models and How They …",
+      "content": "Dec 22, 2023 · You may have already heard about ChatGPT, but ChatGPT is not a LLM, but an application built on top of a LLM. In particular, ChatGPT is powered by GPT-3.5, whereas ChatGPT …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.datacamp.com",
+        "/blog/what-is-an-llm-a-guide-on-large-language-models",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://towardsdatascience.com/the-llm-triangle-principles-to-architect-reliable-ai-apps-d3753dd8542e/",
+      "title": "The LLM Triangle Principles to Architect Reliable AI Apps",
+      "content": "Software design principles for thoughtfully designing reliable, high-performing LLM applications. Almog Baku. Jul 16, 2024. 19 min read. Share.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "towardsdatascience.com",
+        "/the-llm-triangle-principles-to-architect-reliable-ai-apps-d3753dd8542e/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms?msockid=22a66c2d3a966eed099f7b0d3b716ffd",
+      "title": "What are large language models (LLMs)? | Microsoft Azure",
+      "content": "What is the difference between GPT and LLM? Generative pre-trained transformer (GPT) refers to a specific series of large language models (LLMs) developed by OpenAI. They are a type of LLM, with …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "azure.microsoft.com",
+        "/en-us/resources/cloud-computing-dictionary/what-are-large-language-models-llms",
+        "",
+        "msockid=22a66c2d3a966eed099f7b0d3b716ffd",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://coralogix.com/ai-blog/exploring-architectures-and-capabilities-of-foundational-llms/",
+      "title": "Exploring Architectures and Capabilities of Foundational LLMs",
+      "content": "The utilization of large language models within enterprise applications and workflows defines Enterprise LLM architecture. Understanding key ...",
+      "publishedDate": "2024-02-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "coralogix.com",
+        "/ai-blog/exploring-architectures-and-capabilities-of-foundational-llms/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2024-02-02 00:00:00"
+    },
+    {
+      "url": "https://www.cloudflare.com/learning/ai/what-is-large-language-model/",
+      "title": "What is an LLM (large language model)? - Cloudflare",
+      "content": "An LLM, or large language model, is a machine learning model that can comprehend and generate human language. Learn how LLM models work.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cloudflare.com",
+        "/learning/ai/what-is-large-language-model/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://martinfowler.com/articles/engineering-practices-llm.html",
+      "title": "Engineering Practices for LLM Application Development",
+      "content": "Figure 3 identifies key technical components of a LLM application solution architecture. So far in this article, we've discussed prompt design ...",
+      "publishedDate": "2024-02-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "martinfowler.com",
+        "/articles/engineering-practices-llm.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-02-13 00:00:00"
+    },
+    {
+      "url": "https://www.techtarget.com/whatis/definition/large-language-model-LLM",
+      "title": "What is a large language model (LLM)? - TechTarget",
+      "content": "Oct 20, 2025 · An LLM is the evolution of the language model concept in AI that dramatically expands the data used for training and inference. It increases AI model capabilities massively.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.techtarget.com",
+        "/whatis/definition/large-language-model-LLM",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://magazine.sebastianraschka.com/p/the-big-llm-architecture-comparison",
+      "title": "The Big LLM Architecture Comparison - Ahead of AI",
+      "content": "From DeepSeek-V3 to Kimi K2: A Look At Modern LLM Architecture Design. ... application in GQA is similar to MHA in OLMo): class ...",
+      "publishedDate": "2025-07-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "magazine.sebastianraschka.com",
+        "/p/the-big-llm-architecture-comparison",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-07-19 00:00:00"
+    },
+    {
+      "url": "https://llm-guide.com/what-is-an-llm",
+      "title": "What is an LL.M.? - LLM GUIDE",
+      "content": "The LLM - short for Master of Laws - is an internationally recognized postgraduate law degree that is usually completed in one year of full-time studies. It's different from a JD or an LLB, which are first law …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "llm-guide.com",
+        "/what-is-an-llm",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://bhavishyapandit9.substack.com/p/want-to-build-an-llm-system-heres",
+      "title": "Want to Build an LLM System? : Here's the Blueprint I Wish I Had",
+      "content": "We'll go deep into the system design mindset needed to build scalable, production-grade AI applications. ... LLM Application Architecture. Let's ...",
+      "publishedDate": "2025-04-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "bhavishyapandit9.substack.com",
+        "/p/want-to-build-an-llm-system-heres",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-04-10 00:00:00"
+    },
+    {
+      "url": "https://www.forbes.com/advisor/education/law/llm-degree-overview/",
+      "title": "What Is An LL.M. Degree? Everything You Should Know",
+      "content": "Jan 1, 2024 · If you are a law professional who is ready to advance your career by specializing in a particular area of law, earning a Master of Laws (LL.M.) degree can help you do so. If you’ve earned …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.forbes.com",
+        "/advisor/education/law/llm-degree-overview/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/matt_frank_usa/how-to-design-llm-applications-for-production-a-system-design-guide-2i3h",
+      "title": "How to Design LLM Applications for Production: A System ... - Dev.to",
+      "content": "... LLM-powered application to production requires far more than wrapping an API call in a... Tagged with llm, ai, systemdesign, architecture.",
+      "publishedDate": "2026-02-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/matt_frank_usa/how-to-design-llm-applications-for-production-a-system-design-guide-2i3h",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-02-09 00:00:00"
+    },
+    {
+      "url": "https://www.google.com/chrome/",
+      "title": "Google Chrome - The Fast & Secure Web Browser Built to be Yours",
+      "content": "Chrome is the official web browser from Google, built to be fast, secure, and customizable. Download now and make it yours.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/chrome/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://helpx.adobe.com/creative-cloud/apps/generative-ai/creative-cloud-generative-ai-features.html",
+      "title": "Creative Cloud Generative AI features - Adobe Help Center",
+      "content": "Most standard generative AI features, like Generative Fill using Adobe Firefly models in Photoshop, use 1 credit per generation.",
+      "publishedDate": "2026-03-12T13:35:18.146969",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "helpx.adobe.com",
+        "/creative-cloud/apps/generative-ai/creative-cloud-generative-ai-features.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2026-03-12 13:35:18"
+    },
+    {
+      "url": "https://www.google.com/intl/en_uk/chrome/",
+      "title": "Google Chrome – Download the fast, secure browser from Google",
+      "content": "Get more done with the new Google Chrome. A more simple, secure and faster web browser than ever, with Google’s smarts built in. Download now.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/intl/en_uk/chrome/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.digitalpolicy.gov.hk/en/our_work/data_governance/policies_standards/ethical_ai_framework/doc/HK_Generative_AI_Technical_and_Application_Guideline_en.pdf",
+      "title": "Generative Artificial Intelligence Technical and Application Guideline",
+      "content": "development and application of generative AI technology, and to propose ... Cybersecurity technology—Security specification for generative ...",
+      "publishedDate": "2025-12-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.digitalpolicy.gov.hk",
+        "/en/our_work/data_governance/policies_standards/ethical_ai_framework/doc/HK_Generative_AI_Technical_and_Application_Guideline_en.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-12-01 00:00:00"
+    },
+    {
+      "url": "https://www.google.com/chrome/what-you-make-of-it/",
+      "title": "Google Chrome Web Browser",
+      "content": "Search, translate, identify, or shop with Google Lens in Chrome. You can ask questions about what you see, whether it’s something you come across on a website or a photo you take.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/chrome/what-you-make-of-it/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.galois.com/articles/generative-ai-for-specifications",
+      "title": "Generative AI for Specifications - Galois",
+      "content": "Recent advances in AI raise the possibility that generative technologies could plausibly assist operators in the authoring of specifications ...",
+      "publishedDate": "2024-06-04T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.galois.com",
+        "/articles/generative-ai-for-specifications",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-06-04 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/95346?hl=en&co=GENIE.Platform%3DDesktop",
+      "title": "Download and install Google Chrome",
+      "content": "You can download and install the Chrome web browser at no charge, and use it to browse the web. How to install Chrome Important: Before you download, check if Chrome supports you",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/answer/95346",
+        "",
+        "hl=en&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://autify.com/blog/generative-ai-and-specification-based-testing-a-paradigm-shift",
+      "title": "Generative AI and Specification-Based Testing: A Paradigm Shift",
+      "content": "Generative AI excels in creating dynamic data models that simulate real-world scenarios and user behaviors. This capability is useful for ...",
+      "publishedDate": "2024-06-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "autify.com",
+        "/blog/generative-ai-and-specification-based-testing-a-paradigm-shift",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-06-11 00:00:00"
+    },
+    {
+      "url": "https://www.google.com/intl/es_es/chrome/",
+      "title": "Navegador web Google Chrome",
+      "content": "Usa contraseñas seguras en todos los sitios web. Chrome tiene integrado el Gestor de Contraseñas de Google, que permite guardar, gestionar y proteger tus contraseñas en Internet.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/intl/es_es/chrome/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://documentation.flowable.com/latest/ai/ai-generative",
+      "title": "Overview of GenAI Capabilities - Flowable Enterprise Documentation",
+      "content": "Whereas agent models are dynamic and defined as part of the model logic (e.g., in BPMN or CMMN), the generative AI features are integrated into the platform ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "documentation.flowable.com",
+        "/latest/ai/ai-generative",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://play.google.com/store/apps/details?id=com.android.chrome&hl=en-US",
+      "title": "Google Chrome - Apps on Google Play",
+      "content": "Chrome helps you do what’s possible on the web. Choose the fast, secure browser by Google. GET THE BEST OF GOOGLE IN CHROME • SEARCH WITH GOOGLE - Search and get answers on …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "play.google.com",
+        "/store/apps/details",
+        "",
+        "id=com.android.chrome&hl=en-US",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.colobridge.net/en/2025/08/generative-artificial-intelligence-en/",
+      "title": "Generative AI (GenAI): Capabilities and Applications",
+      "content": "Generative AI (GenAI) is one of the fastest-growing branches of artificial intelligence, creating content that didn't previously exist, ...",
+      "publishedDate": "2025-08-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.colobridge.net",
+        "/en/2025/08/generative-artificial-intelligence-en/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-08-02 00:00:00"
+    },
+    {
+      "url": "https://www.google.com/intl/it/chrome/",
+      "title": "Browser web Google Chrome",
+      "content": "Se imposti Chrome come browser predefinito, qualsiasi link su cui fai clic si aprirà automaticamente in Chrome. Trova le istruzioni specifiche per il tuo dispositivo qui.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/intl/it/chrome/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.pynetlabs.com/key-features-of-generative-ai/",
+      "title": "Top 5 Key Features of Generative AI - PyNet Labs",
+      "content": "Key Features of Generative AI · 1. Creativity And Novelty · 2. Data Efficiency · 3. Adaptability · 4. Automation · 5. Personalization. Finally, ...",
+      "publishedDate": "2025-03-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.pynetlabs.com",
+        "/key-features-of-generative-ai/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-03-19 00:00:00"
+    },
+    {
+      "url": "https://www.google.com/intl/en_in/chrome/browser-tools/",
+      "title": "Browser Features and Tools - Google Chrome",
+      "content": "Discover the browser features and tools that set Google Chrome apart and keep you focused. From search to productivity, Google Chrome empowers you to get more done.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.google.com",
+        "/intl/en_in/chrome/browser-tools/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.humaxa.com/generative-ai-automotive-specification-requirements/",
+      "title": "Generative AI Automotive Specification Requirements - Humaxa",
+      "content": "Generative AI automotive specification requirements are AI-driven tools and processes. These help automakers create, refine, and optimize vehicle ...",
+      "publishedDate": "2024-10-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.humaxa.com",
+        "/generative-ai-automotive-specification-requirements/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-10-27 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/95346?hl=en-GB&co=GENIE.Platform%3DAndroid",
+      "title": "Download and install Google Chrome",
+      "content": "Get Google Chrome Important: Before you download, check if Chrome supports your operating system and you've met all other system requirements.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/answer/95346",
+        "",
+        "hl=en-GB&co=GENIE.Platform%3DAndroid",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://aws.amazon.com/what-is/generative-ai/",
+      "title": "What is Generative AI? - Gen AI Explained - AWS",
+      "content": "Generative artificial intelligence (generative AI) is a type of AI that can create new content and ideas, including conversations, stories, images, videos, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aws.amazon.com",
+        "/what-is/generative-ai/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/chrome/?hl=en",
+      "title": "Google Chrome Help",
+      "content": "Official Google Chrome Help Center where you can find tips and tutorials on using Google Chrome and other answers to frequently asked questions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@woody1193/a-review-of-generative-ai-85ae87209c68",
+      "title": "A Review of Generative AI - Medium",
+      "content": "Another common stumbling block when working with any generative AI is attempting to have the AI generate anything that has too many external ...",
+      "publishedDate": "2025-06-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@woody1193/a-review-of-generative-ai-85ae87209c68",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-06-28 00:00:00"
+    }
+  ],
+  "total_articles": 59,
+  "saved_at": "2026-03-18T21:35:19.950998"
+}

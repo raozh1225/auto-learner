@@ -1,0 +1,17 @@
+Topic: PRD评审与checklist
+Results: 30
+
+--- Result 1 ---
+URL: https://www.zhihu.com/question/538709648
+Title: 产品经理先画原型图还是先写PRD？ - 知乎
+Content: 图 PRD如何指导产品的研发实现 一份优秀的PRD，通常需要包含以下内容： 文档概述：简要介绍这份文档 项目概述：简要介绍这个项目或功能 产品总体设计：从宏观层面介绍产品方案 产品详细设计：详 …
+
+--- Result 2 ---
+URL: https://www.zhihu.com/question/344483422
+Title: 产品经理小白该如何练习写PRD? - 知乎
+Content: 在此部分直接撰写PRD的修改或者更新内容即可。 由于PRD整体内容偏多，直接将修改内容体现在这一部分，可以大大提高相关参与方检索信息的效率。 3、修改人。 因为各种原因，比如多个产品经理负 …
+
+--- Result 3 ---
+URL: https://www.zhihu.com/question/22194048
+Title: PRD 文档的形式？ - 知乎
+Content: PRD文档可以梳理产品业务逻辑，记录需求变更内容，管理产品迭代过程，便于部门需求沟通。 PRD文档的好坏直接影响到开发进度、测试质量以及最终的实现效果。 PRD文档是产品经理和开发人员沟 …

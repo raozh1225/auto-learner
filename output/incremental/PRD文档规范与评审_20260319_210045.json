@@ -1,0 +1,549 @@
+{
+  "topic": "PRD文档规范与评审",
+  "topic_id": "product-planning-07",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/538709648",
+      "title": "产品经理先画原型图还是先写PRD？ - 知乎",
+      "content": "图 PRD如何指导产品的研发实现 一份优秀的PRD，通常需要包含以下内容： 文档概述：简要介绍这份文档 项目概述：简要介绍这个项目或功能 产品总体设计：从宏观层面介绍产品方案 产品详细设计：详 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/538709648",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/344483422",
+      "title": "产品经理小白该如何练习写PRD? - 知乎",
+      "content": "在此部分直接撰写PRD的修改或者更新内容即可。 由于PRD整体内容偏多，直接将修改内容体现在这一部分，可以大大提高相关参与方检索信息的效率。 3、修改人。 因为各种原因，比如多个产品经理负 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/344483422",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/22194048",
+      "title": "PRD 文档的形式？ - 知乎",
+      "content": "PRD文档可以梳理产品业务逻辑，记录需求变更内容，管理产品迭代过程，便于部门需求沟通。 PRD文档的好坏直接影响到开发进度、测试质量以及最终的实现效果。 PRD文档是产品经理和开发人员沟 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22194048",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/19655491",
+      "title": "BRD、MRD 和 PRD 之间的区别与联系有哪些？ - 知乎",
+      "content": "Ctrl+C&Ctrl+v BRD 商业需求文档 Business Requirement Document MRD 市场需求文档 Market Requirement Document PRD 产品需求文档 Product Requirement Document 好了，最好的记忆就一 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19655491",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/500717723455004972.html",
+      "title": "PRD是什么意思 - 百度知道",
+      "content": "Aug 20, 2024 · PRD是什么意思PRD，全称为Product Requirements Document，即产品需求文档，它是产品开发过程中的关键文件，起始于商业需求文档（BRD）和市场需求文档（MRD）的深化描述。 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/500717723455004972.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/349779163",
+      "title": "完整的PRD文档包含哪些内容？ - 知乎",
+      "content": "产品需求说明文档（PRD文档）的撰写，可谓是产品经理必备技能，没有之一！ 面试的时候，面试官也会经常问：你写过PRD吗？主要包含哪些内容？那PRD文档如何撰写？主要呈现形式是什么？注意要 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/349779163",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/20077825?sort=created",
+      "title": "对于产品经理写PRD到底有多重要？写PRD最重要的事什么？",
+      "content": "所以，写好PRD文档可以算是产品经理的必修功课，但是这门必修功课好像没有什么统一的教程。 现在网络上有非常多的PRD教程，大部分事无巨细，最长的可以分出十几个一级标题，这样“冗长”的PRD …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/20077825",
+        "",
+        "sort=created",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/649000539",
+      "title": "作为一名产品经理，你认为写prd重要吗？ - 知乎",
+      "content": "PRD作为产品经理的三大武器（BRD、MRD、PRD）之一，是整个产品管理工作中重要的一份输出成果，本身就是一份很重要的文档，不论企业需不需要、研发看与不看，对产品经理来说，还是得备上一 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/649000539",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1907509776719247500.html",
+      "title": "prd文档是什么？ - 百度知道",
+      "content": "Dec 10, 2024 · PRD文档是产品需求文档的简称。 产品需求文档是一种在产品开发过程中用于详细定义产品需求和特性的文件。下面是关于PRD文档的 一、PRD文档的定义 PRD文档是产品开发的核心文档 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1907509776719247500.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/354790270",
+      "title": "作为一个程序员，你见过哪些优秀的原型（PRD文档）？",
+      "content": "第二类，产品原型过于静态，只有页面没有逻辑。 这类 PRD 的问题是产品原型设计的部分过于静态，缺少一些流程性或者动态的逻辑描述。 作为读者来说，看这种 PRD 往往比较费劲，因为你得看着一个 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/354790270",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/7052112?hl=en",
+      "title": "Product data specification - Google Merchant Center Help",
+      "content": "Sharing your product data in the correct format is important for creating successful ads and free listings for your products. Incorrect, inaccurate, or missing product information can cause Issues in Merchant …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/7052112",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "title": "Google product category [google_product_category]",
+      "content": "Google automatically assigns product categories to all products using its evolving taxonomy. Accurate titles, descriptions, and pricing ensure high-quality categorization.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/6324436",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/478848838.html",
+      "title": "produce、product和production的区别_百度知道",
+      "content": "product,produce和production的区别在于指代用法，意思，词性不同。 一、指代用法不同 produce 主要指农产品； product 主要指工业产品，也可指农产品； production 通常不表示具体的产品，它主要指 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/478848838.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/89344985.html",
+      "title": "commodity, goods, product的区别_百度知道",
+      "content": "3. product一般指工业产品，也可泛指各种各样的产品。 They touted their new product around. 他们四处兜售他们的新产品。 4. merchandise正式用词，指商业上销售或商家拥有货物的总称。 We delivered …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/89344985.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/160161?hl=en",
+      "title": "About unique product identifiers - Google Merchant Center Help",
+      "content": "Common unique product identifiers include Global Trade Item Numbers (GTINs), Manufacturer Part Numbers (MPNs), and brand names. Not all products have unique product identifiers. However, if …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/160161",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/10588440?hl=en",
+      "title": "Watching videos with paid product placements, sponsorships ...",
+      "content": "Watching videos with paid product placements, sponsorships & endorsements When a creator tells us that their video contains a paid promotion, we’ll display a disclosure at the beginning of the video. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/youtube/answer/10588440",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1713606454881475060.html",
+      "title": "product翻译成中文 - 百度知道",
+      "content": "Product翻译成中文的意思是产品, 结果, 乘积。 1、变换形式： 复数： products。 第三人称单数： produces。 现在分词： producing。 过去式： produced。 过去分词： produced。 现在进行 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1713606454881475060.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/1153481?hl=en",
+      "title": "Create an in-app product - Play Console Help",
+      "content": "May 19, 2025 · Product IDs must start with a number or lowercase letter and can contain numbers (0-9), lowercase letters (a-z), underscores (_), and periods (.). You can’t change or reuse a product ID after …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/googleplay/android-developer/answer/1153481",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/legal/answer/3110420?hl=en",
+      "title": "Report Content for Legal Reasons - Google Help",
+      "content": "If you see content on a Google product that you believe violates the law or your rights, let us know. We’ll review the material and consider blocking, limiting, or removing access to it. Behaviors like phishing, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/legal/answer/3110420",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/legal/troubleshooter/1114905?Hl=en",
+      "title": "Report Content On Google - Legal Help",
+      "content": "Google’s content and product policies apply wherever you are in the world, but we also have processes in place to remove or restrict access to content based on local laws. This page will help you get to the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/legal/troubleshooter/1114905",
+        "",
+        "Hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    }
+  ],
+  "total_articles": 20,
+  "saved_at": "2026-03-19T21:00:45.400434"
+}

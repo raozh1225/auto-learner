@@ -1,0 +1,2298 @@
+{
+  "topic": "产品规划与立项",
+  "topic_id": "product-planning-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "template": "default.html",
+      "url": "https://www.atlassian.com/agile/product-management/product-roadmaps",
+      "title": "Product Roadmap Guide: What is it & How to Create One | Atlassian",
+      "content": "or the actual development work, dev teams should create a separate delivery plan that maps back to the product roadmap. Since many development teams use agile methodologies, these plans are often organized by sprints and show specific pieces of work and problem areas plotted on a timeline.",
+      "publishedDate": "2026-02-12T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/agile/product-management/product-roadmaps",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage",
+        "duckduckgo"
+      ],
+      "positions": [
+        1,
+        1,
+        1
+      ],
+      "score": 9.0,
+      "category": "general",
+      "pubdate": "2026-02-12 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/478848838.html",
+      "title": "produce、product和production的区别_百度知道",
+      "content": "product,produce和production的区别在于指代用法，意思，词性不同。 一、指代用法不同 produce 主要指农产品； product 主要指工业产品，也可指农产品； production 通常不表示具体的产品，它主要指 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/478848838.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/7052112?hl=en",
+      "title": "Product data specification - Google Merchant Center Help",
+      "content": "Sharing your product data in the correct format is important for creating successful ads and free listings for your products. Incorrect, inaccurate, or missing product information can cause Issues in Merchant …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/7052112",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "How to Create a Product Roadmap: A Step-by-Step Guide",
+      "content": "What Are Product Roadmaps? A product roadmap is a compass and a plan for your product's journey; it's an essential step in the product management process. It outlines where your product is headed, the steps to get there, and the \"why\" behind each decision.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "url": "https://productschool.com/blog/product-strategy/create-product-roadmap",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/blog/product-strategy/create-product-roadmap",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/6324436?hl=en",
+      "title": "Google product category [google_product_category]",
+      "content": "Google automatically assigns product categories to all products using its evolving taxonomy. Accurate titles, descriptions, and pricing ensure high-quality categorization.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/6324436",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/ProductManagement/comments/12cc9b2/which_tool_are_you_using_to_create_product_roadmap/",
+      "title": "Which tool are you using to create product roadmap ?",
+      "content": "Is it just me or is anyone else also a doc/sheet junkie? For me, at work or at home, docs and sheets are a go to solution for almost everything. Never found a tool that can replace these two. And with Excel/Sheet supporting real time data, sky is the limit. More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/ProductManagement/comments/12cc9b2/which_tool_are_you_using_to_create_product_roadmap/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.pragmaticinstitute.com/resources/articles/product/four-methodologies-for-prioritizing-product-roadmaps/",
+      "title": "Four Methodologies for Prioritizing Roadmaps - Pragmatic Institute",
+      "content": "A product roadmap outlines the vision, direction and progress of a product over time. It aligns the team and stakeholders around short and long-term goals, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.pragmaticinstitute.com",
+        "/resources/articles/product/four-methodologies-for-prioritizing-product-roadmaps/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/merchants/answer/160161?hl=en",
+      "title": "About unique product identifiers - Google Merchant Center Help",
+      "content": "Common unique product identifiers include Global Trade Item Numbers (GTINs), Manufacturer Part Numbers (MPNs), and brand names. Not all products have unique product identifiers. However, if …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/merchants/answer/160161",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "A Complete Guide to 2025 Product Roadmaps (with Examples)",
+      "content": "Map out your product vision and overall product strategy with product roadmaps. Read on our guide to different product roadmap tools.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "url": "https://www.netguru.com/blog/a-guide-to-product-roadmaps",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "www.netguru.com",
+        "/blog/a-guide-to-product-roadmaps",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.productplan.com/learn/what-is-a-product-roadmap/",
+      "title": "What is a Product Roadmap? The Ultimate Guide and Resources",
+      "content": "A product roadmap is a high-level visual summary that maps out the vision and direction of your product offering over time. A product roadmap communicates the why and what behind what you’re building. A roadmap is a guiding strategic document as well as a plan for executing the product strategy.",
+      "publishedDate": "2024-11-23T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/rFrlIxvwgvWqr6VqUFyc2VhmFxhIBhIjwA0PYXVazJw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHJvZHVjdHBsYW4u/Y29tL3VwbG9hZHMv/MjAxOC8wOC93aGF0/LWlzLWEtcHJvZHVj/dC1yb2FkbWFwLnBu/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.productplan.com",
+        "/learn/what-is-a-product-roadmap/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage",
+        "duckduckgo"
+      ],
+      "positions": [
+        8,
+        7,
+        2
+      ],
+      "score": 2.303571428571429,
+      "category": "general",
+      "pubdate": "2024-11-23 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.aha.io/roadmapping/guide/product-roadmap",
+      "title": "What is the difference between a product roadmap and a project plan?",
+      "content": "Your product marketing team, on the other hand, will be more concerned with the details and dependencies — so they can track and visualize moving pieces leading up to a product launch and coordinate all go-to-market plans accordingly. ... You might share a version of your roadmap with customers too. Customers will want to see what is upcoming — especially any critical functionality they need. On a customer-facing roadmap, you might choose to show a broader release time frame instead of an exact date so that you have flexibility to shift if necessary. Your product roadmap will also reflect the development methodology that your organization follows.",
+      "publishedDate": "2025-12-18T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/jK5VfT906hAFy9pzUCUoXPKni8fYE1DTblVHxuQbQi0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC80emZjMDdv/bTUwbXkvNWZLbUVl/d3pZUDJYbzlqWkow/dEM5bC9mMjE5MjQy/ZDViZTE4ZjNmMmE2/NzgzMjJkYWVmNWMz/OC9XaGF0X2lzX2Ff/cHJvZHVjdF9yb2Fk/bWFwXy5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.aha.io",
+        "/roadmapping/guide/product-roadmap",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        4,
+        6,
+        3
+      ],
+      "score": 2.25,
+      "category": "general",
+      "pubdate": "2025-12-18 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://productschool.com/blog/product-strategy/what-is-a-product-roadmap",
+      "title": "Product Roadmap 2025 Guide with Examples & Templates",
+      "content": "Sprint Planning: Break down the roadmap into sprints or development cycles, assigning tasks to teams. Agile Development: Implement agile methodologies to iteratively develop, test, and refine the product.",
+      "publishedDate": "2025-08-05T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/qasmj6Q_mGSnUd_d22aMduzjm6xe7TCUV-p-up-tFRA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC82bnd2MGZh/cHNvOHIvNW1jeDI0/OHBCYVUxMmFGZk1m/bk16ai85YTkzNjkz/ZDJlYWQwMjRhYjY5/ZTBjYmRlOTEwYjNk/Ni9Qcm9kdWN0X1Jv/YWRtYXBzX19fTm90/X1lvdXJfQXZlcmFn/ZV9fR3VpZGVfZm9y/XzIwMjUuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/blog/product-strategy/what-is-a-product-roadmap",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        4
+      ],
+      "score": 1.5,
+      "category": "general",
+      "pubdate": "2025-08-05 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://contentsquare.com/guides/product-roadmaps/strategy/",
+      "title": "Product roadmap strategy: a 6-step Process to build one - Hotjar",
+      "content": "The answer is a product roadmap strategy—a methodology for building roadmaps that bridges the gap between your product vision and mission. This guide gives you 6 steps to develop a strategy for building a simple and effective roadmap—one that shows what to build, why your team should build it, and how to prioritize your product initiatives.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/Nn8lfu7jhXn_M_4_SAhysZlbWGYtzoXgQ_DZzzzhsSM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC9nd2JwbzFt/NjQxcjcvNzY3bGZx/aHVnNmVlQVBTMlpS/ODRPSS8yNmQ3Yjc3/ZjAzODdmYmMyOTY1/ODZlMzUxN2QxZWE0/Zi9wcm9kdWN0LXJv/YWRtYXBzLXN0cmF0/ZWd5LmpwZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "contentsquare.com",
+        "/guides/product-roadmaps/strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        5,
+        6
+      ],
+      "score": 0.7333333333333334,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://agilealliance.org/all-you-need-to-know-about-product-roadmaps-a-hands-on-guide/",
+      "title": "All You Need to Know About Product Roadmaps: A Hands-on Guide | Agile Alliance",
+      "content": "This format helps you focus on immediate priorities, near-term plans, and future opportunities without overwhelming people with unnecessary detail. This Now / Next / Later format helps to keep teams aligned whilst avoiding the common problem of people interpreting items far into the future as commitments. It also allows for flexibility as priorities evolve. When we run product roadmap workshop sessions, we always encourage teams to be bold enough to remove anything that no longer adds value.",
+      "publishedDate": "2025-05-21T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/P7hJz-Jm_vhaEEmFYr1bZQrZJXDxlHsEV36D7b37-to/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hZ2ls/ZWFsbGlhbmNlLm9y/Zy93cC1jb250ZW50/L3VwbG9hZHMvMjAy/NS8wNS9hZ2lsZS1y/b2FkbWFwLXRlYW0t/d29yay5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "agilealliance.org",
+        "/all-you-need-to-know-about-product-roadmaps-a-hands-on-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        11,
+        5
+      ],
+      "score": 0.5818181818181818,
+      "category": "general",
+      "pubdate": "2025-05-21 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.productboard.com/blog/product-roadmap-planning-what-it-is-and-how-to-do-it/",
+      "title": "Product Roadmap Planning | Productboard",
+      "content": "The process helps ensure that products remain competitive, relevant, and aligned with the needs of customers, as well as the strategic objectives of the organization. Roadmap planning involves a central handful of key steps: defining the product’s vision, gathering input, setting a timeline, surfacing themes, defining milestones, selecting and prioritizing initiatives, and communicating the plan to project partners.",
+      "publishedDate": "2025-12-01T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/KMs4n_VykFBS_mvDpgJYJBt7oubMrHX7yn1VyFCTb38/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzJTJGMWQ4/ZWNlZTU5MWFjNDM1/OGJlZmI4ZmU5OTgx/MDA1NDglMkZhMzE1/MDBkNTRhMzk0ODVm/OGExMmU1ZTViNDE2/MTVmOT9mb3JtYXQ9/d2VicA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.productboard.com",
+        "/blog/product-roadmap-planning-what-it-is-and-how-to-do-it/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        13,
+        7
+      ],
+      "score": 0.43956043956043955,
+      "category": "general",
+      "pubdate": "2025-12-01 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.planview.com/resources/articles/how-to-create-a-product-roadmap-that-aligns-with-your-strategy/",
+      "title": "Product Roadmap - A Guide to create best product roadmap - Planview",
+      "content": "Considering just two of the various methodologies, the Waterfall approach is less flexible than the Agile approach, but each has its place. Waterfall Product Roadmaps: These are linear and sequential, typically used in traditional project management. They outline a clear path from start to finish, with each phase dependent on the completion of the previous one.",
+      "publishedDate": "2024-07-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/OOWnnhTkmQ6oIs35ASsUtIPD7GFA2D9-XOtGkPO-WEc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5wbGFudmlldy5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjIvMDcvVGVyZXNh/QnJlaXRiYWNoLTEt/MTUweDE1MC5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.planview.com",
+        "/resources/articles/how-to-create-a-product-roadmap-that-aligns-with-your-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        15,
+        9
+      ],
+      "score": 0.3555555555555555,
+      "category": "general",
+      "pubdate": "2024-07-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.savio.io/product-roadmap/roadmap-types/",
+      "title": "9 Types of Product Roadmaps: Pros, Cons, and Ideal Use Case",
+      "content": "Agile roadmaps are dynamic and iterative plans that adapt to changing requirements and feedback. They focus on delivering value incrementally and frequently, enabling flexibility and collaboration throughout the development process. Agile roadmaps can be designed to have any of the above types of information: features, goals, outcomes, portfolios of products, and relevant data. Note:* Agile is a group of methodologies ...",
+      "publishedDate": "2023-05-22T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/7qudargVlCR7cSxt3E_RPTTGpgYojaXmymMDrnWYNXk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hLnN0/b3J5Ymxvay5jb20v/Zi84NDgyNS8xOTIw/eDEwODAvMWUwNjA1/MzA4Yy90eXBlcy1v/Zi1wcm9kdWN0LXJv/YWRtYXBzLmpwZWc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.savio.io",
+        "/product-roadmap/roadmap-types/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2023-05-22 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.launchnotes.com/blog/the-ultimate-guide-to-the-product-roadmap-process",
+      "title": "The Ultimate Guide to the Product Roadmap Process | LaunchNotes",
+      "content": "Building a winning roadmap requires deliberate, continual planning across product lifecycles. This ultimate guide details how to assess ideas, define vision and themes, map quarterly plans, gain alignment, and execute market-resonating solutions.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/kGSrLHoXslcXdEXHR-LxOiR6XfRjtg1TA9Muh3DDkKM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/NTE0YzUwNmJhODBi/NGExM2Y3NWRlY2Qv/Njc1MzkwNWE1NjIw/ODY5ZDIyYjEwMDE4/XzY1YTk3MDNjMTQ0/OTIxYmZmOWVlNWZk/M19MS2Z1WTN3R2w1/MHhhUzd3UlRodDJp/MXVJYmNXTTNTSkow/b013Z1RQcE8wckQ1/R0pBLW91dC0wLmF2/aWY",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.launchnotes.com",
+        "/blog/the-ultimate-guide-to-the-product-roadmap-process",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/legal/answer/3110420?hl=en",
+      "title": "Report Content for Legal Reasons - Google Help",
+      "content": "If you see content on a Google product that you believe violates the law or your rights, let us know. We’ll review the material and consider blocking, limiting, or removing access to it. Behaviors like phishing, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/legal/answer/3110420",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "How to build a product roadmap: Tips, templates, and examples [2025]",
+      "content": "Product managers: trying to plan out your next product roadmap? Save time planning with these tips, examples, and an easy to use product roadmap template.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "url": "https://asana.com/resources/product-roadmap-tips-templates",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "asana.com",
+        "/resources/product-roadmap-tips-templates",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://support.google.com/a/users/?hl=en",
+      "title": "Google Workspace Learning Center",
+      "content": "Official Google Workspace User Help Center where you can find tips and tutorials on using Google Workspace User and other answers to frequently asked questions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/a/users/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.itonics-innovation.com/blog/product-roadmap",
+      "title": "Product Roadmap Creation: The 4 Essential Steps - ITONICS",
+      "content": "The creation of a product roadmap is a structured approach to outline how to meet strategic product goals. It involves defining key milestones, ...",
+      "publishedDate": "2025-04-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.itonics-innovation.com",
+        "/blog/product-roadmap",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-04-01 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/89344985.html",
+      "title": "commodity, goods, product的区别_百度知道",
+      "content": "3. product一般指工业产品，也可泛指各种各样的产品。 They touted their new product around. 他们四处兜售他们的新产品。 4. merchandise正式用词，指商业上销售或商家拥有货物的总称。 We delivered …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/89344985.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/googleplay/android-developer/answer/1153481?hl=en",
+      "title": "Create an in-app product - Play Console Help",
+      "content": "May 19, 2025 · Product IDs must start with a number or lowercase letter and can contain numbers (0-9), lowercase letters (a-z), underscores (_), and periods (.). You can’t change or reuse a product ID after …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/googleplay/android-developer/answer/1153481",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "How to Create a Product Roadmap: Internal & External - Smartsheet",
+      "content": "Follow this step-by-step guide to create all types of product roadmaps, including free templates and a product manager starter kit.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "url": "https://www.smartsheet.com/best-practices-and-expert-tips-creating-product-roadmaps",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "www.smartsheet.com",
+        "/best-practices-and-expert-tips-creating-product-roadmaps",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://www.mural.co/blog/product-roadmap",
+      "title": "Building a product roadmap: Benefits and guide [+ Jira two-way sync]",
+      "content": "The purpose of a product roadmap is to align teams around your product's strategic direction. Abstract goals become actionable steps, so ...",
+      "publishedDate": "2025-04-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.mural.co",
+        "/blog/product-roadmap",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-04-30 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1713606454881475060.html",
+      "title": "product翻译成中文 - 百度知道",
+      "content": "Product翻译成中文的意思是产品, 结果, 乘积。 1、变换形式： 复数： products。 第三人称单数： produces。 现在分词： producing。 过去式： produced。 过去分词： produced。 现在进行 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1713606454881475060.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://aaf.dau.edu/aaf/software/product-roadmap/",
+      "title": "Product Roadmap | Adaptive Acquisition Framework",
+      "content": "The sponsor and program office will develop and maintain a product roadmap to plan regular and iterative deliveries of software capabilities. The product owner and program office will also develop and maintain program backlogs that identify detailed user needs in prioritized lists.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "aaf.dau.edu",
+        "/aaf/software/product-roadmap/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "title": "8 Product Roadmap Best Practices for 2025 - bricxlabs.com",
+      "content": "Discover 8 actionable product roadmap best practices for 2025. Learn to prioritize, align stakeholders, and create effective roadmaps that drive results.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "url": "https://bricxlabs.com/blogs/product-roadmap-best-practices",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "bricxlabs.com",
+        "/blogs/product-roadmap-best-practices",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://support.google.com/mail/community?hl=en",
+      "title": "Gmail Community - Google Help",
+      "content": "Want to become a Product Expert? About the Community Community Overview Content Policy Not what you're looking for? Try posting to the public help community",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/mail/community",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://en.wikipedia.org/wiki/Minimum_viable_product",
+      "title": "Minimum viable product - Wikipedia",
+      "content": "The application of the MVP method ... be invested. \"The minimum viable product is that version of a new product a team uses to collect the maximum amount of validated learning about customers with the least effort.\" The definition's use of the words maximum and minimum ...",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Minimum_viable_product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        5,
+        23,
+        1
+      ],
+      "score": 3.730434782608696,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.atlassian.com/agile/product-management/minimum-viable-product",
+      "title": "Minimum viable product (MVP): What is it & how to start | Atlassian",
+      "content": "A minimum viable product (MVP) is the simplest version of a product that allows teams to validate ideas and gather feedback with minimal effort. · MVPs reduce ...",
+      "publishedDate": "2025-10-28T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/agile/product-management/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        2
+      ],
+      "score": 3.0,
+      "category": "general",
+      "pubdate": "2025-10-28 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/37254490",
+      "title": "什么是营销中的「最小化可行产品」（MVP）？ - 知乎",
+      "content": "MVP（minimum viable product，最小化可行产品）概念最早由埃里克·莱斯提出，刊载于哈弗商业评论，并有出版物《精益创业》 和常规产品不同，MVP更侧重于对未知市场的勘测，用最小的代价来验 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/37254490",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/startups/comments/1cigjji/what_defines_an_mvp/",
+      "title": "r/startups on Reddit: What defines an MVP?",
+      "content": "Take the definition literally - Minimum Viable Product. What is Minimum? 0 effort beyond what is required, to make a product viable in order to progress to the very next step. It's a tipping point, keep adding until the lever doesn't need anything more. MVP is not what someone else tells you it is, it's however you define it to meet your objective. If it's feedback from your audience, then you haven't done enough to meet their viable product threshold. More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/startups/comments/1cigjji/what_defines_an_mvp/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3,
+        22
+      ],
+      "score": 0.7575757575757576,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/588211991",
+      "title": "互联网产品中MVP是什么？ - 知乎",
+      "content": "Mar 7, 2023 · MVP的全称是最简化可用性版本 (minimum viable product)。也就是产品要满足的最核心需求所要提供的功能，主要用于验证产品的可行性。 比如，我们要提供一款让消费者可以购物的app。 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/588211991",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/590507060",
+      "title": "什么是mvp? - 知乎",
+      "content": "具体场景使用有哪些？ MVP（美国职业篮球联赛最有价值球员奖） 美国职业篮球联赛最有价值球员奖（National Basketball Association Most Valuable Player Award ，简称MVP）即迈克尔·乔丹奖，是一 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/590507060",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1113605160126945939.html",
+      "title": "MVP，sVp代表什么 - 百度知道",
+      "content": "MVP的全称为Most Valuable Player，意思是全场最佳玩家。 SVP的全称是Second Valuable Player Award或者Smallest Valuable Player Award，意思分别是全场第二有价值的玩家或者废物。 MVP是 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1113605160126945939.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/47489768",
+      "title": "MVP是什么？ - 知乎",
+      "content": "看Luke老师视频感悟 MVP：最小价值产品或最小可视化产品，这在精益创业是中很重要的概念。也就是先臆想一款产品，他有什么功能，要解决用户什么需求。但是，没有经过用户验证的功能是很危险 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/47489768",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://reference.nlb.gov.sg/launch/getting-started/product-dev/mvp/",
+      "title": "Developing a minimum viable product - Reference@NLB",
+      "content": "A minimum viable product (MVP) is a version of a product with basic features for users to view and experience.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "reference.nlb.gov.sg",
+        "/launch/getting-started/product-dev/mvp/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.productplan.com/glossary/minimum-viable-product/",
+      "title": "Minimum Viable Product - What is a MVP and why is it important?",
+      "content": "A minimum viable product, or MVP, is a product with enough features to attract early-adopter customers and validate a product idea early in the product ...",
+      "publishedDate": "2025-07-08T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/3p3ZFIMzveTHnvHQOlnY39Nxde5CdYnAej_C728QEvE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHJvZHVjdHBsYW4u/Y29tL3VwbG9hZHMv/UHJvZHVjdFBsYW4t/Q0MucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.productplan.com",
+        "/glossary/minimum-viable-product/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        3
+      ],
+      "score": 1.6666666666666665,
+      "category": "general",
+      "pubdate": "2025-07-08 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://leanstartup.co/resources/articles/what-is-an-mvp/",
+      "title": "What Is an MVP? Eric Ries Explains - Lean Startup Co.",
+      "content": "First, a definition: the minimum viable product is that version of a new product which allows a team to collect the maximum amount of validated learning about customers with the least effort or in other words building the most minimum version ...",
+      "publishedDate": "2024-03-08T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/gX1EKqu2LawuP2m8u82X1J1ya_-HDceCKUBbMKXbOx8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9sZWFu/c3RhcnR1cC5jby93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8w/Mi93aGF0LWlzLWFu/LW12cC5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "leanstartup.co",
+        "/resources/articles/what-is-an-mvp/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        8,
+        4
+      ],
+      "score": 0.75,
+      "category": "general",
+      "pubdate": "2024-03-08 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://attractgroup.com/blog/beginners-guide-to-mvp-or-minimum-viable-product-examples/",
+      "title": "Beginner's Guide to MVP or Minimum Viable Product Examples | Attract Group",
+      "content": "MVPs are key because they let startups test and refine their ideas based on user feedback. This approach cuts down risks. It ensures the product meets real customer needs, not just assumptions.",
+      "publishedDate": "2024-10-01T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/Z39m66ty4ZcEIa_Wl4fLayvzGzrMM9QiaJJQCHUiVMU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hdHRy/YWN0Z3JvdXAuY29t/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI0/LzEwL0JlZ2lubmVy/cy1HdWlkZS10by1N/VlAtb3ItTWluaW11/bS1WaWFibGUtUHJv/ZHVjdC1FeGFtcGxl/cy5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "attractgroup.com",
+        "/blog/beginners-guide-to-mvp-or-minimum-viable-product-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4,
+        12
+      ],
+      "score": 0.6666666666666666,
+      "category": "general",
+      "pubdate": "2024-10-01 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://agilealliance.org/glossary/mvp/",
+      "title": "What is a Minimum Viable Product (MVP)? | Agile Alliance",
+      "content": "A minimum viable product (MVP) ... Ries defined an MVP as that version of a new product that allows a team to collect the maximum amount of validated learning about customers with the least effort....",
+      "publishedDate": "2023-10-18T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/hVbtCL6ds1Dz0GluAtnYVjocOp6OfezZphSbtbs0hFo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hZ2ls/ZWFsbGlhbmNlLm9y/Zy93cC1jb250ZW50/L3VwbG9hZHMvMjAx/Ny8wNi9nbG9zc2Fy/eS1mZWF0dXJlZC1i/YW5uZXItc29jaWFs/LmpwZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "agilealliance.org",
+        "/glossary/mvp/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        20,
+        6
+      ],
+      "score": 0.43333333333333335,
+      "category": "general",
+      "pubdate": "2023-10-18 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://amplitude.com/blog/what-is-a-minimum-viable-product-mvp",
+      "title": "What is a Minimum Viable Product (MVP)? Definition, Examples, and How-to",
+      "content": "A minimum viable product (MVP) is a derisked, initial version of a new product or feature. It is designed to elicit feedback from users early in development. In an MVP launch, teams take feedback from early users to validate a product’s basic ...",
+      "publishedDate": "2025-12-02T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/7V9lXKiHL84ORWiRLH2KTI9_bMIrErZDFESrOxnJarA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2FuaXR5LmlvL2lt/YWdlcy9sNXJxOWo2/ci9wcm9kdWN0aW9u/LzFiYjU3YmVhYzc5/NTFlMzdjNjZjZWJi/OWM2YTc3N2E2YmVh/NDFhYjQtMTkyMHgx/MDgwLmpwZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "amplitude.com",
+        "/blog/what-is-a-minimum-viable-product-mvp",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        16,
+        9
+      ],
+      "score": 0.3472222222222222,
+      "category": "general",
+      "pubdate": "2025-12-02 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://storiesonboard.com/blog/minimum-viable-product-mvp",
+      "title": "How To Create A Minimum Viable Product - StoriesOnBoard Blog",
+      "content": "Ries says that a Minimum Viable Product (MVP) is the version of a new product that lets the product team collect the maximum amount of validated learning about how customers use it with the least amount of work.",
+      "publishedDate": "2024-08-01T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/GOGKvEVttRd_fWupsdm0ew1rQAkgWbgRNP0qhEGdAFA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zdG9y/aWVzb25ib2FyZC5j/b20vYmxvZy93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMi8wOC9t/aW5pbXVtLXZpYWJs/ZS1wcm9kdWN0Lmpw/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "storiesonboard.com",
+        "/blog/minimum-viable-product-mvp",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2024-08-01 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.svpg.com/minimum-viable-product/",
+      "title": "Minimum Viable Product - Silicon Valley Product Group : Silicon Valley Product Group",
+      "content": "I have long defined minimum viable product as the smallest possible product that has three critical characteristics: people choose to use it or buy it; people can figure out how to use it; and we can deliver it when we need it with the resources available ...",
+      "publishedDate": "2011-08-24T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/Pcrg-8aGaC8Q-Hq7PrurmhuAhT0hWmICIlmczPmPF1o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/c3ZwZy5jb20vd3At/Y29udGVudC90aGVt/ZXMvc3ZwZzIwMjIv/YXBwL2ltZy9zdnBn/LXNvY2lhbC5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.svpg.com",
+        "/minimum-viable-product/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2011-08-24 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://airfocus.com/glossary/what-is-a-minimum-viable-product/",
+      "title": "What Is A Minimum Viable Product (MVP)? Definition | airfocus",
+      "content": "A Minimum Viable Product (MVP) is an early iteration of a product or software solution, designed to have all the features necessary for launch, but without some of the ‘bells and whistles’ or nice-to-haves.",
+      "publishedDate": "2020-02-12T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/8MiqdFWvuMKGzs5rg9tc0LRkCMo7qZTtLwAgEltwesI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC9oNmx1dmFk/bmJpcDAvNnF1anJ3/MzI4TTRFWVJIUGFG/WHk1Ry8xNjIyNjBh/M2U5OWQyZTNmOTdk/ZTkxNmVkMjNhZjVm/MC9HcnVwcGVfMzQ0/Ni5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "airfocus.com",
+        "/glossary/what-is-a-minimum-viable-product/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2020-02-12 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://corporatefinanceinstitute.com/resources/valuation/minimum-viable-product-mvp/",
+      "title": "Minimum Viable Product (MVP)",
+      "content": "A minimum viable product (MVP) is a product development model in which, initially, a product is developed with just sufficient features to satisfy early customers and solicit feedback for future product development.",
+      "publishedDate": "2023-02-08T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/SVoaBuy45y3xuvuK_e90UG5UyAlfjksUgRgQwCCk-mE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/Y29ycG9yYXRlZmlu/YW5jZWluc3RpdHV0/ZS5jb20vYXNzZXRz/L21pbmltdW0tdmlh/YmxlLXByb2R1Y3Qt/bXZwLTEwMjR4NjE1/LmpwZWc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "corporatefinanceinstitute.com",
+        "/resources/valuation/minimum-viable-product-mvp/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2023-02-08 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1959056193867133068.html",
+      "title": "什么是MVP（最小可行性产品）？如何构建和验证MVP？",
+      "content": "Oct 7, 2024 · MVP，即“最小可行性产品”，这一概念最早由Eric Ries提出，强调企业通过开发成本最低、功能最精简的产品版本，快速验证产品构思，获取用户反馈，以此持续优化产品，适应市场环境。随 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1959056193867133068.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/949427557568356372.html",
+      "title": "mvp什么意思 - 百度知道",
+      "content": "Feb 24, 2025 · mvp什么意思MVP的意思是“最有价值球员”。在体育比赛、游戏竞技等场景中，MVP常被用来表彰表现最为突出的个体或团队。一、MVP的基本含义MVP是英文“Most Valuable Player”的缩 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/949427557568356372.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.coursera.org/articles/what-is-minimum-viable-product",
+      "title": "What Is a Minimum Viable Product? - Coursera",
+      "content": "A minimum viable product (MVP) is a version of your product that may not be fully complete, but it is functional enough for users to test and ...",
+      "publishedDate": "2025-06-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.coursera.org",
+        "/articles/what-is-minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-06-17 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/322541607",
+      "title": "什么是MVP？ - 知乎",
+      "content": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/322541607",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://framework.scaledagile.com/blog/glossary_term/minimum-viable-product",
+      "title": "Minimum Viable Product (MVP) - Scaled Agile Framework",
+      "content": "A Minimum Viable Product (MVP) is an early and minimal version of a new solution sufficient to prove or disprove an epic hypothesis. Share Post ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "framework.scaledagile.com",
+        "/blog/glossary_term/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/637347484617324324.html",
+      "title": "游戏里svp和mvp全称 - 百度知道",
+      "content": "Nov 18, 2024 · 游戏里SVP和MVP的全称分别是Second Valuable Player和Most Valuable Player。 MVP，即Most Valuable Player，是游戏中一个广为人知的称号，代表“最有价值玩家”。这个称号通 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/637347484617324324.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/13064538369",
+      "title": "如何评价2025年B站鬼畜“我老爸得了MVP”？ - 知乎",
+      "content": "2月25号，要再更新一下，“怎么不找自己的问题”那段更有意思。古今中外都可包容，尤其是历史书上那些名将，真是让人看了唏嘘感慨啊。 我宣布： 做二创的评分13.0，是 MVP，小明剑魔是躺赢狗！",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/13064538369",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.indeed.com/career-advice/career-development/minimum-viable-product",
+      "title": "Minimum Viable Product (MVP): Definition, Types and Examples",
+      "content": "An MVP is a stripped-down version of a product with only enough features to attract early users and validate the idea.",
+      "publishedDate": "2025-12-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.indeed.com",
+        "/career-advice/career-development/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-12-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.sciencedirect.com/topics/computer-science/minimum-viable-product",
+      "title": "Minimum Viable Product - an overview | ScienceDirect Topics",
+      "content": "A minimum viable product (MVP) is defined as the earliest version of a product that delivers real value to customers, allowing for the collection of maximum validated learning with minimal effort. It is a functional product that solves specific problems for a subset of users, distinguishing ...",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.sciencedirect.com",
+        "/topics/computer-science/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        18
+      ],
+      "score": 0.05555555555555555,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://ixdf.org/literature/topics/minimum-viable-product",
+      "title": "What are Minimum Viable Products (MVP)? — updated 2026 | IxDF",
+      "content": "Designers who work in startup ... (MVP). It's the ideal state for a product to reach launch which tries to minimize risks for investors whilst still providing a product that will succeed on the open market....",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/RmtCQYjmvh0z4rxYhM2rGK9mzoi2qCw7kU-hSWWMuE4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wdWJs/aWMtaW1hZ2VzLmlu/dGVyYWN0aW9uLWRl/c2lnbi5vcmcvb2ct/aW1hZ2VzL3RhZy9j/YTM3NDZhOTNhM2Y0/NWNhODlkMWZiOWZm/NzI3ZDM3Yi5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "ixdf.org",
+        "/literature/topics/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        11
+      ],
+      "score": 0.09090909090909091,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.shortcut.com/guides/minimum-viable-product",
+      "title": "Minimum Viable Product (MVP): Definition, Examples, and Benefits",
+      "content": "A minimum viable product (MVP) is an early iteration of a product that provides just enough functionality to satisfy customer needs.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/zZyFJajfyT8LYpD6n0WKhCWUMcMyD-1-hB05B0WnJxE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/Nzg0ZWY4ZGY5NzZj/ZDhlMjBkZjM2MDIv/NjdjZDk2YjViNTRh/ZjU0MzZmYjAwMTRm/X01WUC5hdmlm",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.shortcut.com",
+        "/guides/minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.aha.io/roadmapping/guide/plans/what-is-a-minimum-viable-product",
+      "title": "Minimum Viable Product (MVP): Why It Is Not Enough",
+      "content": "Minimum Viable Product (MVP) is just what it sounds like. It includes only the bare minimum functionality needed to bring a product to market. That is why in recent years the concept of a minimum lovable product (MLP) and pursuing customer ...",
+      "publishedDate": "2025-08-04T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/LC5C-L8urCT_JUpZ9kFhjZbsJCeygNtNGOHYfAR7tMc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC80emZjMDdv/bTUwbXkvM3lPM2JR/N21RQkZsN0t1RHl3/WjlZQS9jZDg5YWI3/ZTA2OWQ3MjQ5YzNm/ZTk3YTIzOWE5YTVl/OS9Qcm9kdWN0X21h/bmFnZW1lbnRfZ3Vp/ZGVfMl9fMTBfX18x/Xy5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.aha.io",
+        "/roadmapping/guide/plans/what-is-a-minimum-viable-product",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general",
+      "pubdate": "2025-08-04 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://productschool.com/blog/product-strategy/product-okrs",
+      "title": "Product OKRs: Driving Outcomes Over Outputs",
+      "content": "When done well, OKRs provide product managers with a powerful framework to align teams, track progress, and influence without direct authority. By focusing on outcomes rather than outputs, PMs can clearly communicate strategic goals and drive ...",
+      "publishedDate": "2024-10-03T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/6iQMPaL44h55OWt4dVUHNdX5yk-kqxjEF9Oxr4967yo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aV93/ZWJwL2hwalJkcks5/M1RJL21heHJlc2Rl/ZmF1bHQud2VicA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/blog/product-strategy/product-okrs",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        2
+      ],
+      "score": 3.0,
+      "category": "general",
+      "pubdate": "2024-10-03 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://monday.com/blog/rnd/okrs-for-product-management/",
+      "title": "OKRs in product management: implementation framework for 2026",
+      "content": "Solutions like monday dev help connect strategy to execution without forcing rigid processes. ... OKRs (Objectives and Key Results) are a goal-setting framework that helps product teams connect strategy to measurable outcomes.",
+      "publishedDate": "2025-12-21T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/EIbX1zx1l-fJQJJLYBnvBO7HRnMmf_tHtG5zbvXlUiA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vbW9uZGF5LWJs/b2dzL2ZsX2xvc3N5/LGZfYXV0byxxX2F1/dG8vd3AtYmxvZy8y/MDE4LzAyLzIyODUy/MTIwXzEyNjY3NjMw/ODY3Njg2OTNfNjAw/NDg5MzUwMjEyMzU5/NjA1Ml9uLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "monday.com",
+        "/blog/rnd/okrs-for-product-management/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        8,
+        4
+      ],
+      "score": 0.75,
+      "category": "general",
+      "pubdate": "2025-12-21 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://monday.com/blog/rnd/okr-product-management/",
+      "title": "A Practical Guide to Setting OKRs For Product Management",
+      "content": "A product goal is a general statement of the desired outcome, while an OKR breaks it down into specific and measurable objectives and key results. Product goals provide direction and purpose, while OKRs provide a framework for achieving those goals.",
+      "publishedDate": "2024-09-23T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/7qAiT2xk0QJlyBMA1ZHND-gG4juAmTqNyUXcufsliCo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vbW9uZGF5LWJs/b2dzL2ZsX2xvc3N5/LGZfYXV0byxxX2F1/dG8vd3AtYmxvZy8y/MDI0LzA1L09LUnMt/Zm9yLVBNLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "monday.com",
+        "/blog/rnd/okr-product-management/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4,
+        11
+      ],
+      "score": 0.6818181818181819,
+      "category": "general",
+      "pubdate": "2024-09-23 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.productplan.com/learn/prioritize-product-roadmap-with-okrs/",
+      "title": "How to Use Google’s OKR Framework to Prioritize Your Product Roadmap",
+      "content": "Many people describe OKRs as an agile framework, which makes sense. If a company sets multiyear objectives, it will likely spend more time going down the wrong path before realizing the need to course-correct. But by setting short-term objectives and measuring the outcomes each quarter, a company can more quickly adjust priorities and reallocate resources if needed. As you might have noticed, OKRs have a lot in common with both the structure and the strategic purposes of a product ...",
+      "publishedDate": "2025-07-08T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/asR7TS3y7EDY80q9-aq0sTptltVFSb89OYpQc_f76hY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHJvZHVjdHBsYW4u/Y29tL3VwbG9hZHMv/MjAxOC8xMi9vYmpl/Y3RpdmVzLWFuZC1r/ZXktcmVzdWx0cy1w/cmlvcml0aXphdGlv/bi5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.productplan.com",
+        "/learn/prioritize-product-roadmap-with-okrs/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        7,
+        6
+      ],
+      "score": 0.6190476190476191,
+      "category": "general",
+      "pubdate": "2025-07-08 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://quantive.com/resources/articles/product-management-okrs",
+      "title": "OKRs for Product, Product Teams, and Management | Quantive",
+      "content": "Get to know WorkBoard:Request a demo · OKRs (Objectives and Key Results) help product teams set collaborative goals, focused on crucial improvements, progress makers, and alignment to product strategy.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/5mEz1H5x6oGjRLctwBCHC6cZydhWwP3oIgfjiJQgxkE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vZ3RtaHViL2lt/YWdlL3VwbG9hZC92/MTY3MDYxMTY2Ni9z/aXRlLXY1L09LUl9l/eGFtcGxlc19wcm9k/dWN0X21hbmFnZW1l/bnRzXzNkMzFmNGUz/ZjYucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "quantive.com",
+        "/resources/articles/product-management-okrs",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        14,
+        5
+      ],
+      "score": 0.5428571428571429,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://herbig.co/okrs-product-management/",
+      "title": "A Practical Guide to using Objectives and Key Results (OKRs) in Product Management",
+      "content": "By utilizing collaborative frameworks like the Product Field, you can outline the strategic direction of your product and identify the existing blind spots pretty quickly. Arriving at the \"right\" set of OKRs is a journey that requires iteration—often both within and between goal cycles.",
+      "publishedDate": "2024-01-24T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/K0yLTA7k5sEatN1CMkbmisyXsvPDPpuN0pky9CWiq4s/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9oZXJi/aWcuY28vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjMvMDEvT0tS/cy1pbi1Qcm9kdWN0/LU1hbmFnZXItR3Vp/ZGUtUHJldmlldy1J/bWFnZS0yMDIzLnBu/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "herbig.co",
+        "/okrs-product-management/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        6,
+        10
+      ],
+      "score": 0.5333333333333333,
+      "category": "general",
+      "pubdate": "2024-01-24 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://businessmap.io/okr-resources/okr/product-management",
+      "title": "Product Management OKRs: Focusing on Outcomes Over Outputs",
+      "content": "In a product management setting, OKRs are about establishing clear (and inspirational) goals for the development of a product and measuring their progress through actionable key results.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/037h9oRMwARfj98YYKIpNigLIb6eBk2XUVqBzumKmOU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9idXNp/bmVzc21hcC5pby9p/bWFnZXMvb2ctaW1n/LnBuZz92PW5ldw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "businessmap.io",
+        "/okr-resources/okr/product-management",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.romanpichler.com/blog/okrs-and-product-roadmaps/",
+      "title": "OKRs and Product Roadmaps | Roman Pichler",
+      "content": "OKRs are a method for setting and tracking goals. The acronym stands for objectives and key results. The objective is the goal, which describes what you want ...",
+      "publishedDate": "2024-04-15T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/OvXa3ISfzUg609-cCVxv0nJbeF8ygUhUFH7noDk2NVE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aS9O/Qk5zbktQYmFoMC9o/cWRlZmF1bHQuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.romanpichler.com",
+        "/blog/okrs-and-product-roadmaps/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        9,
+        8
+      ],
+      "score": 0.4722222222222222,
+      "category": "general",
+      "pubdate": "2024-04-15 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://productschool.com/resources/glossary/okr",
+      "title": "OKRs in Product Management",
+      "content": "OKRs are a goal-setting framework Product Managers use to stay focused on what matters, measure results, and set clear expectations within the Product Team.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/VFJtyQa4-kLvyFtSThLtnxhFAtznhdxsv1D-wp1Mz5Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnl0/aW1nLmNvbS92aV93/ZWJwL1M1UGdKRmhh/a0t3L21heHJlc2Rl/ZmF1bHQud2VicA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/resources/glossary/okr",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://romanpichler.medium.com/how-to-combine-product-strategy-okrs-and-kpis-71eb2f36cee6",
+      "title": "How to Combine Product Strategy, OKRs, and KPIs | by Roman Pichler",
+      "content": "8 Sept 2025 ... Product strategy, objectives and key results (OKRs), and key performance indicators (KPIs) are three distinct frameworks. When applied properly, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "romanpichler.medium.com",
+        "/how-to-combine-product-strategy-okrs-and-kpis-71eb2f36cee6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/ProductManagement/comments/s1lbeo/how_should_a_product_team_think_about_okrs_when/",
+      "title": "How should a product team think about OKRs when they have vague directives from upper management and executives?",
+      "content": "take the company strategy Provide a Vision bottom up (explain why you need it and present to senior management) Translate Vision into Objectives (talk to senior management that you will focus on these objectives as midterm objectives and how you will measure progress) Let teams create Key Results and start working, invite Management to review and update sessions on O and KR More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/ProductManagement/comments/s1lbeo/how_should_a_product_team_think_about_okrs_when/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.atlassian.com/agile/agile-at-scale/okr",
+      "title": "OKRs: The ultimate guide to objectives and key results - Atlassian",
+      "content": "OKRs (Objectives and Key Results) are a goal-setting framework that aligns teams around measurable objectives and outcomes. · OKRs foster engagement, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/agile/agile-at-scale/okr",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.aakashg.com/product-strategy-frameworks/",
+      "title": "A Practical Guide to Product Strategy Frameworks for Ambitious PMs",
+      "content": "Primary Framework: OKRs (Objectives and Key Results) become your North Star. This is how you align everyone, from marketing to engineering, on ...",
+      "publishedDate": "2025-12-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.aakashg.com",
+        "/product-strategy-frameworks/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-12-08 00:00:00"
+    },
+    {
+      "url": "https://airfocus.com/resources/guides/objectives-okrs/",
+      "title": "The Ultimate Guide to Product OKRs - Airfocus",
+      "content": "Objectives and Key Results, also known as OKRs, is a goal-setting framework used in businesses to align individual performance with overall goals in a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "airfocus.com",
+        "/resources/guides/objectives-okrs/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.prodpad.com/blog/18-product-okr-examples/",
+      "title": "18 Product OKR Examples to Kick-start Your Goal Setting | ProdPad",
+      "content": "nd if 18 product OKR examples aren’t enough for you, we have more, covering an even wider range of possible SaaS and digital product scenarios. Get them all in our free ebook The Ultimate List of Product OKR Examples. Objectives and Key Results (OKRs) are a framework used for setting and ...",
+      "publishedDate": "2023-08-01T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/OlD_HDnFPOg97UXuI8PyBIF7AYCBFp7OBgOXLf2t2is/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHJvZHBhZC5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDgvRkItTGlua2Vk/SW4tV2hpdGUtbG9u/Zy10aXRsZS1pbWFn/ZS1Db3B5LTMtMS5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.prodpad.com",
+        "/blog/18-product-okr-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2023-08-01 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://amplitude.com/blog/okr-product-management",
+      "title": "OKR Product Management Guide for Outcome-Oriented Goals | Amplitude",
+      "content": "The Objectives and Key Results framework (OKR framework) is a flexible and action-oriented structure for identifying business priorities, setting measurable outcome-oriented goals, and ...",
+      "publishedDate": "2025-03-17T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/1OHA7n9e7XrIlJC5Aun9SET8Dkry-5mVVKLsiXFHVMc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2FuaXR5LmlvL2lt/YWdlcy9sNXJxOWo2/ci9wcm9kdWN0aW9u/L2MyODkzN2Y1MWZj/OTE0NGM3MjdiZmJh/YjY2MzkzY2Y3NjMz/N2EyMWYtMTUwMHg5/MzguanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "amplitude.com",
+        "/blog/okr-product-management",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general",
+      "pubdate": "2025-03-17 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://romanpichler.medium.com/okrs-and-product-roadmaps-5c00773b32c0",
+      "title": "OKRs and Product Roadmaps - Roman Pichler - Medium",
+      "content": "OKRs and Product Roadmaps OKRs — objectives and key results — are a popular goal-setting technique. But can and should you use OKRs on product roadmaps? What benefits does this approach offer and …",
+      "publishedDate": "2024-07-03T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/ysBeoquB0EBpHGmbHMoHOISbsdFLT6Iy2H14VnqfyXc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSppS0RwU0pHOXdy/cEdETGp5MDNVLUZB/LmpwZWc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "romanpichler.medium.com",
+        "/okrs-and-product-roadmaps-5c00773b32c0",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general",
+      "pubdate": "2024-07-03 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-658-44276-7_4",
+      "title": "Implementing and Validating Product Strategy with Objectives and Key Results (OKR) | SpringerLink",
+      "content": "Objectives and Key Results (OKR) as a framework promises more focus, transparency, and above all alignment within an organization. Over the past ten years, the popularity of OKR has skyrocketed, and its use in digital product management has ...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/xQwDt9QN5WIYFINpobIKFyJ8OMmq1sleiYJfWRKvu2Q/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5zcHJpbmdlcm5h/dHVyZS5jb20vdzE1/My9zcHJpbmdlci1z/dGF0aWMvY292ZXIv/Ym9vay85NzgtMy02/NTgtNDQyNzYtNy5q/cGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "link.springer.com",
+        "/chapter/10.1007/978-3-658-44276-7_4",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        15
+      ],
+      "score": 0.06666666666666667,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.userflow.com/blog/what-are-product-okrs-a-simple-guide-for-product-teams",
+      "title": "What Are Product OKRs? A Simple Guide for Product Teams | Userflow Blog",
+      "content": "OKRs are a proven framework for defining and achieving goals, whether it's reducing churn or raising retention. In this guide, we’ll dive into everything you need to know about product OKRs. Whether you’re a product manager, product marketer, or head of product, this article will show you how OKRs can be used in your overall product strategy and transform your team’s focus and outcomes.",
+      "publishedDate": "2025-01-22T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/MHg0ragaQMxn1KAMJVt_mkxAkUcwr_11UtHEgBsg-0Q/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/Njc0ZmI2ZjljOTE4/ZDgxNzRiY2NiY2Ev/Njc5MDRhOWZhZTYx/NjBiODNiMmFjNGE4/XzE3MzcxNTU0MDYl/MjBUaHVtYi5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.userflow.com",
+        "/blog/what-are-product-okrs-a-simple-guide-for-product-teams",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        16
+      ],
+      "score": 0.0625,
+      "category": "general",
+      "pubdate": "2025-01-22 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://airfocus.com/blog/aligning-okrs-strategy-business-objectives/",
+      "title": "How to Align OKRs with Product Strategy and Business Objectives | airfocus",
+      "content": "Objectives and Key Results (OKRs) have emerged as a popular goal-setting framework that enables companies to define and measure progress for one or many teams toward their strategic targets.",
+      "publishedDate": "2023-07-17T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/mWVRFQKkHT1GMs9wU5gkyweaG1PdjrO_00Pr1D-DoOw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC9oNmx1dmFk/bmJpcDAvNzZ4ZDZP/ZlZKZ2VKeEdQYncz/ZDNVL2I2NmEwYzM1/OGQ3NjllMTNjNjVm/OWUwZTgzZjA2ODM5/L2VuZ2luLWFreXVy/dC1iUGl1WTJaU2x2/VS11bnNwbGFzaC5q/cGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "airfocus.com",
+        "/blog/aligning-okrs-strategy-business-objectives/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        17
+      ],
+      "score": 0.058823529411764705,
+      "category": "general",
+      "pubdate": "2023-07-17 00:00:00"
+    }
+  ],
+  "total_articles": 80,
+  "saved_at": "2026-03-18T20:40:39.801068"
+}

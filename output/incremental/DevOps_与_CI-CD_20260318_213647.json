@@ -1,0 +1,1568 @@
+{
+  "topic": "DevOps 与 CI/CD",
+  "topic_id": "devops-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/590296844",
+      "title": "什么是CI集成，它有哪些价值？架构又是什么样子的？ - 知乎",
+      "content": "CI（Continuous Integration，持续集成）是一种软件开发实践，通过自动化构建、测试和部署等操作，将开发人员的代码频繁且及时地集成到共享仓库中。这样，开发人员可以更快地获得反馈，并及时纠正 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/590296844",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://about.gitlab.com/blog/how-to-keep-up-with-ci-cd-best-practices/",
+      "title": "How to keep up with CI/CD best practices - GitLab",
+      "content": "29 Sept 2025 ... Use a unified DevSecOps platform: · Automate everything: · Fail fast: · Commit frequently: · Shift left on security: · Leverage AI for pipeline ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "about.gitlab.com",
+        "/blog/how-to-keep-up-with-ci-cd-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/608387876",
+      "title": "品牌策划的VI、CI、SI、BI是什么意思？ - 知乎",
+      "content": "CI-企业形象 CI-企业形象CI:CORPORATE IMAGE 企业形象，是指通过打造良好企业形象，形成个性化品牌的一种营销理念。CI主要包括三部分，即MI (理念识别) 、BI (行为识别)VI (视觉识别)。其中核心 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/608387876",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.jetbrains.com/teamcity/ci-cd-guide/ci-cd-best-practices/",
+      "title": "Best Practices for Successful CI/CD | TeamCity CI/CD Guide",
+      "content": "Secure your pipeline; Stick to your process; Monitor and measure your pipeline; Make it a team effort; Why follow CI/CD best practices? How to implement ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.jetbrains.com",
+        "/teamcity/ci-cd-guide/ci-cd-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/263829434",
+      "title": "品牌策划、品牌形象设计中的CI SI VI系统分别是指什么，三者之间有怎 …",
+      "content": "品牌策划、品牌形象设计中的CI SI VI系统分别是指什么，三者之间有怎样的从属关系呢？ CI：也称CIS，是英文Corporate Identity System的缩写，一般译为“企业视觉形象识别系统”； VI：又称 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/263829434",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/strategy-cicd-litmus/cicd-best-practices.html",
+      "title": "Best practices for CI/CD pipelines - AWS Prescriptive Guidance",
+      "content": "Best practices for CI/CD pipelines · Secure the production environment · Create separate accounts for each environment · Restrict personally identifiable ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.aws.amazon.com",
+        "/prescriptive-guidance/latest/strategy-cicd-litmus/cicd-best-practices.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/364824243",
+      "title": "CI 与 CD 的区别是什么？ - 知乎",
+      "content": "1. CI和CD的目的不同 持续交付 （CD）：以全面的版本控制和全面自动化为核心，通过各角色的紧密合作，力图让每个发布都变成可靠且可重复的过程。 持续集成 （CI）：更快速的向生产环境发布，更 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/364824243",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://launchdarkly.com/blog/cicd-best-practices-devops/",
+      "title": "Ultimate Guide to CI/CD Best Practices to Streamline DevOps",
+      "content": "1. Commit frequently · 2. Optimize pipeline stages · 3. Build code artifacts once · 4. Automate tests · 6. Use shared pipelines (DRY) · 7. Take a ...",
+      "publishedDate": "2024-07-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "launchdarkly.com",
+        "/blog/cicd-best-practices-devops/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-07-09 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/512283745",
+      "title": "什么是SI、VI、CI？区别在哪里？ - 知乎",
+      "content": "什么是SI 设计？它和VI 设计的区别是什么？ 自从广告产生之后，从最简单的平面海报逐渐衍生出一系列的企业识别设计，有LOGO设计，CI设计，VI视觉设计，UI设计，现在又有了一种新的视觉识别设 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/512283745",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://codefresh.io/learn/ci-cd/11-ci-cd-best-practices-for-devops-success/",
+      "title": "11 CI/CD Best Practices for DevOps Success - Codefresh",
+      "content": "11 CI/CD Best Practices for DevOps Success · 1. Commit Early, Commit Often · 2. Build Only Once · 3. Use Shared Pipelines (DRY) · 4. Take a Security-First Approach.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codefresh.io",
+        "/learn/ci-cd/11-ci-cd-best-practices-for-devops-success/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/58562833",
+      "title": "持续改善工程师（CI工程师）前景怎么样？ - 知乎",
+      "content": "持续改善工程师 （CI工程师）主要负责对生产流程进行细致的诊断与优化，包括发现流程中的瓶颈、利用 PDCA循环 、 Kaizen 、 精益生产 和 六西格玛 [1] 等工具来持续降低成本、提高产品质量和生产效率 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/58562833",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.databricks.com/aws/en/dev-tools/ci-cd/best-practices",
+      "title": "Best practices and recommended CI/CD workflows on Databricks",
+      "content": "This page describes best practices to help you design and build robust, customized CI/CD pipelines that align with your unique needs and constraints.",
+      "publishedDate": "2026-03-11T13:36:40.342708",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.databricks.com",
+        "/aws/en/dev-tools/ci-cd/best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-03-11 13:36:40"
+    },
+    {
+      "url": "https://www.zhihu.com/question/364958672",
+      "title": "Ciallo～ (∠・ω< )⌒★是什么意思? - 知乎",
+      "content": "ciallo是cia和allo的结合，cia指的是CIA（米力坚情报局），allo是紧密相连的意思。连起来就是CIA紧密监视你，相当于FBI warning，所以如果有人回你“Ciallo～ (∠・ω< )⌒☆”时一定要小心",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/364958672",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/gitlab/comments/16z273y/gitlab_cicd_best_practices_i_recommend_after_2/",
+      "title": "GitLab CI/CD Best Practices I Recommend After 2 Years of Experience",
+      "content": "I've actually primarily used CI/CD workflow (Agent injects kubeconfig into the pipeline and then you can use kubectl to deploy your manifests) ...",
+      "publishedDate": "2023-10-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/gitlab/comments/16z273y/gitlab_cicd_best_practices_i_recommend_after_2/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2023-10-03 00:00:00"
+    },
+    {
+      "url": "https://codeigniter.org.cn/userguide3/",
+      "title": "CodeIgniter 用户指南 — CodeIgniter 3.1.5 中文手册|用户手册|用户指 …",
+      "content": "常规主题 CodeIgniter URL 控制器 保留名称 视图 模型 辅助函数 使用 CodeIgniter 类库 创建类库 使用 CodeIgniter 驱动器 创建驱动器 创建核心系统类 创建附属类 钩子 - 扩展框架核心 自动加载资源 公共 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codeigniter.org.cn",
+        "/userguide3/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://graphite.com/guides/in-depth-guide-ci-cd-best-practices",
+      "title": "CI/CD best practices - Graphite",
+      "content": "Automate everything: Automation is the backbone of CI/CD. · Maintain a code repository: All production code should be stored in a version-controlled repository.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "graphite.com",
+        "/guides/in-depth-guide-ci-cd-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/657777758",
+      "title": "论文答辩时统计学老师说论文数据中p值与OR值及OR值95%CI逻辑不 …",
+      "content": "论文答辩时统计学老师说论文数据中p值与OR值及OR值95%CI逻辑不符，怎么解决？",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/657777758",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.gravitee.io/blog/reliable-ci-cd-pipelines-faster-software-releases",
+      "title": "How to Build Scalable CI/CD Pipelines: Best Practices for 2025",
+      "content": "Top 5 Practices for Building High-Performance CI CD Pipelines · Modular Approach: In a modular approach, the pipeline is broken into smaller, ...",
+      "publishedDate": "2024-10-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.gravitee.io",
+        "/blog/reliable-ci-cd-pipelines-faster-software-releases",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-10-20 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/480584925",
+      "title": "请教一下各位大佬，刘禹锡是读xī还是cì？ - 知乎",
+      "content": "〇、先说结论 「裘锡圭」、「余嘉锡」、「刘禹锡」的「锡」读 xī。 「封锡」、「赏锡」、「加九锡」的「锡」读 xī。 「锡尔介圭」、「锡山土田」、「肇锡余以嘉名」、「孝子不匮，永锡尔类」的「 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/480584925",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://gartsolutions.medium.com/building-an-effective-ci-cd-pipeline-a-comprehensive-guide-bb07343973b7",
+      "title": "Building an Effective CI/CD Pipeline: A Comprehensive Guide",
+      "content": "11 Sept 2023 ... Best Practices and Tips · Scalability and Performance Optimization · Monitoring and Logging · Handling Database Migrations · Collaboration and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "gartsolutions.medium.com",
+        "/building-an-effective-ci-cd-pipeline-a-comprehensive-guide-bb07343973b7",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.docker.com/guides/kube-deploy/",
+      "title": "Deploy to Kubernetes | Docker Docs",
+      "content": "You'll use Docker Desktop's built in Kubernetes environment right on your development machine to deploy your application, before handing it off to run on a ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.docker.com",
+        "/guides/kube-deploy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        1
+      ],
+      "score": 4.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://kubernetes.io/docs/concepts/workloads/controllers/deployment/",
+      "title": "Deployments - Kubernetes",
+      "content": "Feb 26, 2026 · A Deployment provides declarative updates for Pods and ReplicaSets. You describe a desired state in a Deployment, and the Deployment Controller changes the actual state to the desired …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "kubernetes.io",
+        "/docs/concepts/workloads/controllers/deployment/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        3
+      ],
+      "score": 1.6666666666666665,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.docker.com/desktop/use-desktop/kubernetes/",
+      "title": "Kubernetes | Docker Docs",
+      "content": "Docker Desktop includes a standalone Kubernetes server and client, as well as Docker CLI integration, enabling local Kubernetes development and testing directly on your machine. The Kubernetes server …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.docker.com",
+        "/desktop/use-desktop/kubernetes/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        9,
+        4
+      ],
+      "score": 0.7222222222222222,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/codex/deploy-a-simple-application-with-docker-and-kubernetes-1a7098b258e4",
+      "title": "Deploy a Simple Application with Docker and Kubernetes - Medium",
+      "content": "A practical guide to deploying a simple microservices-based application using Kubernetes, covering Pods, Services, Deployments, and Ingress.",
+      "publishedDate": "2024-03-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/codex/deploy-a-simple-application-with-docker-and-kubernetes-1a7098b258e4",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-03-20 00:00:00"
+    },
+    {
+      "url": "https://dev.to/abhay_yt_52a8e72b213be229/how-to-deploy-docker-images-in-kubernetes-step-by-step-guide-2jj0",
+      "title": "How to Deploy Docker Images in Kubernetes: Step-by-Step Guide",
+      "content": "Dec 23, 2024 · In this article, we’ll explore how to use Docker images in Kubernetes deployments and provide step-by-step instructions for deploying applications with Docker images in a Kubernetes cluster.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/abhay_yt_52a8e72b213be229/how-to-deploy-docker-images-in-kubernetes-step-by-step-guide-2jj0",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.freecodecamp.org/news/deploy-docker-image-to-kubernetes/",
+      "title": "How to Deploy an Application to a Kubernetes Cluster",
+      "content": "Aug 22, 2023 · In this tutorial, I am going to help you understand the simplicity of Kubernetes, so get ready. We'll first take a Node application and package it using Docker. Then, I'll show you how to use …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.freecodecamp.org",
+        "/news/deploy-docker-image-to-kubernetes/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.c-sharpcorner.com/article/how-to-deploy-containerized-applications-using-docker-and-kubernetes-step-by-ste/",
+      "title": "How to Deploy Containerized Applications Using Docker and Kubernetes …",
+      "content": "Deploy containerized apps efficiently with Docker and Kubernetes! This guide provides a step-by-step walkthrough, from Dockerfile creation to Kubernetes deployment.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.c-sharpcorner.com",
+        "/article/how-to-deploy-containerized-applications-using-docker-and-kubernetes-step-by-ste/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.qovery.com/blog/how-to-deploy-a-docker-container-on-kubernete",
+      "title": "How to Deploy a Docker Container on Kubernetes: Step-by ... - Qovery",
+      "content": "The Traditional 6-Step Manual Deployment Process · Step 1: Create and Build the Docker Image · Step 2: Push the Image to a Container Registry · Step 3: Define ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.qovery.com",
+        "/blog/how-to-deploy-a-docker-container-on-kubernete",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/devops/how-to-use-docker-desktop-to-deploy-kubernetes-clusters/",
+      "title": "How To Use Docker Desktop To Deploy Kubernetes Clusters ?",
+      "content": "Jul 23, 2025 · Docker Desktop has revolutionized local development environments by seamlessly integrating Kubernetes, a powerful container orchestration platform. This article gives an idea of how …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/devops/how-to-use-docker-desktop-to-deploy-kubernetes-clusters/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/docker/from-zero-to-kubernetes-a-beginners-guide-to-orchestrating-docker-containers-leg",
+      "title": "From Zero to Kubernetes: A Beginner's Guide to Orchestrating ...",
+      "content": "From Zero to Kubernetes: A Beginner's Guide to Orchestrating Docker Containers · 1. Install Minikube & kubectl · 2. Create a Deployment YAML · 3.",
+      "publishedDate": "2025-05-31T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/docker/from-zero-to-kubernetes-a-beginners-guide-to-orchestrating-docker-containers-leg",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-05-31 00:00:00"
+    },
+    {
+      "url": "https://psb.hosting/en/blogs/how-to-deploy-docker-containers-in-kubernetes-a-step-by-step-guide",
+      "title": "How to deploy Docker containers in Kubernetes: a step-by-step guide",
+      "content": "May 8, 2025 · Step-by-step instructions for deploying Docker containers in Kubernetes. Learn the essentials of setup, configuration, and launching containers in a cluster.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "psb.hosting",
+        "/en/blogs/how-to-deploy-docker-containers-in-kubernetes-a-step-by-step-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.groundcover.com/learn/kubernetes/kubernetes-vs-docker",
+      "title": "Kubernetes vs Docker: Key Differences & How They Work",
+      "content": "That's where Kubernetes steps in as a container orchestration platform. It automatically manages deployment, scaling, and self-heals when containers fail. This ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.groundcover.com",
+        "/learn/kubernetes/kubernetes-vs-docker",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://labex.io/tutorials/kubernetes-how-to-deploy-apps-with-docker-and-kubernetes-392975",
+      "title": "How to Deploy Apps with Docker and Kubernetes | LabEx",
+      "content": "Learn essential container deployment techniques using Docker and Kubernetes, covering installation, workflow, and best practices for modern software development.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "labex.io",
+        "/tutorials/kubernetes-how-to-deploy-apps-with-docker-and-kubernetes-392975",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.csdn.net/qq_41803278/article/details/156115984",
+      "title": "Kubernetes Deployment：管理Docker应用生命周期实战 - CSDN博客",
+      "content": "Kubernetes Deployment是一种用于声明式地管理Pod和ReplicaSet的API对象。简单来说，它可以帮助我们定义应用的期望状态，比如运行多少个相同的Pod副本，使用 ...",
+      "publishedDate": "2025-12-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.csdn.net",
+        "/qq_41803278/article/details/156115984",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-12-21 00:00:00"
+    },
+    {
+      "url": "https://www.gravitee.io/blog/deploy-first-application-kubernetes-step-by-step-tutorial",
+      "title": "Master Kubernetes: Deploy Your First App with This Simple Guide",
+      "content": "Kubernetes automates deployment, scaling, and management of containerized applications. · Pods, Deployments, and Services are core building ...",
+      "publishedDate": "2024-04-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.gravitee.io",
+        "/blog/deploy-first-application-kubernetes-step-by-step-tutorial",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-04-11 00:00:00"
+    },
+    {
+      "url": "https://www.cherryservers.com/blog/deploy-docker-container-on-kubernetes",
+      "title": "How to Deploy a Docker Container on Kubernetes: Step-by-Step Guide",
+      "content": "Jan 30, 2025 · Learn how to deploy a Docker container on Kubernetes with a step-by-step guide, from building an image to configuring YAML files and accessing your app.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cherryservers.com",
+        "/blog/deploy-docker-container-on-kubernetes",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6TpXObxxFOU",
+      "title": "Deploy Containers on Kubernetes (Docker Beginner to Pro - YouTube",
+      "content": "Deploying the sample application from DevOps Directive's \"Docker Beginner to Pro\" course to a Kubernetes cluster running on Civo Cloud.",
+      "publishedDate": "2024-04-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=6TpXObxxFOU",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-04-19 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/404269431",
+      "title": "DevOps和GitOps有什么区别？ - 知乎",
+      "content": "GitOps 是实现 DevOps 的方法之一。 GitOps 以 Git 作为唯一可信源，并结合一些工具例如 FluxCD 或 ArgoCD 来实现持续部署。 此外，GitOps 和 DevOps 实际上还涉及到不同的领域，例如： 持续构建 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/404269431",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://about.gitlab.com/topics/gitops/gitops-workflow/",
+      "title": "What is a GitOps workflow? - GitLab",
+      "content": "A GitOps workflow is a method of managing infrastructure and applications using Git repositories, configuration files, and CI/CD pipelines to ensure automation, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "about.gitlab.com",
+        "/topics/gitops/gitops-workflow/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/352323871",
+      "title": "GitOps 到底是什么，与 DevOps 有什么区别？ - 知乎",
+      "content": "什么是GitOps 持续的GitOps，新时代的DevOps实践，通过Kubernetes集群来实现基于git的全自动化的流程来提高交付速度。简单地说，GitOps是使用Git拉请求管理基础设施部署和软件部署的艺术和科学 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/352323871",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.redhat.com/en/topics/devops/what-is-gitops-workflow",
+      "title": "What is a GitOps workflow? - Red Hat",
+      "content": "To roll out a new release using a GitOps workflow, a pull request is made in Git, which makes a change to the declared state of the cluster. The ...",
+      "publishedDate": "2024-05-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.redhat.com",
+        "/en/topics/devops/what-is-gitops-workflow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-05-14 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/556284909",
+      "title": "GitOps 具体含义是什么？ - 知乎",
+      "content": "GitOps 是一种自动化和管理基础架构和应用程序的模型，通过许多团队已经使用的相同 DevOps 最佳实践来形成的模型，例如版本控制、代码审查和 CI/CD 流水线。在实施 DevOps 时，我们找到了自动 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/556284909",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.harness.io/blog/what-is-the-gitops-workflow",
+      "title": "The GitOps Workflow - Harness",
+      "content": "These pipelines automate the process of building, testing, and deploying applications and infrastructure changes. In a CI/CD pipeline:.",
+      "publishedDate": "2024-07-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.harness.io",
+        "/blog/what-is-the-gitops-workflow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-07-22 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/column/c_1680623804882276352",
+      "title": "GitOps最佳实践 - 知乎",
+      "content": "Zhihu is a Chinese Q&A platform fostering knowledge sharing and community engagement with high-quality content and professional discussions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/column/c_1680623804882276352",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://codefresh.io/learn/gitops/gitops-workflow-vs-traditional-workflow-what-is-the-difference/",
+      "title": "GitOps Workflow vs. Traditional Workflow: What Is the Difference?",
+      "content": "GitOps is a set of best practices that makes the development workflow simpler, more efficient, and more consistent. It describes all changes to applications and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codefresh.io",
+        "/learn/gitops/gitops-workflow-vs-traditional-workflow-what-is-the-difference/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/645002527",
+      "title": "云原生明星创业公司 Weaveworks 宣布倒闭，是云原生走下神坛还是 …",
+      "content": "DevOps 技术与开源布道师。 年前看到了这个消息，说实话有点震撼，19 年研究 GitOps 的时候，了解到了这家公司，才知道 GitOps 这个理念是 Weaveworks 提出的，而且还开源了 Flux，贡献给了 CNCF …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/645002527",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@hariharan.eswaran/gitops-workflow-bcb6cfef24e3",
+      "title": "GitOps Workflow - by Hariharan Eswaran - Medium",
+      "content": "GitOps automates deployment by using Git repositories as the single source of truth for infrastructure and application states.",
+      "publishedDate": "2025-05-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@hariharan.eswaran/gitops-workflow-bcb6cfef24e3",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-05-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/529824068",
+      "title": "GitOps和DevOps两者之间的关系是什么？ - 知乎",
+      "content": "GitOps and DevOps are two practices in software development. GitOps emphasizes automation, consistency, and traceability through Git, complementing traditional DevOps principles.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/529824068",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://terrateam.io/blog/gitops-workflow",
+      "title": "GitOps Workflow Guide: Components, Tools, and Diagram - Terrateam",
+      "content": "Learn what a GitOps workflow is, with a clear GitOps workflow diagram, the key components, and the tools teams use to ship changes safely ...",
+      "publishedDate": "2026-01-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "terrateam.io",
+        "/blog/gitops-workflow",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-01-27 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/586267933",
+      "title": "gitlab + jenkins + k8s + harbor 如何打通运用？ - 知乎",
+      "content": "Feb 25, 2023 · jenkins可以不要的。 直接用 gitlab-ci，编译，打包都在k8s里面进行，打包容器镜像可以用 buildx。打包完成后镜像推到harbor即可。 gitlab-ci有个好处是，你可以建立一个项目，里面保存 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/586267933",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://developer.hashicorp.com/well-architected-framework/define-and-automate-processes/process-automation/gitops",
+      "title": "GitOps workflow | Well-Architected Framework - HashiCorp Developer",
+      "content": "GitOps is a deployment methodology that uses Git repositories as the single source of truth for both application code and infrastructure configuration.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "developer.hashicorp.com",
+        "/well-architected-framework/define-and-automate-processes/process-automation/gitops",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/614060234",
+      "title": "如何 使用FluxCD实现GitOps持续交付Kubernetes应用程序？",
+      "content": "GitOps 通过提供一致的、可追溯的配置管理方法，增强了系统的一致性和可靠性，同时也提高了安全性和开发者体验。 Argo CD 和 Flux CD 是实现 GitOps 的两种流行工具，它们各自有不同的特性和优 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/614060234",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.gitops.tech/",
+      "title": "GitOps | GitOps is Continuous Deployment for cloud native ...",
+      "content": "... GitOps workflow when you are already actively employing DevOps techniques. So, is GitOps basically NoOps? You can use GitOps to implement NoOps, but it ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.gitops.tech",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/768884868",
+      "title": "如何使用 Jenkins、k8s 和 ArgoCD 搭建持续集成和持续部署（CI/CD） …",
+      "content": "jenkins-gitops-k8s 仓库包含了 Deployment.yml 和 Jenkinsfile 文件，分别用于定义 Kubernetes 部署和更新服务配置的 Jenkins 流水线。 文章详细说明了如何在 Jenkins 中设置凭据、创建和启动 Jenkins 流 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/768884868",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.clutchevents.co/resources/getting-started-with-gitops-workflows-managing-infrastructure-and-application-delivery-with-git",
+      "title": "Best Practices for GitOps Workflows: Managing Infrastructure and ...",
+      "content": "8 Sept 2025 ... Quick Start Guide to GitOps · Set up a Git Repository: Start by creating a Git repository to store your Kubernetes manifests, Helm charts, or ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.clutchevents.co",
+        "/resources/getting-started-with-gitops-workflows-managing-infrastructure-and-application-delivery-with-git",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/people/wei-18-43",
+      "title": "王炜 - 知乎",
+      "content": "Jan 25, 2023 · 我建议你按照 Docker、K8s 和 GitOps 的学习路径。 Docker Docker 是云原生技术的基础，你可以通过 Docker 官网的教程来一步一步学习。 在这里，你需要掌握的重点是： 怎么把业务代 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/people/wei-18-43",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/ep98-gitops-workflow-simplified-visual",
+      "title": "EP98: GitOps Workflow - Simplified Visual Guide",
+      "content": "GitOps brought a shift in how software and infrastructure are managed with Git as the central hub for managing and automating the entire lifecycle of ...",
+      "publishedDate": "2024-02-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.bytebytego.com",
+        "/p/ep98-gitops-workflow-simplified-visual",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-02-10 00:00:00"
+    }
+  ],
+  "total_articles": 57,
+  "saved_at": "2026-03-18T21:36:47.183635"
+}

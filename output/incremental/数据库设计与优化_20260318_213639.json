@@ -1,0 +1,1597 @@
+{
+  "topic": "数据库设计与优化",
+  "topic_id": "database-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/1950637239068516704",
+      "title": "mulitsim14 Problem accessing the database访问数据库出现问题？",
+      "content": "Sep 14, 2025 · mulitsim14 Problem accessing the database访问数据库出现问题？ 请问有朋友遇到过这个问题嘛？ 系统是win11，打开multisim7-8次，可能只有一次能正常启动，元件库里面有默认的仿真 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1950637239068516704",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/analytics-vidhya/database-normalization-vs-denormalization-a42d211dd891",
+      "title": "Database Normalization vs. Denormalization | by Ehsan Maiqani",
+      "content": "Normalization increases the number of tables and joins. In contrast, denormalization reduces the number of tables and joins. Disk space is ...",
+      "publishedDate": "2020-03-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/analytics-vidhya/database-normalization-vs-denormalization-a42d211dd891",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2020-03-30 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/635332426",
+      "title": "知乎 - 有问题，就会有答案",
+      "content": "",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/635332426",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://codilime.com/blog/normalization-vs-denormalization-in-databases/",
+      "title": "Normalization vs. Denormalization in Databases - CodiLime",
+      "content": "2 Sept 2024 ... In databases, denormalization means merging tables or adding redundant data to speed up data retrieval, even if it sacrifices some neatness and consistency.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codilime.com",
+        "/blog/normalization-vs-denormalization-in-databases/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/592782024",
+      "title": "CMU 15445/15645 Database Systems 存活指北",
+      "content": "May 28, 2023 · 前言 这学期因为得知是 Andy 教课, 特意选修了 15445/15645Intro to Database Systems. 总体来说体验还是非常不错的, 教授是真的懂数据库这个话题. 在教学基本知识的同时, 还能不时地给 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/592782024",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dbms/difference-between-normalization-and-denormalization/",
+      "title": "Normalization vs. Denormalization - GeeksforGeeks",
+      "content": "The key difference is that normalisation reduces redundancy by organising data into smaller, well-structured tables, while denormalisation ...",
+      "publishedDate": "2026-01-31T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/dbms/difference-between-normalization-and-denormalization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2026-01-31 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/38070551",
+      "title": "写论文，有好用的国际商科数据库（database）推荐？",
+      "content": "群主简单介绍： 这个也是有很多很新的文献，使用方便快捷，多个学科都可以用。写论文必备的网站，在国内也有很多小伙伴会用呢。真的真的不用忘了查这个数据库，都要长点心哈。 3、JSTOR 数据库 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/38070551",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://celerdata.com/glossary/normalization-vs-denormalization-the-trade-offs-you-need-to-know",
+      "title": "Normalization vs Denormalization: The Trade-offs You Need to Know",
+      "content": "Normalization reduces redundancy by splitting data into multiple related tables. Denormalization does the opposite—merging tables and ...",
+      "publishedDate": "2025-01-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "celerdata.com",
+        "/glossary/normalization-vs-denormalization-the-trade-offs-you-need-to-know",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-01-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/557214882",
+      "title": "personality database网站如何打开? - 知乎",
+      "content": "personality database网站打不开，显示403错误。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/557214882",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.couchbase.com/blog/normalization-vs-denormalization/",
+      "title": "Data Normalization vs. Denormalization Comparison - Couchbase",
+      "content": "Unlike normalization, which structures data to eliminate duplication and maintain consistency, denormalization reduces the need for complex ...",
+      "publishedDate": "2025-02-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.couchbase.com",
+        "/blog/normalization-vs-denormalization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-02-28 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/267853361",
+      "title": "知乎 - 有问题，就会有答案",
+      "content": "可否用通俗易懂的人话，在不失准确性的基础上，为没看过任何数据库电影也不知道啥是数据库的人，给数据库…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/267853361",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.solarwinds.com/database-optimization/normalize-vs-denormalize-database",
+      "title": "Normalize vs. Denormalize Database: Key Differences - SolarWinds",
+      "content": "Denormalization involves reversing or relaxing higher levels of normalization; transforming a database from fifth normal form (5NF) down to second normal form ( ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.solarwinds.com",
+        "/database-optimization/normalize-vs-denormalize-database",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/499103488",
+      "title": "wolai的database（数据表格）已经上线，值得入手吗？",
+      "content": "wolai的database（数据表格）已经上线，值得入手吗？ 昨晚（2021年11月14日）wolai宣布database开始公测，我试用了一下觉得完成度很可以，目前在用的笔记有印象笔记和飞书文档，后面是不是可以…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/499103488",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/augo_amos/a-guide-to-database-normalization-denormalization-with-visual-examples-and-practical-use-cases-npd",
+      "title": "A Guide to Database Normalization & Denormalization (With Visual ...",
+      "content": "3 Sept 2025 ... Normalization is the process of organizing data to minimize redundancy and improve integrity. It involves splitting tables and defining ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/augo_amos/a-guide-to-database-normalization-denormalization-with-visual-examples-and-practical-use-cases-npd",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/19883454/answers/updated",
+      "title": "内存数据库 (in-memory database) 的发展现状和前景如何？",
+      "content": "内存数据库 (in-memory database) 的发展现状和前景如何？ 内存数据库是指一种将全部内容存放在内存中，而非传统数据库那样存放在外部存储器中的数据库。 内存数据库指的是所有的数据访问控制都 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19883454/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/database-schema-design-simplified",
+      "title": "Database Schema Design Simplified: Normalization vs ...",
+      "content": "Denormalization prioritizes read efficiency, simplicity of access, and performance under load. In this article, we'll look into both of them in ...",
+      "publishedDate": "2025-06-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.bytebytego.com",
+        "/p/database-schema-design-simplified",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-06-12 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/36713411",
+      "title": "你经常使用的数据库管理工具有哪些？ - 知乎",
+      "content": "任何web软件和应用程序都需要强大的数据库管理工具，因此开发者选择一款合适的数据库管理工具尤为重要。本文列出了几款好用的数据库管理工具（有些并非开源或免费），以供开发者们参考选择： 1 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/36713411",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.purestorage.com/purely-technical/denormalized-vs-normalized-data/",
+      "title": "Denormalized vs. Normalized Data | Everpure Blog",
+      "content": "Normalization and denormalization are two key concepts in database design. This blog post delves into their key differences, use cases, ...",
+      "publishedDate": "2024-02-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.purestorage.com",
+        "/purely-technical/denormalized-vs-normalized-data/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-02-13 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/391166818",
+      "title": "Endnote不能连接到在线数据库，请问怎么解决？ - 知乎",
+      "content": "Endnote无法连接在线数据库，解决方法包括检查网络设置、更新软件版本或联系技术支持。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/391166818",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://builtin.com/articles/denormalization",
+      "title": "Database Normalization vs. Denormalization - Built In",
+      "content": "Normalization reduces redundancy by organizing data into separate tables, while denormalization combines tables to speed up queries.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "builtin.com",
+        "/articles/denormalization",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/",
+      "title": "PostgreSQL: The world's most advanced open source database",
+      "content": "1 day ago · The PostgreSQL Global Development Group has released an update to all supported versions of PostgreSQL, including 18.3, 17.9, 16.13, 15.17, and 14.22. This is an out-of-cycle release …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.tigerdata.com/blog/best-practices-for-query-optimization-in-postgresql",
+      "title": "Best Practices for Query Optimization on PostgreSQL - TigerData.com",
+      "content": "In this article, we aim to explore best practices for enhancing query optimization in PostgreSQL. We'll offer insights into optimizing queries, the importance ...",
+      "publishedDate": "2023-12-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tigerdata.com",
+        "/blog/best-practices-for-query-optimization-in-postgresql",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2023-12-08 00:00:00"
+    },
+    {
+      "url": "https://www.postgresql.org/download/",
+      "title": "Downloads - PostgreSQL",
+      "content": "Feb 26, 2026 · PostgreSQL is available for download as ready-to-use packages or installers for various platforms, as well as a source code archive if you want to build it yourself.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/download/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/planner-optimizer.html",
+      "title": "Documentation: 18: 51.5. Planner/Optimizer - PostgreSQL",
+      "content": "The task of the planner/optimizer is to create an optimal execution plan. A given SQL query (and hence, a query tree) can be actually executed in a wide ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/current/planner-optimizer.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/",
+      "title": "Documentation - PostgreSQL",
+      "content": "Feb 26, 2026 · Policies | Code of Conduct | About PostgreSQL | Contact Copyright © 1996-2026 The PostgreSQL Global Development Group",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/postgresql-query-tuning/introduction.html",
+      "title": "Optimizing PostgreSQL query performance - AWS Documentation",
+      "content": "The PostgreSQL optimizer will use those statistics to run the query faster. This guide focuses on best practices for improving the performance of PostgreSQL ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.aws.amazon.com",
+        "/prescriptive-guidance/latest/postgresql-query-tuning/introduction.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/about/",
+      "title": "About - PostgreSQL",
+      "content": "Feb 26, 2026 · The first place to go to for any questions on PostgreSQL is its world-renowned documentation, which discusses how to use PostgreSQL in-depth. We also have many mailing lists …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/about/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/cubbit/optimizing-postgresql-queries-12-indexing-pitfalls-and-how-we-fixed-them-81c25615a84e",
+      "title": "Optimizing PostgreSQL queries: 12 indexing pitfalls and how we ...",
+      "content": "When checking PostgreSQL query plans, do it on well-populated tables, ideally with realistic data distributions. On small or empty tables, ...",
+      "publishedDate": "2025-05-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/cubbit/optimizing-postgresql-queries-12-indexing-pitfalls-and-how-we-fixed-them-81c25615a84e",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-05-21 00:00:00"
+    },
+    {
+      "url": "https://www.postgresql.org/download/windows/",
+      "title": "Windows installers - PostgreSQL",
+      "content": "Feb 26, 2026 · This installer is hosted by EDB and not on the PostgreSQL community servers. If you have issues with the website it's hosted on, please contact webmaster@enterprisedb.com.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/download/windows/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/PostgreSQL/comments/1e6ug0s/any_tools_or_resources_to_help_with_query/",
+      "title": "Any tools or resources to help with query optimization? : r/PostgreSQL",
+      "content": "I'm seeking advice on third-party tools that specialize in PostgreSQL query optimization and monitoring.",
+      "publishedDate": "2024-07-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/PostgreSQL/comments/1e6ug0s/any_tools_or_resources_to_help_with_query/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-07-19 00:00:00"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/index.html",
+      "title": "PostgreSQL 18.3 Documentation",
+      "content": "Copyright © 1996–2026 The PostgreSQL Global Development Group Legal Notice Table of Contents Preface 1. What Is PostgreSQL? 2. A Brief History of PostgreSQL 3. Conventions 4. Further …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/current/index.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/performance-tips.html",
+      "title": "Documentation: 18: Chapter 14. Performance Tips - PostgreSQL",
+      "content": "Query performance can be affected by many things. Some of these can be controlled by the user, while others are fundamental to the underlying design of the ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/current/performance-tips.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/current/tutorial.html",
+      "title": "PostgreSQL: Documentation: 18: Part I. Tutorial",
+      "content": "Feb 26, 2026 · The tutorial is intended to give an introduction to PostgreSQL, relational database concepts, and the SQL language. We assume some general knowledge about how to use computers …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/current/tutorial.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.enterprisedb.com/blog/postgresql-query-optimization-performance-tuning-with-explain-analyze",
+      "title": "Query Performance Tuning in PostgreSQL: EXPLAIN ANALYZE Guide",
+      "content": "18 Sept 2024 ... To monitor the effects of tuning on your PostgreSQL database, utilize the following tools and techniques: pg_stat_statements: This extension ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.enterprisedb.com",
+        "/blog/postgresql-query-optimization-performance-tuning-with-explain-analyze",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/about/news/postgresql-17-released-2936/",
+      "title": "PostgreSQL 17 Released!",
+      "content": "Sep 26, 2024 · \"PostgreSQL 17 highlights how the global open source community, which drives the development of PostgreSQL, builds enhancements that help users at all stages of their database …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/about/news/postgresql-17-released-2936/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/philip_mcclarence_2ef9475/postgresql-query-optimization-10-techniques-that-actually-work-3i8b",
+      "title": "PostgreSQL Query Optimization: 10 Techniques That Actually Work",
+      "content": "PostgreSQL Query Optimization: 10 Techniques That Actually Work · 1. Read EXPLAIN ANALYZE Output Properly · 2. Fix Missing Indexes (The Right Ones).",
+      "publishedDate": "2026-03-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/philip_mcclarence_2ef9475/postgresql-query-optimization-10-techniques-that-actually-work-3i8b",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2026-03-08 00:00:00"
+    },
+    {
+      "url": "https://www.postgresql.org/about/news/postgresql-18-released-3142/",
+      "title": "PostgreSQL 18 Released!",
+      "content": "Sep 25, 2025 · PostgreSQL 18 introduces oauth authentication, which lets users authenticate using OAuth 2.0 mechanisms supported through PostgreSQL extensions. Additionally, PostgreSQL 18 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/about/news/postgresql-18-released-3142/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.oreilly.com/library/view/postgresql-query-optimization/9781484268858/",
+      "title": "PostgreSQL Query Optimization: The Ultimate Guide to Building ...",
+      "content": "Identify optimization goals in OLTP and OLAP systems · Distinguish between short queries and long queries · Choose the right optimization technique for each query ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.oreilly.com",
+        "/library/view/postgresql-query-optimization/9781484268858/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.postgresql.org/docs/online-resources/",
+      "title": "PostgreSQL: Tutorials & Other Resources",
+      "content": "Feb 26, 2026 · PostgreSQL: Tutorials & Other Resources Tutorials & Other Resources",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.postgresql.org",
+        "/docs/online-resources/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://towardsdatascience.com/query-optimization-for-mere-humans-in-postgresql-875ab864390a/",
+      "title": "Query Optimization for Mere Humans in PostgreSQL",
+      "content": "Good optimization options · Picking the right scan method. · Picking the right join method. · Picking the right join order. · Push Filters as ...",
+      "publishedDate": "2024-12-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "towardsdatascience.com",
+        "/query-optimization-for-mere-humans-in-postgresql-875ab864390a/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-12-03 00:00:00"
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/dbms/indexing-in-databases-set-1/",
+      "title": "Indexing in Databases - GeeksforGeeks",
+      "content": "Mar 6, 2026 · There are different types of indexing techniques, each optimized for specific use cases. 1. Clustered Indexing stores related records together in the same file, reducing search time and …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/dbms/indexing-in-databases-set-1/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        6
+      ],
+      "score": 2.3333333333333335,
+      "category": "general",
+      "publishedDate": "2026-03-06T00:00:00",
+      "pubdate": "2026-03-06 00:00:00"
+    },
+    {
+      "url": "https://www.developernation.net/blog/8-indexing-strategies-to-optimize-database-performance/",
+      "title": "8 Indexing Strategies to Optimize Database Performance",
+      "content": "Apr 4, 2024 · By organizing and structuring your data in a way that facilitates quick retrieval, indexing can make a big difference in how well your database performs. Here, we’ll explore some strategies to …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.developernation.net",
+        "/blog/8-indexing-strategies-to-optimize-database-performance/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        10
+      ],
+      "score": 1.2,
+      "category": "general",
+      "publishedDate": "2024-04-04T00:00:00",
+      "pubdate": "2024-04-04 00:00:00"
+    },
+    {
+      "url": "https://blog.bytebytego.com/p/database-indexing-strategies",
+      "title": "Database Indexing Strategies - ByteByteGo Newsletter",
+      "content": "This article provides an in-depth look at index architecture and discusses best practices to help us design effective indexes to meet the needs of our ...",
+      "publishedDate": "2023-07-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.bytebytego.com",
+        "/p/database-indexing-strategies",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2023-07-06 00:00:00"
+    },
+    {
+      "url": "https://medium.com/@artemkhrenov/database-indexing-strategies-b-tree-hash-and-specialized-indexes-explained-95a3e5e3b632",
+      "title": "Database Indexing Strategies: B-Tree, Hash, and Specialized ...",
+      "content": "B-Tree indexes handle most scenarios with their balanced structure and support for range queries. Hash indexes provide fast exact-match lookups ...",
+      "publishedDate": "2025-11-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@artemkhrenov/database-indexing-strategies-b-tree-hash-and-specialized-indexes-explained-95a3e5e3b632",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-11-03 00:00:00"
+    },
+    {
+      "url": "https://teachmeidea.com/database-indexing-strategies/",
+      "title": "Database Indexing Strategies for Database Management",
+      "content": "Jan 23, 2026 · This article explains database indexing strategies with a focus on B-Tree, Hash, GIN, and GiST indexes. The goal is not to memorize definitions, but to understand when each index type …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "teachmeidea.com",
+        "/database-indexing-strategies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.crownrms.com/hk/en/insights/data-indexing-strategies/",
+      "title": "Data Indexing Strategies for Faster & Efficient Retrieval",
+      "content": "Database indexing strategies are specialised data structures designed to enhance query performance and speed up data retrieval operations within ...",
+      "publishedDate": "2024-10-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.crownrms.com",
+        "/hk/en/insights/data-indexing-strategies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-10-22 00:00:00"
+    },
+    {
+      "url": "https://backendbytes.com/articles/database-indexing-strategies/",
+      "title": "Database Indexing Strategies: B-Trees, GIN, GiST, and Production …",
+      "content": "Mar 1, 2026 · A deep dive into database indexing — from B-tree internals and composite index ordering to GIN indexes for full-text search, partial indexes for hot paths, and the operational patterns that …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "backendbytes.com",
+        "/articles/database-indexing-strategies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.acceldata.io/blog/mastering-database-indexing-strategies-for-peak-performance",
+      "title": "Boost Query Performance with Database Indexing: Expert Strategies",
+      "content": "Learn how database indexing, including clustered and non-clustered indexes, enhances query performance. Explore expert strategies for effective index ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.acceldata.io",
+        "/blog/mastering-database-indexing-strategies-for-peak-performance",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://adamdjellouli.com/articles/databases_notes/02_database_design/04_indexing_strategies",
+      "title": "Database Indexing Strategies - adamdjellouli.com",
+      "content": "Sep 20, 2018 · What are the best practices for maintaining indexes, including rebuilding, reorganizing, and regularly reviewing index performance to ensure optimal database efficiency?",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "adamdjellouli.com",
+        "/articles/databases_notes/02_database_design/04_indexing_strategies",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/techblogs/navigating-the-labyrinth-effective-database-indexing-strategies-2oam",
+      "title": "Navigating the Labyrinth: Effective Database Indexing Strategies",
+      "content": "Common Indexing Strategies · 1. Single-Column Indexes · 2. Composite (Multi-Column) Indexes · 3. Unique Indexes · 4. Full-Text Indexes · 5.",
+      "publishedDate": "2025-12-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/techblogs/navigating-the-labyrinth-effective-database-indexing-strategies-2oam",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-12-25 00:00:00"
+    },
+    {
+      "url": "https://www.hostragons.com/en/blog/database-indexing-strategies-and-query-optimization/",
+      "title": "Database Indexing Strategies and Query Optimization",
+      "content": "Mar 21, 2025 · Get in-depth insights into database indexing strategies and query optimization. Improve database performance and speed up queries!",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.hostragons.com",
+        "/en/blog/database-indexing-strategies-and-query-optimization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.baeldung.com/sql/databases-indexing",
+      "title": "How Does Database Indexing Work? Baeldung on SQL",
+      "content": "Apr 16, 2024 · In this article, we discuss why database indexing is vital in optimizing query performance and enhancing the overall efficiency of data retrieval operations. By creating efficient data structures …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.baeldung.com",
+        "/sql/databases-indexing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.singlestore.com/blog/how-database-indexing-techniques-impact-ai-workloads/",
+      "title": "What Is a Database Index? Types, Best Practices & AI Use Cases",
+      "content": "Database indexing best practices · Avoid over-indexing. While indexes can greatly improve data retrieval, too many indexes can slow down write ...",
+      "publishedDate": "2025-08-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.singlestore.com",
+        "/blog/how-database-indexing-techniques-impact-ai-workloads/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-08-18 00:00:00"
+    },
+    {
+      "url": "https://www.c-sharpcorner.com/article/how-to-implement-database-indexing-strategies-for-faster-queries/",
+      "title": "How to Implement Database Indexing Strategies for Faster Queries",
+      "content": "Boost database performance! Learn indexing strategies (single, composite, full-text) to speed up queries, improve scalability, and enhance user experience. Optimize your database now!",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.c-sharpcorner.com",
+        "/article/how-to-implement-database-indexing-strategies-for-faster-queries/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.mongodb.com/docs/manual/applications/indexes/",
+      "title": "Indexing Strategies - Database Manual - MongoDB Docs",
+      "content": "Develop effective indexing strategies by considering query types, read-write ratios, and memory, and profile index configurations to optimize query ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.mongodb.com",
+        "/docs/manual/applications/indexes/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://jsschools.com/web_dev/optimize-database-performance-essential-indexing-/",
+      "title": "Optimize Database Performance: Essential Indexing Strategies to …",
+      "content": "Sep 11, 2025 · Learn essential database indexing strategies to dramatically improve query performance and fix slow web applications. Discover B-tree, composite, and partial indexes with practical SQL …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jsschools.com",
+        "/web_dev/optimize-database-performance-essential-indexing-/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.hellointerview.com/learn/system-design/core-concepts/db-indexing",
+      "title": "Database Indexing for System Design Interviews",
+      "content": "By maintaining separate data structures optimized for searching, indexes allow databases to quickly locate the exact records we need without examining every row ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.hellointerview.com",
+        "/learn/system-design/core-concepts/db-indexing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://datatas.com/indexing-strategies-for-large-databases/",
+      "title": "Indexing Strategies for Large Databases - Datatas",
+      "content": "Understanding indexing strategies is crucial for managing large databases. Proper indexing can significantly improve the performance of database queries, enhance data retrieval times, and optimize …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "datatas.com",
+        "/indexing-strategies-for-large-databases/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    }
+  ],
+  "total_articles": 58,
+  "saved_at": "2026-03-18T21:36:39.219137"
+}

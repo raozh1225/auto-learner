@@ -1,0 +1,1646 @@
+{
+  "topic": "需求分析方法论",
+  "topic_id": "req-analysis-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/463332914",
+      "title": "如何生成python项目需要的最小requirements.txt文件？ - 知乎",
+      "content": "2、生成requirements.txt 在终端中输入 pip freeze > requirements.txt，可在工程目录下生成 requirements.txt 文件，其中包含当前虚拟环境中安装的所有 Python 包及其版本。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/463332914",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/analysts-corner/10-good-practices-for-requirements-analysis-f5c7980528af",
+      "title": "10 Good Practices for Requirements Analysis | by Karl Wiegers",
+      "content": "This article briefly describes ten effective practices that any team can employ during requirements analysis.",
+      "publishedDate": "2025-06-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/analysts-corner/10-good-practices-for-requirements-analysis-f5c7980528af",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-06-15 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/chrome/answer/95346?hl=en&co=GENIE.Platform%3DDesktop",
+      "title": "Download and install Google Chrome",
+      "content": "How to install Chrome Important: Before you download, check if Chrome supports your operating system and you’ve met all other system requirements.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/answer/95346",
+        "",
+        "hl=en&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.requiment.com/requirements-analysis-process-and-techniques/",
+      "title": "Requirements Analysis Process and Techniques - Requiment",
+      "content": "Requirements Analysis Process Best Practices · Stakeholders must be able to communicate needs and requirements using various techniques.",
+      "publishedDate": "2024-04-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.requiment.com",
+        "/requirements-analysis-process-and-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-04-10 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/youtube/answer/72851?hl=en&co=GENIE.Platform%3DDesktop",
+      "title": "YouTube Partner Program overview & eligibility",
+      "content": "The YouTube Partner Program (YPP) gives creators greater access to YouTube resources and monetization features, and access to our Creator Support teams. It also allows revenue sharing from …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/youtube/answer/72851",
+        "",
+        "hl=en&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://datamites.com/blog/effective-requirement-analysis-key-steps-best-practices/",
+      "title": "Effective Requirement Analysis: Key Steps & Best Practices",
+      "content": "12 Sept 2025 ... Learn the key steps and best practices for effective requirement analysis. Explore techniques like BPMN, flowcharts, and gap analysis, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "datamites.com",
+        "/blog/effective-requirement-analysis-key-steps-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/?hl=en",
+      "title": "Google Help",
+      "content": "If you're having trouble accessing a Google product, there's a chance we're currently experiencing a temporary problem. You can check for outages and downtime on the Google Workspace Status …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testmuai.com/learning-hub/requirement-analysis/",
+      "title": "What Is Requirement Analysis: Best Practices and Examples",
+      "content": "It is essential to have detailed information on the requirements of the software application before initiating its development so that ...",
+      "publishedDate": "2026-01-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testmuai.com",
+        "/learning-hub/requirement-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2026-01-29 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/612750779",
+      "title": "pip安装requirements.txt出现failed building wheel for ？ - 知乎",
+      "content": "Jul 18, 2023 · 今天从GitHub上下载了一个Python开源项目，配好虚拟环境后进入打算\"pip install -r requirements.txt\"安装，谁知埋头撞墙，第一次遇到这种情况，说是\"要安装Microsoft Visual C++ …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/612750779",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.digitalpolicy.gov.hk/en/our_work/digital_infrastructure/methodology/system_development/doc/G60_Best_Practices_for_Business_Analyst_v1_3.pdf",
+      "title": "best practices for business analyst [g60] - Digital Policy Office",
+      "content": "how the proposed IT system could best fulfil user requirements and ... requirements analysis, design, coding and testing to deliver a.",
+      "publishedDate": "2024-07-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.digitalpolicy.gov.hk",
+        "/en/our_work/digital_infrastructure/methodology/system_development/doc/G60_Best_Practices_for_Business_Analyst_v1_3.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-07-03 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1943418187648595445",
+      "title": "sci投稿论文中Compliance with Ethics Requirements如何写？",
+      "content": "SCI投稿论文中“Compliance with Ethics Requirements”（伦理合规声明）的撰写需严格遵循学术规范，具体要点如下： 基本要求 若研究涉及人类参与者、动物实验或敏感数据（如医疗记录），必须在论文 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1943418187648595445",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.modernrequirements.com/blogs/requirements-analysis/",
+      "title": "Mastering Requirements Analysis",
+      "content": "Top Techniques for Effective Requirements Analysis · Business Process Model and Notation (BPMN): A standardized way to visualize business ...",
+      "publishedDate": "2025-03-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.modernrequirements.com",
+        "/blogs/requirements-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-03-14 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/620393867",
+      "title": "stable diffusion部署环境时一直卡在“installing requirements”?",
+      "content": "stable diffusion部署环境时一直卡在“installing requirements”? 安装stable diffusion部署环境时一直卡在“installing requirements”怎么处理? 显示全部 关注者 25",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/620393867",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/tools-best-practices-streamlining-requirement-analysis-boon-chuan-tan-rsq6c",
+      "title": "Tools and Best Practices for Streamlining Requirement Analysis",
+      "content": "Best Practice 2: Regular Reviews and Validation ... Purpose: Continuously verify and validate requirements with stakeholders throughout the ...",
+      "publishedDate": "2024-07-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.linkedin.com",
+        "/pulse/tools-best-practices-streamlining-requirement-analysis-boon-chuan-tan-rsq6c",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-07-13 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/chrome/a/answer/7100626?hl=en",
+      "title": "Chrome browser system requirements",
+      "content": "Jan 10, 2023 · Your computer should meet the minimum system requirements before you install and use Chrome browser. It's possible that Chrome might install on other platforms or versions not listed here.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/chrome/a/answer/7100626",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://deviniti.com/blog/application-lifecycle-management/requirements-management-best-practices/",
+      "title": "Requirement management process. Top 10 best practices. - Deviniti",
+      "content": "Identify and assign specific roles to team members involved in the requirement-gathering process. This could include a requirements analyst, ...",
+      "publishedDate": "2022-01-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "deviniti.com",
+        "/blog/application-lifecycle-management/requirements-management-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2022-01-30 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/accounts/answer/1350409?hl=en",
+      "title": "Age requirements on Google Accounts",
+      "content": "Service-specific age requirements Some Google services have specific age requirements. Here are a few examples: YouTube: When a YouTube video has been age-restricted, a warning screen is …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/accounts/answer/1350409",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://ashok-s-nair.medium.com/requirements-analysis-methods-and-best-practices-6e0c7cc9ddfa",
+      "title": "Requirements Analysis: Methods and Best Practices",
+      "content": "16 Sept 2023 ... Efficient requirements analysis, driven by best practices, is a cornerstone of successful solution development, enabling stakeholders to deliver ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ashok-s-nair.medium.com",
+        "/requirements-analysis-methods-and-best-practices-6e0c7cc9ddfa",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/47533174.html",
+      "title": "requirement 与 for 还是of连用？_百度知道",
+      "content": "requirement与for、of都可以连用，表示不同的意思。 例如： 1、需要；必需品 Food is a requirement of life.食物是一项生活必需品。 2、要求；必要条件；规定[（＋for)] He has filled all requirements for …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/47533174.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://twproject.com/blog/project-requirements-collect-analyze/",
+      "title": "Project requirements: how to collect and analyze them - Twproject.com",
+      "content": "... practices and market best practices. With the gap analysis with respect to these examples of excellence, possible project requirements can be.",
+      "publishedDate": "2024-10-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "twproject.com",
+        "/blog/project-requirements-collect-analyze/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-10-22 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/538709648",
+      "title": "产品经理先画原型图还是先写PRD？ - 知乎",
+      "content": "图 PRD如何指导产品的研发实现 一份优秀的PRD，通常需要包含以下内容： 文档概述：简要介绍这份文档 项目概述：简要介绍这个项目或功能 产品总体设计：从宏观层面介绍产品方案 产品详细设计：详 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/538709648",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.notion.com/templates/category/product-requirements-doc",
+      "title": "PRD: Product Requirements Doc templates - Notion",
+      "content": "Craft the foundation of your product's success with Notion's PRD templates. Seamlessly blend Requirements Template, Product Specs, and Feature Specifications ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.notion.com",
+        "/templates/category/product-requirements-doc",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/344483422",
+      "title": "产品经理小白该如何练习写PRD? - 知乎",
+      "content": "在此部分直接撰写PRD的修改或者更新内容即可。 由于PRD整体内容偏多，直接将修改内容体现在这一部分，可以大大提高相关参与方检索信息的效率。 3、修改人。 因为各种原因，比如多个产品经理负 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/344483422",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://productschool.com/blog/product-strategy/product-template-requirements-document-prd",
+      "title": "The Only PRD Template You Need (with Example) - Product School",
+      "content": "What is a Product Requirements Document? A PRD is a guide that defines a particular product's requirements, including its purpose, features, ...",
+      "publishedDate": "2025-11-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/blog/product-strategy/product-template-requirements-document-prd",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-11-25 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/22194048",
+      "title": "PRD 文档的形式？ - 知乎",
+      "content": "PRD文档可以梳理产品业务逻辑，记录需求变更内容，管理产品迭代过程，便于部门需求沟通。 PRD文档的好坏直接影响到开发进度、测试质量以及最终的实现效果。 PRD文档是产品经理和开发人员沟 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22194048",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://chatprd.ai/templates",
+      "title": "Product Management Templates — Free Library - ChatPRD",
+      "content": "The PRD (Product Requirement Document) Template isn't just another document; it's a cornerstone for any Product Manager aiming for excellence. This essential ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "chatprd.ai",
+        "/templates",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/19655491",
+      "title": "BRD、MRD 和 PRD 之间的区别与联系有哪些？ - 知乎",
+      "content": "Ctrl+C&Ctrl+v BRD 商业需求文档 Business Requirement Document MRD 市场需求文档 Market Requirement Document PRD 产品需求文档 Product Requirement Document 好了，最好的记忆就一 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19655491",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.atlassian.com/software/confluence/templates/product-requirements",
+      "title": "Product requirements template | Confluence - Atlassian",
+      "content": "Then, in the Success metrics table, list your product or feature-specific goals as well as the metrics you'll use to monitor your success. For example ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/software/confluence/templates/product-requirements",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/500717723455004972.html",
+      "title": "PRD是什么意思 - 百度知道",
+      "content": "Aug 20, 2024 · PRD是什么意思PRD，全称为Product Requirements Document，即产品需求文档，它是产品开发过程中的关键文件，起始于商业需求文档（BRD）和市场需求文档（MRD）的深化描述。 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/500717723455004972.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://miro.com/templates/modular-prd/",
+      "title": "Modular Product Requirement Document Template | Miroverse",
+      "content": "PRD is a document that tells the development team about its purpose, features, functionality, and behavior that must be present in a product release. What's the ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "miro.com",
+        "/templates/modular-prd/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/349779163",
+      "title": "完整的PRD文档包含哪些内容？ - 知乎",
+      "content": "产品需求说明文档（PRD文档）的撰写，可谓是产品经理必备技能，没有之一！ 面试的时候，面试官也会经常问：你写过PRD吗？主要包含哪些内容？那PRD文档如何撰写？主要呈现形式是什么？注意要 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/349779163",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.hustlebadger.com/what-do-product-teams-do/prd-template-examples/",
+      "title": "12x PRD Examples & Real PRD Templates - Hustle Badger",
+      "content": "Product Requirements Documents (PRDs) are one of the key tools that product managers use to communicate what they are building and why: to themselves and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.hustlebadger.com",
+        "/what-do-product-teams-do/prd-template-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/20077825?sort=created",
+      "title": "对于产品经理写PRD到底有多重要？写PRD最重要的事什么？",
+      "content": "所以，写好PRD文档可以算是产品经理的必修功课，但是这门必修功课好像没有什么统一的教程。 现在网络上有非常多的PRD教程，大部分事无巨细，最长的可以分出十几个一级标题，这样“冗长”的PRD …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/20077825",
+        "",
+        "sort=created",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/resource-library/product-requirements-document/",
+      "title": "How To Create a Product Requirements Document - Figma",
+      "content": "A product requirements document (PRD) is a list of design guidelines and ... PRD template example to get you started. What is a product requirements ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/resource-library/product-requirements-document/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/649000539",
+      "title": "作为一名产品经理，你认为写prd重要吗？ - 知乎",
+      "content": "PRD作为产品经理的三大武器（BRD、MRD、PRD）之一，是整个产品管理工作中重要的一份输出成果，本身就是一份很重要的文档，不论企业需不需要、研发看与不看，对产品经理来说，还是得备上一 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/649000539",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://petersuppi.medium.com/%E5%A5%BD%E7%9A%84-prd-%E7%9A%84%E9%97%9C%E9%8D%B5-4f4ae5e8a473",
+      "title": "好的PRD 的關鍵 - Peter Su",
+      "content": "產品需求文件Product Requirement Document （以下簡稱PRD）是每一個產品經理都需要寫的文件。 最近工作上需要Review 產品經理寫的PRD，並設計產品需求 ...",
+      "publishedDate": "2024-07-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "petersuppi.medium.com",
+        "/%E5%A5%BD%E7%9A%84-prd-%E7%9A%84%E9%97%9C%E9%8D%B5-4f4ae5e8a473",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-07-07 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/584517267.html",
+      "title": "什么是PRD、MRD与BRD_百度知道",
+      "content": "Aug 23, 2013 · 1、PRD是产品需求文档。 产品需求文档是将商业需求文档（BRD）和市场需求文档（MRD）用更加专业的语言进行描述。 2、MRD是市场需求文档。 文档在产品项目过程中属于“过程 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/584517267.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://monday.com/blog/rnd/prd-template-product-requirement-document/",
+      "title": "Free PRD Template: Guide to Product Requirements Documents",
+      "content": "2 Sept 2025 ... A product requirements document (PRD) template provides a framework for capturing the specifications of a product, including its purpose, features, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "monday.com",
+        "/blog/rnd/prd-template-product-requirement-document/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://jingyan.baidu.com/article/1876c852791addc80b1376e1.html",
+      "title": "PRD 什么意思 - 百度经验",
+      "content": "PRD一般指产品需求文档。产品需求文档是将商业需求文档（BRD）和市场需求文档（MRD）用更加专业的语言进行描述。 该文档是产品项目由“概念化”阶段进入到“图纸化”阶段的最主要的一个文档。当 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jingyan.baidu.com",
+        "/article/1876c852791addc80b1376e1.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.smartsheet.com/content/free-product-requirements-document-template",
+      "title": "Free Product Requirement Document (PRD) Templates - Smartsheet",
+      "content": "Download free, customizable product requirement templates and examples in Excel, Microsoft Word, and Google Sheets.",
+      "publishedDate": "2024-01-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.smartsheet.com",
+        "/content/free-product-requirements-document-template",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-01-03 00:00:00"
+    },
+    {
+      "url": "https://support.microsoft.com/en-us/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32",
+      "title": "Manage User Accounts in Windows - Microsoft Support",
+      "content": "Learn how to add user accounts in Windows 10 and Windows 11. With an account, each person has separate files, browser favorites, and a private desktop.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.microsoft.com",
+        "/en-us/windows/manage-user-accounts-in-windows-104dc19f-6430-4b49-6a2b-e4dbd1dcdf32",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@silvere.duval/the-step-by-step-guide-to-running-a-user-story-mapping-workshop-b8f6c9a6595b",
+      "title": "The step-by-step guide to running a User Story Mapping workshop",
+      "content": "Based on a real-life example, this template will guide you, step by step, to make your User Story Mapping workshop a success!",
+      "publishedDate": "2024-04-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@silvere.duval/the-step-by-step-guide-to-running-a-user-story-mapping-workshop-b8f6c9a6595b",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-04-18 00:00:00"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/user",
+      "title": "USER | English meaning - Cambridge Dictionary",
+      "content": "USER definition: 1. someone who uses a product, machine, or service: 2. a person who uses a relationship with…. Learn more.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dictionary.cambridge.org",
+        "/dictionary/english/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://uxdesign.cc/how-to-user-story-mapping-workshop-448b58976ff",
+      "title": "How to: user story mapping workshop | by Tobias Holm Jensen",
+      "content": "User Story Mapping can be found on Amazon to about $30. Design sprint can be found on Amazon for about $30 as well.",
+      "publishedDate": "2019-01-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "uxdesign.cc",
+        "/how-to-user-story-mapping-workshop-448b58976ff",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2019-01-16 00:00:00"
+    },
+    {
+      "url": "https://www.oxfordlearnersdictionaries.com/definition/english/user",
+      "title": "user noun - Definition, pictures, pronunciation and usage notes ...",
+      "content": "Definition of user noun in Oxford Advanced Learner's Dictionary. Meaning, pronunciation, picture, example sentences, grammar, usage notes, synonyms and more.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.oxfordlearnersdictionaries.com",
+        "/definition/english/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.easyagile.com/blog/the-ultimate-guide-to-user-story-maps",
+      "title": "The Ultimate Guide to User Story Mapping | Easy Agile",
+      "content": "User story mapping vs event storming. Event storming involves running a workshop with key business stakeholders present. The attendees write ...",
+      "publishedDate": "2024-10-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.easyagile.com",
+        "/blog/the-ultimate-guide-to-user-story-maps",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-10-01 00:00:00"
+    },
+    {
+      "url": "https://en.wiktionary.org/wiki/user",
+      "title": "user - Wiktionary, the free dictionary",
+      "content": "Feb 10, 2026 · user (plural users) One who uses or makes use of something, a consumer or client or an express or implied licensee (free user) or a trespasser. quotations",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wiktionary.org",
+        "/wiki/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.thetriangleoffense.co/user-story-mapping-workshop/",
+      "title": "How To Run a User Story Mapping Workshop (8 steps)",
+      "content": "Tasks: · Write the title of the workshop. · Identify the users in the story mapping. · Describe the overarching scenario for the workshop. · Describe what user ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.thetriangleoffense.co",
+        "/user-story-mapping-workshop/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/User_(computing)",
+      "title": "User (computing) - Wikipedia",
+      "content": "A user is a person who uses a computer or network service. A user typically has a user account and is recognized by the system through a username. [a] Some software products provide services to other …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/User_(computing)",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://agileseekers.com/blog/how-to-facilitate-a-story-mapping-workshop-step-by-step",
+      "title": "How to Facilitate a Story Mapping Workshop Step-by-Step",
+      "content": "Story mapping is more than a sticky-note activity. It helps teams: Shift from feature-thinking to user outcome–thinking; Spot gaps, dependencies ...",
+      "publishedDate": "2025-12-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "agileseekers.com",
+        "/blog/how-to-facilitate-a-story-mapping-workshop-step-by-step",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-12-12 00:00:00"
+    },
+    {
+      "url": "https://www.collinsdictionary.com/dictionary/english/user",
+      "title": "USER definition and meaning | Collins English Dictionary",
+      "content": "A user is a person or thing that uses something such as a place, facility, product, or machine. Beach users have complained about people walking their dogs on the sand.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.collinsdictionary.com",
+        "/dictionary/english/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=m9LBCgY1dNM",
+      "title": "2/6 - Preparing For User Story Mapping Workshop - YouTube",
+      "content": "Before you start building your story map, it's important to set the right foundation. In this video, we'll walk through the key components ...",
+      "publishedDate": "2025-10-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=m9LBCgY1dNM",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-10-07 00:00:00"
+    },
+    {
+      "url": "https://www.thefreedictionary.com/user",
+      "title": "User - definition of user by The Free Dictionary",
+      "content": "Define user. user synonyms, user pronunciation, user translation, English dictionary definition of user. n. 1. One that uses: a user of public transportation. 2. One who uses a computer, computer program, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.thefreedictionary.com",
+        "/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://storiesonboard.com/blog/story-mapping-workshop",
+      "title": "How To Prepare For A Story Mapping Workshop? - StoriesOnBoard",
+      "content": "User story mapping is a powerful technique that helps teams understand user needs, prioritize features, and create a shared understanding of the product they ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "storiesonboard.com",
+        "/blog/story-mapping-workshop",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.oed.com/dictionary/user_n1",
+      "title": "user, n.¹ meanings, etymology and more | Oxford English Dictionary",
+      "content": "user, n.¹ meanings, etymology, pronunciation and more in the Oxford English Dictionary",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.oed.com",
+        "/dictionary/user_n1",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://miro.com/templates/user-story-mapping-workshop/",
+      "title": "User Story Mapping Workshop Template | Miroverse",
+      "content": "Discover how Richard Kasperowski does User Story Mapping Workshop in Miro with Miroverse, the Miro Community Templates Gallery.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "miro.com",
+        "/templates/user-story-mapping-workshop/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.definitions.net/definition/USeR",
+      "title": "What does USeR mean? - Definitions for USeR",
+      "content": "A user is an agent, either a human agent or software agent, who uses a computer or network service. A user often has a user account and is identified by a username.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.definitions.net",
+        "/definition/USeR",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://teddysoft.tw/courses/user-story-mapping/",
+      "title": "使用者故事對照工作坊(User Story Mapping Workshop) - 泰迪軟體",
+      "content": "本次課程以Jeff Patton的《User Story Mapping》為骨幹，加上講師Erica應用的經驗、做法與案例，在課程中透過講解與分組練習，帶大家一起進行對話，建構整體圖像，並理解如何在 ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "teddysoft.tw",
+        "/courses/user-story-mapping/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.wordreference.com/definition/user",
+      "title": "user - WordReference.com Dictionary of English",
+      "content": "In Lists: PET Vocabulary List - U, Vocabulaire , more... Collocations: a user-friendly [interface], a user agreement, new user [signup, registration], more...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.wordreference.com",
+        "/definition/user",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@katerina_mnuk/how-to-prepare-for-user-story-mapping-session-tips-and-tricks-dea4e2ffbae4",
+      "title": "How to prepare for User story mapping session — tips and tricks",
+      "content": "Creating your own User story map is a great exercise in order to be prepared for questions and obstacles which may occur during the workshop, ...",
+      "publishedDate": "2018-01-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@katerina_mnuk/how-to-prepare-for-user-story-mapping-session-tips-and-tricks-dea4e2ffbae4",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2018-01-30 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:34:48.976611"
+}

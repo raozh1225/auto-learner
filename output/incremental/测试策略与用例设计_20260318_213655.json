@@ -1,0 +1,1109 @@
+{
+  "topic": "测试策略与用例设计",
+  "topic_id": "testing-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://speedtest.mybroadband.co.za/",
+      "title": "MyBroadband Speed Test",
+      "content": "Test your Internet connection bandwidth and latency to servers in Johannesburg, Cape Town and Durban on the MyBroadband Speed Test.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "speedtest.mybroadband.co.za",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://ardura.consulting/glossary/test-strategy/",
+      "title": "Test strategy — How It Works, Tools & Best Practices",
+      "content": "A test strategy is a formal document that defines the approach, objectives, scope, planning, and methods of testing within a software project. It serves as a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ardura.consulting",
+        "/glossary/test-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/",
+      "title": "Minha Conexão: Teste a Velocidade Real da sua Internet",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/software-testing/software-testing-test-strategy/",
+      "title": "Test Strategy - Software Testing - GeeksforGeeks",
+      "content": "Test strategy is a plan for defining an approach to the Software Testing Life Cycle (STLC). In addition, the test strategy provides the ...",
+      "publishedDate": "2025-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/software-testing/software-testing-test-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-07-23 00:00:00"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/brasil-banda-larga",
+      "title": "Brasil Banda Larga | Teste de Velocidade | EAQ | Speed Test",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/brasil-banda-larga",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://autify.com/blog/test-strategy",
+      "title": "What Is a Test Strategy? An Introductory Guide - Autify",
+      "content": "As software becomes more complex, teams need clear plans and processes to check their work effectively. A well-planned testing approach helps ...",
+      "publishedDate": "2025-03-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "autify.com",
+        "/blog/test-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-03-06 00:00:00"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/nperf-teste-de-velocidade",
+      "title": "nPerf Teste | Speed Test nPerf | Teste de Velocidade Minha Conexão",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/nperf-teste-de-velocidade",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://tech-stack.com/blog/test-strategy/",
+      "title": "How To Craft a Test Strategy Document [Sample Test Strategy Inside]",
+      "content": "A test strategy is a high-level document that covers test objectives, methodologies, environments, automation techniques, tools, and risk analysis with a ...",
+      "publishedDate": "2024-12-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "tech-stack.com",
+        "/blog/test-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-12-13 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/508378-the-best-internet-speed-test-app-in-south-africa.html",
+      "title": "The best Internet speed test app in South Africa – MyBroadband",
+      "content": "Sep 18, 2023 · The MyBroadband Speed Test app is the best way to measure your Internet speed accurately.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/508378-the-best-internet-speed-test-app-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learning.sap.com/courses/implementing-sap-s-4hana-cloud-public-edition/explaining-the-test-strategy",
+      "title": "Explaining the Test Strategy - SAP Learning",
+      "content": "Three common tests are implementation tests, user acceptance tests (UAT), and regression tests. Graphic mapping the different types of testing to the SAP ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learning.sap.com",
+        "/courses/implementing-sap-s-4hana-cloud-public-edition/explaining-the-test-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/567664-south-africas-top-internet-speed-test-app.html",
+      "title": "South Africa’s top Internet speed test app – MyBroadband",
+      "content": "Oct 31, 2024 · The MyBroadband Speed Test app is trusted by thousands of South Africans – and for good reason.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/567664-south-africas-top-internet-speed-test-app.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.practitest.com/resource-center/article/test-strategy-optimization/",
+      "title": "Test Strategy Optimization: Best Practices for High-Performance QA",
+      "content": "Defect Management Process: Define how defects will be recorded, reported, and resolved. A structured defect management procedure ensures that ...",
+      "publishedDate": "2025-02-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.practitest.com",
+        "/resource-center/article/test-strategy-optimization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-02-06 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/520095-the-easiest-way-to-check-your-internet-speeds-in-south-africa.html",
+      "title": "The easiest way to check your internet speeds in South Africa",
+      "content": "Dec 27, 2023 · The MyBroadband Speed Test App is the best way to ensure you’re getting the speeds your ISP promised.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/520095-the-easiest-way-to-check-your-internet-speeds-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testrail.com/blog/test-plan-vs-test-strategy/",
+      "title": "Test Plan vs Test Strategy: When to Use Each - TestRail",
+      "content": "A test plan defines the specific actions needed to execute testing, while a test strategy provides the overarching approach that aligns testing efforts with ...",
+      "publishedDate": "2026-01-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testrail.com",
+        "/blog/test-plan-vs-test-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2026-01-26 00:00:00"
+    },
+    {
+      "url": "https://www.quizz.biz/quizz-1894161.html",
+      "title": "Test de personnalité Qui es-tu dans KPop Demon Hunters",
+      "content": "Test de personnalité Qui es-tu dans KPop Demon Hunters ? : Je fais ce test car j’adore ce film et surtout j’adore la K-pop . - Q1: Quelle fille de Huntrix préfères-tu ? Rumi, Zoey, Mira,...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.quizz.biz",
+        "/quizz-1894161.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.telerik.com/blogs/how-to-write-effective-test-strategy",
+      "title": "How to Write an Effective Test Strategy - Telerik.com",
+      "content": "Writing an effective strategy provides the basis for your testing approach. The ideal test strategy is high-level, but not so high it's no ...",
+      "publishedDate": "2024-06-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.telerik.com",
+        "/blogs/how-to-write-effective-test-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-06-21 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/533831-how-to-test-your-internet-speed-in-south-africa.html",
+      "title": "How to test your Internet speed in South Africa – MyBroadband",
+      "content": "Apr 26, 2024 · How to test your Internet speeds The best way to test your South African Internet connection is with the MyBroadband Speed Test app, which is available for free on Android, Huawei, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/533831-how-to-test-your-internet-speed-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testmuai.com/learning-hub/test-strategy/",
+      "title": "Test Strategy Tutorial: Comprehensive Guide With Best Practices",
+      "content": "A test strategy defines the overall approach, guidelines, and objectives for testing across projects in an organization. What Are the Types of ...",
+      "publishedDate": "2026-02-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testmuai.com",
+        "/learning-hub/test-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2026-02-22 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/568926-test-your-internet-speed-and-stand-a-chance-to-win-r5000.html",
+      "title": "Test your Internet speed and stand a chance to win R5,000",
+      "content": "Aug 11, 2024 · The MyBroadband Speed Test tool is the best way to test your South African Internet connection.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/568926-test-your-internet-speed-and-stand-a-chance-to-win-r5000.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://katalon.com/resources-center/blog/test-strategy",
+      "title": "Test Strategy: How To Create One [Template + Examples]",
+      "content": "A test strategy is a high-level document that outlines the overall approach and guiding principles for software testing.",
+      "publishedDate": "2026-02-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "katalon.com",
+        "/resources-center/blog/test-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-02-12 00:00:00"
+    },
+    {
+      "url": "https://www.browserstack.com/guide/test-case-design-techniques",
+      "title": "Test Case Design Techniques in Software Testing - BrowserStack",
+      "content": "Learn about test case design techniques and how it is a systematic approach to thoroughly designing tests to examine system behavior in ...",
+      "publishedDate": "2025-08-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.browserstack.com",
+        "/guide/test-case-design-techniques",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-08-28 00:00:00"
+    },
+    {
+      "url": "https://www.quinnox.com/blogs/test-case-design-techniques/",
+      "title": "Test Case Design Techniques: A Practical 2025 Guide to Building ...",
+      "content": "9 Sept 2025 ... 10 Must-Know Test Case Design Techniques (with Examples) · 1. Equivalence Partitioning · 2. Boundary Value Analysis · 3. Decision Table Testing.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.quinnox.com",
+        "/blogs/test-case-design-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://testgrid.io/blog/test-case-design-techniques/",
+      "title": "Test Case Design Techniques in Software Testing - TestGrid",
+      "content": "This blog explores the top test case design techniques in software testing. Also, learn the best practices for writing solid test cases.",
+      "publishedDate": "2025-02-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "testgrid.io",
+        "/blog/test-case-design-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-02-10 00:00:00"
+    },
+    {
+      "url": "https://www.tutorialspoint.com/software_testing_dictionary/test_case_design_technique.htm",
+      "title": "Test Case Design Technique - TutorialsPoint",
+      "content": "The test case design techniques include the planning, creation, and execution of tests. All these improve the effectiveness of the tests and help to detect ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tutorialspoint.com",
+        "/software_testing_dictionary/test_case_design_technique.htm",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.pixelqa.com/blog/post/guide-to-test-case-design-techniques",
+      "title": "A Guide to Test Case Design Techniques - PixelQA",
+      "content": "29 Sept 2024 ... Test Case Design Techniques · 1. Equivalence Partitioning · 2. Boundary Value Analysis (BVA) · 3. Decision Table Testing · 4. State Transition ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.pixelqa.com",
+        "/blog/post/guide-to-test-case-design-techniques",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.functionize.com/automated-testing/test-case-design-for-ai-based-tests",
+      "title": "Test Case Design Techniques in Software Testing | Functionize",
+      "content": "5 Sept 2024 ... In this guide, we'll walk you through the basics of test case design techniques in software testing and how to write test cases for AI-based automated testing ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.functionize.com",
+        "/automated-testing/test-case-design-for-ai-based-tests",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BSjRmiYP7vg",
+      "title": "Test Case Design Techniques Fully Explained | SoftwaretestingbyMKT",
+      "content": "Test Case Design Techniques Fully Explained | Software Testing | SoftwaretestingbyMKT · Comments. 1K. Hi, I want to thank you 100 times, I just ...",
+      "publishedDate": "2020-01-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=BSjRmiYP7vg",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2020-01-23 00:00:00"
+    },
+    {
+      "url": "https://testrigor.com/blog/test-design-techniques-bva-state-transition-and-more/",
+      "title": "Test Design Techniques: BVA, State Transition, and more - testRigor",
+      "content": "Test Data Design: Identifying and creating the necessary test data to execute the test cases effectively. This involves selecting relevant input ...",
+      "publishedDate": "2023-06-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "testrigor.com",
+        "/blog/test-design-techniques-bva-state-transition-and-more/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2023-06-15 00:00:00"
+    },
+    {
+      "url": "https://www.ranorex.com/blog/test-case-design/",
+      "title": "Test Case Design: How to Build Better Automated Tests - Ranorex",
+      "content": "Your quality assurance is only as good as your test case design: it directly impacts your testing efficiency, test coverage, ...",
+      "publishedDate": "2025-07-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ranorex.com",
+        "/blog/test-case-design/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-07-10 00:00:00"
+    },
+    {
+      "url": "https://lotus-qa.com/blog/test-case-design-techniques/",
+      "title": "Top 5 Test Case Design Techniques for Better Software Testing",
+      "content": "In software engineering, test case design techniques are structured methods used to create effective test cases after a software development process.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "lotus-qa.com",
+        "/blog/test-case-design-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://martinfowler.com/articles/practical-test-pyramid.html",
+      "title": "The Practical Test Pyramid - Martin Fowler",
+      "content": "The Test Pyramid is a metaphor that tells us to group software tests into buckets of different granularity. It also gives an idea of how many tests we should ...",
+      "publishedDate": "2018-02-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "martinfowler.com",
+        "/articles/practical-test-pyramid.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2018-02-26 00:00:00"
+    },
+    {
+      "url": "https://testgrid.io/blog/testing-pyramid/",
+      "title": "Testing Pyramid: Definition, Benefits, & Implementation - TestGrid",
+      "content": "The testing pyramid is a conceptual framework that helps developers, testers, and quality analysts implement a series of tests.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "testgrid.io",
+        "/blog/testing-pyramid/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://medium.com/@connecttokc/implementing-test-pyramid-journey-of-shifting-left-and-scaling-quality-9a8baa50df59",
+      "title": "Implementing Test Pyramid: Journey of Shifting Left and Scaling ...",
+      "content": "18 Sept 2024 ... The test pyramid is a cultural shift as much as it is a technical one. It demands leadership buy-in, alignment and communication between QAs and development ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@connecttokc/implementing-test-pyramid-journey-of-shifting-left-and-scaling-quality-9a8baa50df59",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://circleci.com/blog/testing-pyramid/",
+      "title": "The testing pyramid: Strategic software testing for Agile teams",
+      "content": "Start with unit testing: A robust suite of unit tests forms the pyramid's foundation. · Focus on integration tests · Strategically implement E2E ...",
+      "publishedDate": "2024-12-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "circleci.com",
+        "/blog/testing-pyramid/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-12-19 00:00:00"
+    },
+    {
+      "url": "https://qase.io/blog/test-pyramid/",
+      "title": "The test pyramid: A complete guide - Qase",
+      "content": "Integration tests, for example, can be slow with the wrong implementation, but that's not the fault of the test type or the test pyramid.",
+      "publishedDate": "2024-02-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "qase.io",
+        "/blog/test-pyramid/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-02-15 00:00:00"
+    },
+    {
+      "url": "https://htec.com/insights/blogs/how-to-build-a-testing-pyramid/",
+      "title": "How to Build a Testing Pyramid - HTEC",
+      "content": "Also, keep in mind that it is crucial that you should implement the concept of testing pyramids in your team and help them understand it and use ...",
+      "publishedDate": "2021-10-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "htec.com",
+        "/insights/blogs/how-to-build-a-testing-pyramid/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2021-10-12 00:00:00"
+    },
+    {
+      "url": "https://www.virtuosoqa.com/post/what-is-the-testing-pyramid",
+      "title": "Software Testing Pyramid: 3 Levels Explained - Virtuoso QA",
+      "content": "22 Sept 2025 ... The software testing pyramid shows the right mix of unit, integration, and end-to-end tests to cut costs, speed feedback, and boost software ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.virtuosoqa.com",
+        "/post/what-is-the-testing-pyramid",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://aqua-cloud.io/agile-testing-pyramid-complete-implementation/",
+      "title": "Agile Testing Pyramid: Complete Implementation Guide",
+      "content": "The Agile testing pyramid is a visual framework for organizing automated tests by speed, cost, and scope. It's also commonly referred to as ...",
+      "publishedDate": "2026-03-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aqua-cloud.io",
+        "/agile-testing-pyramid-complete-implementation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2026-03-03 00:00:00"
+    },
+    {
+      "url": "https://engineering.homeoffice.gov.uk/standards/test-pyramid/",
+      "title": "Test pyramid - Engineering Guidance and Standards - Home Office",
+      "content": "The Software Engineering Test Pyramid is a strategic model for software testing that emphasises an optimised approach to testing across ...",
+      "publishedDate": "2025-10-31T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "engineering.homeoffice.gov.uk",
+        "/standards/test-pyramid/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-10-31 00:00:00"
+    },
+    {
+      "url": "https://www.techtarget.com/searchsoftwarequality/feature/Understanding-and-implementing-the-software-testing-pyramid",
+      "title": "Understanding and implementing the software testing pyramid",
+      "content": "Frameworks such as the software testing pyramid help developers implement Agile core values. Learn how the testing pyramid helps teams ...",
+      "publishedDate": "2024-05-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.techtarget.com",
+        "/searchsoftwarequality/feature/Understanding-and-implementing-the-software-testing-pyramid",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-05-30 00:00:00"
+    }
+  ],
+  "total_articles": 40,
+  "saved_at": "2026-03-18T21:36:55.507188"
+}

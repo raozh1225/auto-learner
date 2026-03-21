@@ -1,0 +1,1648 @@
+{
+  "topic": "E2E 自动化测试",
+  "topic_id": "testing-03",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://playwright.dev/",
+      "title": "Fast and reliable end-to-end testing for modern web apps | Playwright",
+      "content": "Playwright is aligned with the modern browsers architecture and runs tests out-of-process. This makes Playwright free of the typical in-process test runner limitations.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://playwright.dev/docs/best-practices",
+      "title": "Best Practices - Playwright",
+      "content": "Best Practices​ · Use locators​ · Generate locators​ · Use web first assertions​ · Configure debugging​ · Use Playwright's Tooling​ · Test across all browsers​ · Keep ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://playwright.dev/docs/intro",
+      "title": "Installation | Playwright",
+      "content": "The playwright.config centralizes configuration: target browsers, timeouts, retries, projects, reporters and more. In existing projects dependencies are added to your current package.json.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/intro",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/softwaretesting/comments/1ouc86w/best_practices_for_playwright_e2e_testing_with/",
+      "title": "Best practices for Playwright E2E testing with database reset ...",
+      "content": "What I've Researched · Test environments should be completely isolated from dev/staging/prod · Each test should start with a clean, predictable ...",
+      "publishedDate": "2025-11-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/softwaretesting/comments/1ouc86w/best_practices_for_playwright_e2e_testing_with/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-11-11 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/getting-started-vscode",
+      "title": "Getting started - VS Code | Playwright",
+      "content": "The Playwright VS Code extension brings the power of Playwright Test directly into your editor, allowing you to run, debug, and generate tests with a seamless UI-driven experience.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/getting-started-vscode",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@mohammed.ahmadi1990/end-to-end-testing-with-playwright-quick-setup-best-practices-b89fa0400c88",
+      "title": "End-to-End Testing with Playwright — Quick Setup & Best Practices",
+      "content": "Best Practices Recap · Isolate tests: Run each test in a fresh browser context to prevent state leakage. · Use fixtures wisely: Share setup and ...",
+      "publishedDate": "2025-08-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@mohammed.ahmadi1990/end-to-end-testing-with-playwright-quick-setup-best-practices-b89fa0400c88",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-08-20 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/test-agents",
+      "title": "Agents | Playwright",
+      "content": "Playwright comes with three Playwright Test Agents out of the box: 🎭 planner, 🎭 generator and 🎭 healer. These agents can be used independently, sequentially, or as the chained calls in the agentic loop.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/test-agents",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://autify.com/blog/playwright-best-practices",
+      "title": "11 Pivotal Best Practices for Playwright - Autify",
+      "content": "1. Use Headless Mode for Faster Execution · 2. Use Playwright's Auto-Waiting and Retries · 3. Use Page Object Model (POM) · 4. Parallelize Test ...",
+      "publishedDate": "2025-03-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "autify.com",
+        "/blog/playwright-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-03-26 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/writing-tests",
+      "title": "Writing tests | Playwright",
+      "content": "Playwright tests are simple: they perform actions and assert the state against expectations. Playwright automatically waits for actionability checks to pass before performing each action.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/writing-tests",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dsheiko.com/weblog/optimizing-end-to-end-testing-with-playwright/",
+      "title": "Optimizing End-to-End Testing with Playwright: A Practical Guide",
+      "content": "Playwright offers a powerful and efficient solution for End-to-End (E2E) testing, providing a robust framework for testing various aspects of ...",
+      "publishedDate": "2025-03-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dsheiko.com",
+        "/weblog/optimizing-end-to-end-testing-with-playwright/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-03-25 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/api/class-playwright",
+      "title": "Playwright Library",
+      "content": "Playwright module provides a method to launch a browser instance. The following is a typical example of using Playwright to drive automation:",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/api/class-playwright",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://oneuptime.com/blog/post/2026-01-30-e2e-testing-best-practices/view",
+      "title": "How to Create E2E Testing Best Practices",
+      "content": "Implement reliable end-to-end tests with Playwright using page objects, test isolation, and flake-resistant patterns for maintainable test ...",
+      "publishedDate": "2026-01-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "oneuptime.com",
+        "/blog/post/2026-01-30-e2e-testing-best-practices/view",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-01-30 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/browsers",
+      "title": "Browsers | Playwright",
+      "content": "While Playwright can download and use the recent Chromium build, it can operate against the branded Google Chrome and Microsoft Edge browsers available on the machine (note that Playwright doesn't …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/browsers",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/olhapi/playwright-e2e-testing-cheatsheet-15gl",
+      "title": "Playwright E2E testing cheatsheet - DEV Community",
+      "content": "Focus on user value, maintain test isolation, use stable locators, and continuously optimize your test suite based on real-world feedback and ...",
+      "publishedDate": "2025-08-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/olhapi/playwright-e2e-testing-cheatsheet-15gl",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-08-19 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/docs/locators",
+      "title": "Locators | Playwright",
+      "content": "Playwright comes with multiple built-in locators. To make tests resilient, we recommend prioritizing user-facing attributes and explicit contracts such as page.getByRole ().",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/locators",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.deviqa.com/blog/guide-to-playwright-end-to-end-testing-in-2025/",
+      "title": "Guide to Playwright end-to-end testing in 2026 - DeviQA",
+      "content": "Discover how to use Playwright for end-to-end testing in 2025. Learn key features, setup steps, best practices, and comparisons with Cypress and Selenium to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.deviqa.com",
+        "/blog/guide-to-playwright-end-to-end-testing-in-2025/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://playwright.dev/docs/library",
+      "title": "Library | Playwright",
+      "content": "Playwright Library provides unified APIs for launching and interacting with browsers, while Playwright Test provides all this plus a fully managed end-to-end Test Runner and experience.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/docs/library",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.browserstack.com/guide/playwright-best-practices",
+      "title": "15 Best Practices for Playwright testing in 2026 | BrowserStack",
+      "content": "Playwright Best Practices · Define Clear Coverage Goals and Scope · Choose Stable Locators and Avoid Fragile Selectors · Keep Tests Independent and ...",
+      "publishedDate": "2025-12-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.browserstack.com",
+        "/guide/playwright-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-12-29 00:00:00"
+    },
+    {
+      "url": "https://playwright.dev/python/docs/intro",
+      "title": "Installation | Playwright Python",
+      "content": "Playwright was created specifically to accommodate the needs of end-to-end testing. Playwright supports all modern rendering engines including Chromium, WebKit, and Firefox.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "playwright.dev",
+        "/python/docs/intro",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://nextisolutions.com/best-practices-for-automated-testing-with-playwright-and-cypress/",
+      "title": "Best Practices for Automated Testing with Playwright and Cypress",
+      "content": "Playwright-Specific Best Practices · Use Isolated Contexts per Test const context = await browser. · Configure Multiple Devices & Browsers const ...",
+      "publishedDate": "2025-07-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "nextisolutions.com",
+        "/best-practices-for-automated-testing-with-playwright-and-cypress/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-07-11 00:00:00"
+    },
+    {
+      "url": "https://docs.cypress.io/",
+      "title": "Cypress testing solutions | Cypress Documentation | Cypress …",
+      "content": "Explore Cypress documentation for a comprehensive guide on end-to-end, component, and accessibility testing. Discover features, commands, best practices, and get started with Cypress today",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cypress.io/",
+      "title": "Cypress: Testing Frameworks for Javascript | Write, Run, Debug",
+      "content": "Simplify front-end testing with Cypress' open-source app. Explore our versatile testing frameworks for browser-based applications and components.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cypress.io",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/app/get-started/install-cypress",
+      "title": "Install using npm, Yarn, or pnpm | Cypress Documentation | Cypress ...",
+      "content": "What you'll learn How to install Cypress using npm, Yarn, or pnpm What you need before installing Advanced installation options",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/get-started/install-cypress",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cypress.io/how-it-works",
+      "title": "How Cypress Works | End to end and component testing tools",
+      "content": "Cypress is not a general automation framework, nor is it a unit testing framework for your back end services. There are already great tools out there that ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cypress.io",
+        "/how-it-works",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/app/core-concepts/introduction-to-cypress",
+      "title": "Introduction to Cypress | Cypress Documentation",
+      "content": "Learn the basics of Cypress, including querying elements, chaining commands, and interacting with elements.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/core-concepts/introduction-to-cypress",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/owais2021/cypress-automation-framework",
+      "title": "owais2021/cypress-automation-framework - GitHub",
+      "content": "Mocha is a feature-rich JavaScript test framework running on Node.js and in the browser, making asynchronous testing simple and fun. Mocha tests run serially, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/owais2021/cypress-automation-framework",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/app/end-to-end-testing/writing-your-first-end-to-end-test",
+      "title": "End-to-End Testing: Your First Test with Cypress | Cypress …",
+      "content": "Dive into Cypress end-to-end testing with a guide on writing your first test. Learn step-by-step, best practices, and tips for efficient test creation",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/end-to-end-testing/writing-your-first-end-to-end-test",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cypress_(software)",
+      "title": "Cypress (software) - Wikipedia",
+      "content": "Cypress is a frontend test automation tool (framework) for regression testing of web applications including End-to-End (E2E), integration, and unit tests.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Cypress_(software)",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/search",
+      "title": "Search the documentation - Cypress",
+      "content": "📢 NEW! cy.prompt () natural language and self-healing tests now available in the Cypress App.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/search",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.valoremreply.com/resources/insights/blog/2024/december/cypress-automation-framework-a-complete-guide/",
+      "title": "Cypress Automation Framework: Complete Guide - Valorem Reply",
+      "content": "Cypress is a JavaScript-based end-to-end testing framework automating web applications by replicating user interactions across UI, backend APIs, ...",
+      "publishedDate": "2024-12-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.valoremreply.com",
+        "/resources/insights/blog/2024/december/cypress-automation-framework-a-complete-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-12-19 00:00:00"
+    },
+    {
+      "url": "https://docs.cypress.io/app/faq",
+      "title": "Frequently Asked Questions | Cypress Documentation | Cypress …",
+      "content": "Get answers to common questions about Cypress, including general questions, how-to questions, and more.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/faq",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.cypress.io/app/get-started/why-cypress",
+      "title": "Cypress testing solutions | Cypress Documentation | Cypress ...",
+      "content": "Cypress is a next generation front end testing tool built for the modern web. We address the key pain points teams face when testing modern applications and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/get-started/why-cypress",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/app/get-started/open-the-app",
+      "title": "Open the Cypress app: Step-by-Step Guide | Cypress Documentation",
+      "content": "Open the app in Cypress to visually see, review, and debug end-to-end and component tests.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/get-started/open-the-app",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/software-testing/introduction-to-cypress-testing-framework/",
+      "title": "Introduction to Cypress Testing Framework - GeeksforGeeks",
+      "content": "Cypress can be best described as an end-to-end testing framework that allows developers to write automated tests for web applications.",
+      "publishedDate": "2025-08-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/software-testing/introduction-to-cypress-testing-framework/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-08-05 00:00:00"
+    },
+    {
+      "url": "https://docs.cypress.io/app/core-concepts/best-practices",
+      "title": "Best Practices | Cypress Documentation",
+      "content": "The Cypress team maintains the Real World App (RWA), a full stack example application that demonstrates best practices and scalable strategies with Cypress in practical and realistic scenarios. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/app/core-concepts/best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@aduy6522/building-an-automation-framework-with-cypress-a-step-by-step-guide-with-insights-87f84fb25823",
+      "title": "Building an Automation Framework with Cypress: A Step ... - Medium",
+      "content": "This article is written from my personal perspective, drawn from hands-on experience setting up Cypress automation frameworks for multiple projects from ...",
+      "publishedDate": "2024-11-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@aduy6522/building-an-automation-framework-with-cypress-a-step-by-step-guide-with-insights-87f84fb25823",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-11-19 00:00:00"
+    },
+    {
+      "url": "https://docs.cypress.io/cloud/features/cypress-ai-features",
+      "title": "Cypress AI | Cypress Documentation",
+      "content": "Learn about AI-powered testing tools in Cypress — including cy.prompt(), Studio AI, and Cloud AI features for test generation, self-healing, and failure analysis.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/cloud/features/cypress-ai-features",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.coursera.org/learn/packt-cypress-automation-testing-framework-zero-to-hero-njypp",
+      "title": "Cypress Automation Testing Framework - Zero To Hero - Coursera",
+      "content": "Master Cypress commands and syntax to write and execute tests. Utilize Cypress features like Intellisense, XPath, and advanced locators for more accurate tests.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.coursera.org",
+        "/learn/packt-cypress-automation-testing-framework-zero-to-hero-njypp",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://docs.cypress.io/api/commands/prompt",
+      "title": "cy.prompt() - Generate Cypress Tests with Natural Language and AI ...",
+      "content": "AI-powered Cypress command for developers and QA teams. Generate Cypress tests from plain English, get self-healing selectors, and reduce end-to-end test maintenance with cy.prompt.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cypress.io",
+        "/api/commands/prompt",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=AnyKTiC3P1M",
+      "title": "Cypress Automation Testing from scratch for Beginners - YouTube",
+      "content": "... Cypress for test automation? Cypress is a powerful JavaScript-based test automation framework for end-to-end testing. It is easy to set ...",
+      "publishedDate": "2025-02-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=AnyKTiC3P1M",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-02-16 00:00:00"
+    },
+    {
+      "url": "https://speedtest.mybroadband.co.za/",
+      "title": "MyBroadband Speed Test",
+      "content": "Test your Internet connection bandwidth and latency to servers in Johannesburg, Cape Town and Durban on the MyBroadband Speed Test.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "speedtest.mybroadband.co.za",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testrail.com/blog/test-automation-strategy-guide/",
+      "title": "Test Automation Strategy Guide: Best Practices & Checklist - TestRail",
+      "content": "A step-by-step guide to crafting an automated testing strategy · 1. Prioritize critical tests · 2. Identify your risks and limitations · 3. Pick ...",
+      "publishedDate": "2025-07-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testrail.com",
+        "/blog/test-automation-strategy-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-07-09 00:00:00"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/",
+      "title": "Minha Conexão: Teste a Velocidade Real da sua Internet",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://istqb.org/certifications/certified-tester-test-automation-strategy-ct-tas/",
+      "title": "Certified Tester Test Automation Strategy (CT-TAS) - istqb",
+      "content": "Overview. The Certified Tester Test Automation Strategy Specialist qualification is aimed at anyone involved in software testing and test automation.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "istqb.org",
+        "/certifications/certified-tester-test-automation-strategy-ct-tas/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/brasil-banda-larga",
+      "title": "Brasil Banda Larga | Teste de Velocidade | EAQ | Speed Test",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/brasil-banda-larga",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ranorex.com/blog/test-automation-strategy/",
+      "title": "Test Automation Strategy: A Guide to Scalable, Maintainable Testing",
+      "content": "Test Automation Strategy: A Guide to Scalable, Maintainable Testing ... Software bugs frustrate users and can damage your company's reputation. A ...",
+      "publishedDate": "2025-06-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ranorex.com",
+        "/blog/test-automation-strategy/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-06-12 00:00:00"
+    },
+    {
+      "url": "https://www.minhaconexao.com.br/nperf-teste-de-velocidade",
+      "title": "nPerf Teste | Speed Test nPerf | Teste de Velocidade Minha Conexão",
+      "content": "O Teste de internet - Internet Speed Test Minha Conexão - é um teste de velocidade desenvolvido para que você possa medir o desempenho da conexão de internet contratada.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.minhaconexao.com.br",
+        "/nperf-teste-de-velocidade",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://sandra-parker.medium.com/how-to-build-a-test-automation-strategy-in-2025-best-practices-and-more-d59aba4edf0f",
+      "title": "How to Build a Test Automation Strategy: Best Practices and More",
+      "content": "An automation strategy based on the company's needs should include information on the scope of testing to be performed, the framework and tools, ...",
+      "publishedDate": "2026-03-13T13:37:10.542014",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "sandra-parker.medium.com",
+        "/how-to-build-a-test-automation-strategy-in-2025-best-practices-and-more-d59aba4edf0f",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2026-03-13 13:37:10"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/508378-the-best-internet-speed-test-app-in-south-africa.html",
+      "title": "The best Internet speed test app in South Africa – MyBroadband",
+      "content": "Sep 18, 2023 · The MyBroadband Speed Test app is the best way to measure your Internet speed accurately.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/508378-the-best-internet-speed-test-app-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.practitest.com/resource-center/blog/test-automation-strategy-checklist/",
+      "title": "Test Automation Strategy Checklist for 2024 - PractiTest",
+      "content": "A well-defined test automation strategy ensures a systematic approach to automating tests, maximizing their effectiveness and return on investment.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.practitest.com",
+        "/resource-center/blog/test-automation-strategy-checklist/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/567664-south-africas-top-internet-speed-test-app.html",
+      "title": "South Africa’s top Internet speed test app – MyBroadband",
+      "content": "Oct 31, 2024 · The MyBroadband Speed Test app is trusted by thousands of South Africans – and for good reason.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/567664-south-africas-top-internet-speed-test-app.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.virtuosoqa.com/post/building-a-test-automation-strategy",
+      "title": "How to Build a Test Automation Strategy That Works - Virtuoso QA",
+      "content": "A test automation strategy is a structured plan that defines the objectives, scope, tools, processes, and metrics for automating software ...",
+      "publishedDate": "2026-02-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.virtuosoqa.com",
+        "/post/building-a-test-automation-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-02-09 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/520095-the-easiest-way-to-check-your-internet-speeds-in-south-africa.html",
+      "title": "The easiest way to check your internet speeds in South Africa",
+      "content": "Dec 27, 2023 · The MyBroadband Speed Test App is the best way to ensure you’re getting the speeds your ISP promised.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/520095-the-easiest-way-to-check-your-internet-speeds-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://testomat.io/blog/how-to-create-a-test-automation-strategy-guide/",
+      "title": "How to Create a Test Automation Strategy: A to Z Guide - Testomat.io",
+      "content": "Learn how to create a test automation strategy that aligns with your QA goals. Explore the key steps, tools, and best practices for ...",
+      "publishedDate": "2025-07-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "testomat.io",
+        "/blog/how-to-create-a-test-automation-strategy-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-14 00:00:00"
+    },
+    {
+      "url": "https://www.quizz.biz/quizz-1894161.html",
+      "title": "Test de personnalité Qui es-tu dans KPop Demon Hunters",
+      "content": "Test de personnalité Qui es-tu dans KPop Demon Hunters ? : Je fais ce test car j’adore ce film et surtout j’adore la K-pop . - Q1: Quelle fille de Huntrix préfères-tu ? Rumi, Zoey, Mira,...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.quizz.biz",
+        "/quizz-1894161.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.qt.io/the-automation-testing-strategy-canvas",
+      "title": "The Automation & Testing Strategy Canvas - Qt",
+      "content": "A visual tool designed to help teams map out their automation strategy, from context to goals to improvement priorities. “These canvas are directional. They ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.qt.io",
+        "/the-automation-testing-strategy-canvas",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/533831-how-to-test-your-internet-speed-in-south-africa.html",
+      "title": "How to test your Internet speed in South Africa – MyBroadband",
+      "content": "Apr 26, 2024 · How to test your Internet speeds The best way to test your South African Internet connection is with the MyBroadband Speed Test app, which is available for free on Android, Huawei, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/533831-how-to-test-your-internet-speed-in-south-africa.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/testwithtorin/test-automation-strategy-a-practical-approach-to-scalable-and-reliable-testing-4kgj",
+      "title": "Test Automation Strategy: A Practical Approach to Scalable and ...",
+      "content": "Best Practices for an Effective Test Automation Strategy · 1. Start automation early · 2. Automate the right tests · 3. Define clear goals and ...",
+      "publishedDate": "2025-03-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/testwithtorin/test-automation-strategy-a-practical-approach-to-scalable-and-reliable-testing-4kgj",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-03-18 00:00:00"
+    },
+    {
+      "url": "https://mybroadband.co.za/news/industrynews/568926-test-your-internet-speed-and-stand-a-chance-to-win-r5000.html",
+      "title": "Test your Internet speed and stand a chance to win R5,000",
+      "content": "Aug 11, 2024 · The MyBroadband Speed Test tool is the best way to test your South African Internet connection.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mybroadband.co.za",
+        "/news/industrynews/568926-test-your-internet-speed-and-stand-a-chance-to-win-r5000.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=aZn_lAFVDGs",
+      "title": "How to Build a Test Automation Strategy? | Software Testing Training",
+      "content": "Software Testing Tutorial #40 - Test Plan vs Test Strategy ... Go to channel edureka! Roadmap to become a Test Automation Engineer | Selenium ...",
+      "publishedDate": "2024-05-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=aZn_lAFVDGs",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-05-06 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:12.141458"
+}

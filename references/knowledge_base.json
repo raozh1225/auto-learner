@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "learnings": [
+    {
+      "topic_id": "product-planning-01",
+      "topic_name": "产品规划与立项",
+      "target_skill": "product-planner",
+      "depth": "advanced",
+      "keywords": [
+        "product planning",
+        "roadmap",
+        "MVP definition",
+        "product strategy"
+      ],
+      "results_count": 30,
+      "learned_at": "2026-03-18T11:03:28.237846"
+    },
+    {
+      "topic_id": "req-analysis-01",
+      "topic_name": "需求分析方法论",
+      "target_skill": "requirements-designer",
+      "depth": "advanced",
+      "keywords": [
+        "requirements analysis",
+        "PRD",
+        "user story",
+        "business analysis"
+      ],
+      "results_count": 30,
+      "learned_at": "2026-03-18T11:05:01.780565"
+    },
+    {
+      "topic_id": "req-analysis-02",
+      "topic_name": "B2B SaaS 需求分析",
+      "target_skill": "requirements-designer",
+      "depth": "expert",
+      "keywords": [
+        "B2B SaaS requirements",
+        "enterprise software",
+        "pricing model",
+        "multi-tenancy"
+      ],
+      "results_count": 30,
+      "learned_at": "2026-03-18T11:16:38.279312"
+    },
+    {
+      "topic_id": "req-analysis-03",
+      "topic_name": "AI/LLM 产品需求分析",
+      "target_skill": "requirements-designer",
+      "depth": "expert",
+      "keywords": [
+        "AI product requirements",
+        "LLM application",
+        "prompt engineering",
+        "AI feature specification"
+      ],
+      "results_count": 0,
+      "learned_at": "2026-03-19T09:30:51.854448"
+    },
+    {
+      "topic": "",
+      "keywords": [],
+      "core_knowledge": [
+        "概率性 vs 确定性：AI 功能输出具有概率性，需明确\"可接受的错误范围\"",
+        "数据驱动：需求必须包含数据要求（训练数据、验证集、质量指标）",
+        "迭代式开发：AI 功能需支持快速迭代和优化",
+        "Prompt Engineering：明确需求中的 prompt 设计和优化策略",
+        "RAG（检索增强生成）：文档检索、向量数据库、知识图谱集成",
+        "Agent 模式：任务分解、工具调用、记忆机制",
+        "Finetuning：何时微调 vs 何时使用 prompt",
+        "输入规范：格式、类型、长度限制、敏感信息处理",
+        "输出规范：格式要求、质量指标、可验证标准",
+        "上下文管理：对话历史、状态保持、记忆机制",
+        "安全边界：内容过滤、偏见控制、滥用防护",
+        "定量指标：准确率、召回率、响应时间、成本",
+        "定性评估：人工评分、用户满意度、A/B 测试",
+        "持续监控：性能衰减、数据漂移、反馈循环",
+        "Problem Statement：AI 能解决什么问题，不能解决什么",
+        "Success Criteria：明确的验收标准（含 AI 特有指标）",
+        "Data Requirements：数据来源、质量、标注要求",
+        "Edge Cases：失败场景、降级方案、fallback 策略"
+      ],
+      "practice_suggestions": [],
+      "improvement_suggestions": [
+        "添加 AI/LLM 特有的需求收集问题模板",
+        "内置概率性功能验收标准制定器",
+        "添加 AI 功能评估指标选择器",
+        "支持 A/B 测试方案设计",
+        "自动化识别数据要求",
+        "生成数据标注规范",
+        "内置 AI 安全最佳实践检查清单",
+        "自动化生成隐私影响评估模板",
+        "支持 MVP → V1 → V2 的需求演进规划",
+        "集成用户反馈循环设计"
+      ],
+      "sources": [],
+      "topic_id": "req-analysis-03",
+      "learned_at": "2026-03-19T09:34:57.936346"
+    }
+  ],
+  "stats": {
+    "total_topics_learned": 4,
+    "total_search_queries": 0,
+    "skills_updated": [
+      {
+        "skill_name": "requirements-designer",
+        "updated_at": "2026-03-18T17:31:43.257460",
+        "version": "1.0.1",
+        "changes": [
+          "新增 B2B SaaS 特有需求分析能力",
+          "新增多租户架构需求识别",
+          "新增企业级集成需求设计",
+          "新增定价模型与计费逻辑",
+          "新增租户生命周期管理",
+          "新增 B2B SaaS 特有检查清单",
+          "新增租户上下文传递模式"
+        ]
+      }
+    ]
+  },
+  "last_updated": "2026-03-19T09:34:57.936351",
+  "config": {
+    "dedup_window_days": 7,
+    "max_learning_per_topic": 3
+  }
+}

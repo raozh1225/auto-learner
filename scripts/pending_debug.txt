@@ -1,0 +1,39 @@
+Pending: 186
+Report topics: 445
+Matched: 0
+
+=== First 10 pending ===
+  仪表盘与实时数据可视化
+  收藏标记与个性化功能设计
+  通知系统与消息提示设计
+  抽屉弹窗与浮层设计
+  图标组件规范与SVG动画
+  前端框架核心原理与响应式设计
+  RESTful API 设计规范
+  DevOps 文化与工程实践
+  CI/CD 流水线设计原则
+  GitOps 核心原理与实践
+
+=== First 10 report topics ===
+  AI/LLM 产品需求分析
+  API design
+  API 设计规范
+  B2B SaaS 需求分析
+  DevOps 与 CI/CD
+  E2E 自动化测试
+  product planning
+  UI/UX 原型设计
+  产品规划与立项
+  前端开发实践
+
+=== Last 10 report topics ===
+  限流算法与配额管理
+  限流防刷与流量控制
+  限界上下文与系统边界的映射实践
+  零信任架构设计与实施路线
+  需求度量与分析
+  需求管理工具实践
+  需求质量评估模型
+  非功能性需求分析与量化
+  项目脚手架与工程初始化
+  领域驱动设计与限界上下文

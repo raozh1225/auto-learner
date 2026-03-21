@@ -1,0 +1,13 @@
+# auto-learner 依赖清单
+# 核心依赖
+python-dotenv>=1.0.0
+httpx>=0.24.0
+tenacity>=8.2.0
+
+# 可选依赖
+flask>=2.3.0
+tqdm>=4.65.0
+
+# 测试依赖
+pytest>=7.4.0
+pytest-cov>=4.1.0

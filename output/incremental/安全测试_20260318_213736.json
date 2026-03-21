@@ -1,0 +1,1637 @@
+{
+  "topic": "安全测试",
+  "topic_id": "testing-06",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/455738318",
+      "title": "什么是OWASP Top 10？ - 知乎",
+      "content": "OWASP Top 10是每个Web应用程序的最低或基本安全测试要求。 OWASP Top 10于2003年首次推出，经过多次修订，当前提供的是2021年的报告草案。 OWASP表示， “OWASP Top 10 2021是一个良 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/455738318",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/www-project-top-ten/",
+      "title": "OWASP Top Ten Web Application Security Risks",
+      "content": "The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/www-project-top-ten/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/58425870",
+      "title": "如何看待时隔四年OWASP TOP10的更新？",
+      "content": "二、为什么OWASP TOP 10 LIST很重要 自2003年以来，OWASP 一直在持续发布着它的TOP 10 LIST，而且每两到三年会根据 AppSec 市场的进步和变化更新一次。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/58425870",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/Top10/2025/en/",
+      "title": "OWASP Top 10:2025",
+      "content": "The OWASP Top 10 is a standard awareness document for developers and web application security. It represents a broad consensus about the most critical security ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/Top10/2025/en/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/624115681",
+      "title": "OWASP API 安全 Top 10有了新变化，这对我们意味着什么？",
+      "content": "开放全球应用程序安全项目 （OWASP） 最近发布了自 2019 年以来其 API 安全 Top 10 文档的第一个更新版本的候选版本（草案）。让我们回顾一下在该草案中提议的更改，看看哪些关键因素正在影响当 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/624115681",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cloudflare.com/learning/security/threats/owasp-top-10/",
+      "title": "What is OWASP? What is the OWASP Top 10? | Cloudflare",
+      "content": "What is the OWASP Top 10? · 1. Broken Access Control · 2. Cryptographic Failures · 3. Injection · 4. Insecure Design · 5. Security Misconfiguration · 6.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cloudflare.com",
+        "/learning/security/threats/owasp-top-10/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/594624130",
+      "title": "安全测试面试主要问那些问题？ - 知乎",
+      "content": "另外，需要参考OWASP Top 10和其他相关的安全标准和最佳实践，以确保涵盖了所有必要的漏洞和问题。 关注Web应用程序的认证和授权机制、数据输入和输出验证、安全配置和加密等方面，以确 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/594624130",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/Top10/2025/0x00_2025-Introduction/",
+      "title": "Introduction - OWASP Top 10:2025",
+      "content": "Introducing the OWASP Top 10:2025 · A01:2025 - Broken Access Control · A02:2025 - Security Misconfiguration · A03:2025 - Software Supply Chain Failures · A04: ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/Top10/2025/0x00_2025-Introduction/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/zvideo/1410559327690633216",
+      "title": "【实操教学】OWASP TOP10 网络渗透测试系列课程--第一期 介绍",
+      "content": "Aug 15, 2021 · 【实操教学】OWASP TOP10 网络渗透测试系列课程--第一期 介绍 发布于 2021-08-15 20:14 ・ 2.3 万次播放 赞同 14 2 条评论 网络渗透 渗透测试 信息安全 网络安全 网站渗透 渗透师",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/zvideo/1410559327690633216",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "content": "The OWASP Top 10 for Large Language Model Applications continues to be a core component of our work, identifying the most critical security vulnerabilities in ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/www-project-top-10-for-large-language-model-applications/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/668985894",
+      "title": "如果想学习网络安全挖漏洞，有哪些书籍或课程推荐？ - 知乎",
+      "content": "OWASP Top 10安全漏洞详解课程 推荐理由：OWASP Top 10列出了Web应用程序中最常见的十大安全漏洞，相关课程会深入剖析这些漏洞的原理、攻击手法及防御措施，对提升Web安全漏洞挖掘能力大 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/668985894",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.blackduck.com/glossary/what-is-owasp-top-10.html",
+      "title": "What Is the OWASP Top 10 and How Does It Work? - Black Duck",
+      "content": "OWASP Top 10 2021 · 1. Broken Access Control (A01:2021) · 2. Cryptographic Failures (A02:2021) · 3. Injection (A03:2021) · 4. Insecure Design (A04:2021) · 5.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.blackduck.com",
+        "/glossary/what-is-owasp-top-10.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/zm/art/1916069515546034683",
+      "title": "渗透测试从0基础到精通，20-35岁看完这一篇就够了（非常详细）",
+      "content": "Jun 13, 2025 · 二、渗透测试常用工具使用 对于入门级的渗透测试，会使用 nmap、Burpsuite、Kali Linux 、sqlmap 就基本足够了。 三、Web渗透常见漏洞测试 对于入门级的渗透测试，可以先掌握 OWASP …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/zm/art/1916069515546034683",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/www-project-mobile-top-10/",
+      "title": "OWASP Mobile Top 10",
+      "content": "Top 10 Mobile Risks - Final List 2016 · M1: Improper Platform Usage · M2: Insecure Data Storage · M3: Insecure Communication · M4: Insecure Authentication · M5: ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/www-project-mobile-top-10/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/lives/1026208091473330176",
+      "title": "owasp top10网络安全入门到放肆 - 知乎 Live",
+      "content": "通过网络安全实例介绍owasp top10的漏洞特点和防御方案 包括：注入攻击，失效的身份认证，敏感数据泄露，XML外部实体，失效的访问控制，安全配置错误，跨站脚本（XSS），不安全的反序列化，使 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/lives/1026208091473330176",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/owasp/top10",
+      "title": "Official OWASP Top 10 Document Repository · GitHub",
+      "content": "Official OWASP Top 10 Document Repository. Contribute to OWASP/Top10 development by creating an account on GitHub.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/owasp/top10",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/column/p/31777509",
+      "title": "使用Docker搭建WebGoat环境 - 知乎",
+      "content": "作者：啊陈WebGoat是什么相信大名鼎鼎的OWASP组织大家都知道，其中最熟悉的就是owasp top 10。 WebGoat是OWASP组织研制出的用于进行web漏洞实验的应用平台，用来说明web应用中存在的安 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/column/p/31777509",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.beyondtrust.com/resources/glossary/owasp-top-10",
+      "title": "OWASP Top 10 Security Risks - BeyondTrust",
+      "content": "The OWASP Top Ten aims to improve secure development of web applications, but the same criteria are often used for evaluating the security of any web app.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.beyondtrust.com",
+        "/resources/glossary/owasp-top-10",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/topic/20207245/top-answers",
+      "title": "有问题，就会有答案 - 知乎",
+      "content": "广播电视节目制作经营许可证:（京）字第06591号 互联网宗教信息服务许可证：京（2022）0000078",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/topic/20207245/top-answers",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.imperva.com/learn/application-security/owasp-top-10/",
+      "title": "What is OWASP | What are OWASP Top 10 Vulnerabilities - Imperva",
+      "content": "OWASP Top 10 is a research project that offers rankings of and remediation advice for the top 10 most serious web application security dangers.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.imperva.com",
+        "/learn/application-security/owasp-top-10/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/cybersecurity",
+      "title": "What Is Cybersecurity? | IBM",
+      "content": "IBM's definition of cybersecurity. Learn how modern threats evolve with technology, stay ahead with trends and access the latest security reports.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/cybersecurity",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://owasp.org/www-project-web-security-testing-guide/latest/3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies",
+      "title": "Penetration Testing - WSTG - Latest | OWASP Foundation",
+      "content": "Penetration Testing Framework · Network Footprinting (Reconnaissance) · Discovery & Probing · Enumeration · Password cracking · Vulnerability Assessment · AS/400 ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "owasp.org",
+        "/www-project-web-security-testing-guide/latest/3-The_OWASP_Testing_Framework/1-Penetration_Testing_Methodologies",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/mx-es/think/topics/it-security",
+      "title": "¿Qué es la seguridad informática? | IBM",
+      "content": "La seguridad informática protege los sistemas informáticos, las redes y los datos digitales de una organización contra el acceso no autorizado, las filtraciones de datos, los ataques cibernéticos y …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/mx-es/think/topics/it-security",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://deepstrike.io/blog/penetration-testing-methodology",
+      "title": "Penetration Testing Methodology 2025: Complete Guide - DeepStrike",
+      "content": "What is a pentest methodology? It's a formal plan that outlines the phases and rules for an ethical hacking engagement, ensuring the test is ...",
+      "publishedDate": "2025-08-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "deepstrike.io",
+        "/blog/penetration-testing-methodology",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-08-26 00:00:00"
+    },
+    {
+      "url": "https://www.ibm.com/think/security",
+      "title": "Security | IBM",
+      "content": "Leverage educational content like blogs, articles, videos, courses, reports and more, crafted by IBM experts, on emerging security and identity technologies.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/security",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ibm.com/think/insights/pen-testing-methodology",
+      "title": "Top Penetration Testing Methodologies - IBM",
+      "content": "A penetration test, or “pen test,” is a security test that is run to mock a cyberattack in action. A cyberattack may include a phishing attempt or a breach of a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/insights/pen-testing-methodology",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/web-security",
+      "title": "What is web security? - IBM",
+      "content": "Web security encompasses a range of solutions and security policies that organizations rely on to protect their networks, users, and assets from various security risks.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/web-security",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.imperva.com/learn/application-security/penetration-testing/",
+      "title": "What is Penetration Testing | Step-By-Step Process & Methods",
+      "content": "In the context of web application security, penetration testing is commonly used to augment a web application firewall (WAF). Pen testing can involve the ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.imperva.com",
+        "/learn/application-security/penetration-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/data-security-implementation",
+      "title": "Guide for Implementing Data Security | IBM",
+      "content": "Data security isn't just important, it's essential. Discover how to safeguard your information with this guide on data governance, protection, and incident response.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/data-security-implementation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.dataguard.com/blog/penetration-testing-methodologies/",
+      "title": "An overview of penetration testing methodologies: which one is right ...",
+      "content": "Penetration testing helps you spot security weaknesses before attackers do. By finding these gaps early, you can protect your sensitive data and ...",
+      "publishedDate": "2024-10-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.dataguard.com",
+        "/blog/penetration-testing-methodologies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-10-15 00:00:00"
+    },
+    {
+      "url": "https://www.zdnet.com/article/microsoft-rolls-out-windows-security-changes-to-prevent-another-crowdstrike-meltdown/",
+      "title": "Microsoft rolls out Windows security changes to prevent another ...",
+      "content": "Jun 26, 2025 · It's been almost a year since CrowdStrike crashed Windows PCs and disrupted businesses worldwide. New changes to the Windows security architecture will make those outages …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zdnet.com",
+        "/article/microsoft-rolls-out-windows-security-changes-to-prevent-another-crowdstrike-meltdown/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.rootshellsecurity.net/penetration-testing-methodologies/",
+      "title": "Penetration Testing Methodologies - Rootshell Security",
+      "content": "A penetration testing methodology is a structured framework that guides how a penetration test is planned, executed, and reported. It outlines ...",
+      "publishedDate": "2025-07-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.rootshellsecurity.net",
+        "/penetration-testing-methodologies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-07-11 00:00:00"
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/security-posture",
+      "title": "What is security posture? - IBM",
+      "content": "Security posture is an indicator of an organization’s security status. Its strength is determined by the security controls and security policies in place.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/security-posture",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.offsec.com/cyberversity/penetration-testing/",
+      "title": "What is Penetration Testing? Pentesting 101 - OffSec",
+      "content": "Penetration testing, also known as pen testing, is a proactive approach to cybersecurity that involves authorized attempts to breach an organization's computer ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.offsec.com",
+        "/cyberversity/penetration-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.ibm.com/think/insights/physical-cybersecurity",
+      "title": "Physical Security in Cybersecurity | IBM",
+      "content": "Most of us think of cybersecurity as a purely digital affair, but cyberattacks can actually begin right here in the physical world.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/insights/physical-cybersecurity",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.pcisecuritystandards.org/documents/Penetration-Testing-Guidance-v1_1.pdf",
+      "title": "Penetration Testing Guidance - PCI Security Standards Council",
+      "content": "To confirm that the applicable controls required by PCI DSS—such as scope, vulnerability management, methodology, and segmentation—are in place. There are three ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.pcisecuritystandards.org",
+        "/documents/Penetration-Testing-Guidance-v1_1.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zdnet.com/article/exploitable-ai-agents-servicenow-microsoft-security-warnings/",
+      "title": "Microsoft and ServiceNow's exploitable agents reveal a growing - and ...",
+      "content": "Feb 4, 2026 · Once deployed on corporate networks, AI agents can become every threat actor's fantasy. Lesson one for cybersecurity pros: limit privileges.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zdnet.com",
+        "/article/exploitable-ai-agents-servicenow-microsoft-security-warnings/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://trilightsecurity.com/index.php/2024/12/12/penetration-testing-methodologies/",
+      "title": "Penetration Testing Methodologies - Trilight Security",
+      "content": "The methodology covers three phases, such as 1) Planning, which accounts for defining objectives and scope; establishing roles, responsibilities ...",
+      "publishedDate": "2024-12-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "trilightsecurity.com",
+        "/index.php/2024/12/12/penetration-testing-methodologies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-12-12 00:00:00"
+    },
+    {
+      "url": "https://www.zdnet.com/article/how-to-get-free-windows-10-security-patches-on-your-pc-from-now-to-october-2026/",
+      "title": "How to get free Windows 10 security patches on your PC - from now to ...",
+      "content": "Nov 24, 2025 · Don't want to pay $30 to keep Windows 10 security updates? Microsoft offers several workarounds, with the best deal available for European users.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zdnet.com",
+        "/article/how-to-get-free-windows-10-security-patches-on-your-pc-from-now-to-october-2026/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.vikingcloud.com/blog/top-5-penetration-testing-methodologies",
+      "title": "Top 5 Penetration Testing Methodologies - VikingCloud",
+      "content": "It's a series of technical guidelines followed to ensure security vulnerabilities are found and investigated. For example, some internal ...",
+      "publishedDate": "2024-10-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.vikingcloud.com",
+        "/blog/top-5-penetration-testing-methodologies",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-10-01 00:00:00"
+    },
+    {
+      "url": "https://blog.darkthread.net/blog/vulnerability-terms/",
+      "title": "資安常識 - 漏洞 (Vulnerability) 術語整理-黑暗執行緒",
+      "content": "Oct 6, 2020 · 前幾天完成網頁轉電子書批次工具，挑了幾篇 2019 年 iT邦幫忙鐵人賽系列文轉成 ePub，方便通勤或閒暇閱讀。其中有篇講電腦系統漏洞(Vulnerability)挺實用，其中有不少術語工作 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.darkthread.net",
+        "/blog/vulnerability-terms/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cycognito.com/learn/vulnerability-assessment/",
+      "title": "Vulnerability Assessment: Process, Challenges & Best Practices",
+      "content": "Vulnerability assessment involves identifying and minimizing all the possible points in an organization's network—both internal and external—where unauthorized ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cycognito.com",
+        "/learn/vulnerability-assessment/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://blog.darkthread.net/blog/host-header-vulnerability/",
+      "title": "HTTP Host Header 資安弱點-黑暗執行緒",
+      "content": "Sep 12, 2023 · 同事分享資安知識一則：在網頁引用 Host Header 可能形成資安弱點，給予攻擊者操作重新導向或引用惡意程式的機會。特筆記備忘。 使用 IIS + ASP.NET 示範如下： &lt;%@Page …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.darkthread.net",
+        "/blog/host-header-vulnerability/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sentinelone.com/cybersecurity-101/cybersecurity/vulnerability-assessment-best-practices/",
+      "title": "Top 10 Vulnerability Assessment Best Practices - SentinelOne",
+      "content": "Learn about the top 10 vulnerability assessment best practices, essential strategies, and proven methods. Discover how to minimize risks, improve compliance,",
+      "publishedDate": "2025-08-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sentinelone.com",
+        "/cybersecurity-101/cybersecurity/vulnerability-assessment-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-08-29 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1777866692919736060.html",
+      "title": "爱情岛论坛路线 - 百度知道",
+      "content": "Feb 29, 2024 · 爱情岛论坛路线爱情岛论坛路线是指通过特定方式访问和浏览爱情岛论坛的指南或路径。通常，这涉及到在网络上搜索论坛地址、注册账号、登录、浏览帖子以及参与讨论等步骤。爱情岛论 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1777866692919736060.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sprocketsecurity.com/blog/vulnerability-assessment-process",
+      "title": "Vulnerability Assessment Process and 5 Critical Best Practices",
+      "content": "What Is a Vulnerability Assessment? A vulnerability assessment identifies and evaluates potential security weaknesses in an organization's ...",
+      "publishedDate": "2025-04-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sprocketsecurity.com",
+        "/blog/vulnerability-assessment-process",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-04-02 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1379479580841851059.html",
+      "title": "美图秀秀网页版入口 - 百度知道",
+      "content": "Nov 3, 2024 · 美图秀秀网页版入口美图秀秀网页版为我们提供了丰富的图片编辑功能，无论是新手还是专业人士都能轻松上手。访问美图秀秀官网就能直接使用，无需下载安装，非常方便快捷。具体操作步 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1379479580841851059.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.checkpoint.com/cyber-hub/what-is-vulnerability-management/top-8-vulnerability-management-best-practices/",
+      "title": "Top 8 Vulnerability Management Best Practices - Checkpoint",
+      "content": "When designing a vulnerability assessment program, it's also important to consider the visibility of various vulnerabilities. Ideally, vulnerability scans ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.checkpoint.com",
+        "/cyber-hub/what-is-vulnerability-management/top-8-vulnerability-management-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://blog.darkthread.net/blog/7-zip-priv-escalation-cve/",
+      "title": "存在爭議的 CVE - 7-Zip 說明檔管理者權限漏洞-黑暗執行緒",
+      "content": "Apr 21, 2022 · 來源： 7-Zip App Vulnerability Grants Admin Privilege to Attackers by tom's HARDWARE 該漏洞的 Github 討論區，大家反映無法重現，漏洞提報者 Kağan Çapar 基於怕漏洞被濫用理由，不 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.darkthread.net",
+        "/blog/7-zip-priv-escalation-cve/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.imperva.com/learn/application-security/vulnerability-assessment/",
+      "title": "What is Vulnerability Assessment | VA Tools and Best Practices",
+      "content": "A vulnerability assessment is a systematic review of security weaknesses in an information system. It evaluates if the system is susceptible to any known ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.imperva.com",
+        "/learn/application-security/vulnerability-assessment/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/467476379169326845.html",
+      "title": "丶这个在中间的顿号怎么打出来进去详细要求_百度知道",
+      "content": "Aug 5, 2024 · 在中文输入环境下，打出位于中间的顿号（丶，通常也称作“点”或“着重号”，但在传统意义上不完全等同于顿号“、”），有几种方法，具体取决于你所使用的操作系统和输入法。 1. **使用输入 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/467476379169326845.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.rippling.com/blog/vulnerability-assessment",
+      "title": "Vulnerability Assessment: Process and Best Practices - Rippling",
+      "content": "A vulnerability assessment is the process of identifying, quantifying, and prioritizing security weaknesses in your systems and networks.",
+      "publishedDate": "2024-11-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.rippling.com",
+        "/blog/vulnerability-assessment",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2024-11-25 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/262978139347913405.html",
+      "title": "月份的英文缩写及全名 - 百度知道",
+      "content": "月份的英文缩写及全名 1. 一月 January （Jan）2. 二月 February （Feb）3. 三月 March （Mar） 4. 四月 April （Apr）5. 五月 May （May）6. 六月 June （Jun）7. 七月 July （Jul）8. 八月 August （Aug）9. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/262978139347913405.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zscaler.com/zpedia/how-to-conduct-effective-vulnerability-assessments",
+      "title": "How to Conduct Effective Vulnerability Assessments | Zpedia - Zscaler",
+      "content": "Key Best Practices for Effective Vulnerability Assessments · Regular assessments: Run vulnerability assessments periodically and after significant changes in ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zscaler.com",
+        "/zpedia/how-to-conduct-effective-vulnerability-assessments",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1895741522561036108.html",
+      "title": "方舟生存进化原始恐惧全生物代码 - 百度知道",
+      "content": "Aug 9, 2025 · 方舟生存进化原始恐惧全生物代码方舟生存进化原始恐惧模组的全生物代码包括但不限于以下一些恐龙的代码：精英系列恐龙 ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1895741522561036108.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://es-la.tenable.com/principles/vulnerability-assessment-principles",
+      "title": "Vulnerability assessment principles | Tenable®",
+      "content": "A vulnerability assessment program can reduce your organizational risks by eliminating blind spots in your attack surface, discover and analyze all of your ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "es-la.tenable.com",
+        "/principles/vulnerability-assessment-principles",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://blog.darkthread.net/blog/bash-vulnerable-test/",
+      "title": "Bash漏洞檢測-黑暗執行緒",
+      "content": "Sep 26, 2014 · 9/24 US-CERT、RedHat及多家資安業者揭露一則消息：Bash 存在嚴重安全漏洞。 Bash Shell 從 2004 年 7 月起存在一個安全漏洞，允許環境變數設定指令夾帶惡意指令被一併執行。當今世 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.darkthread.net",
+        "/blog/bash-vulnerable-test/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ionix.io/guides/vulnerability-assessment/vulnerability-testing/",
+      "title": "Vulnerability Testing: Methods, Tools, and Best Practices - IONIX",
+      "content": "Vulnerability testing is the process of using a vulnerability scanner to uncover security weaknesses, such as software vulnerabilities and misconfigurations.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ionix.io",
+        "/guides/vulnerability-assessment/vulnerability-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/445717837079598764.html",
+      "title": "抖音电脑版福袋在哪里抢？电脑版福袋怎么参加？_百度知道",
+      "content": "Apr 27, 2025 · 抖音电脑版福袋在“活动页面”抢，参加福袋活动的方法如下： 一、抖音电脑版福袋在哪里抢 打开抖音电脑版：确保已经安装了抖音电脑版客户端，并在电脑上成功登录账号。 进入活动页 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/445717837079598764.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.fortra.com/resources/guides/7-best-practices-for-vulnerability-assessment",
+      "title": "7 Best Practices for Vulnerability Assessment & Management - Fortra",
+      "content": "Choosing the right vulnerability assessment and management solution can be overwhelming. The threat is real as it's not a matter of if your organization ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.fortra.com",
+        "/resources/guides/7-best-practices-for-vulnerability-assessment",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:36.428339"
+}

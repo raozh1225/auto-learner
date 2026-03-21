@@ -1,0 +1,1550 @@
+{
+  "topic": "后端开发实践",
+  "topic_id": "backend-dev-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://github.com/zhanymkanov/fastapi-best-practices",
+      "title": "FastAPI Best Practices and Conventions we used at our startup",
+      "content": "FastAPI is an async-first framework—it's designed to work with async I/O operations, which is why it's so fast. However, FastAPI doesn't restrict you to only async routes; you can use sync routes too. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/zhanymkanov/fastapi-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        1
+      ],
+      "score": 4.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://auth0.com/blog/fastapi-best-practices/",
+      "title": "FastAPI Best Practices - Auth0",
+      "content": "Jan 23, 2026 · In this article, we will go beyond the basics and explore the architectural patterns and best practices required to build production-ready FastAPI applications.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "auth0.com",
+        "/blog/fastapi-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        2
+      ],
+      "score": 2.0,
+      "category": "general",
+      "publishedDate": "2026-01-23T00:00:00",
+      "pubdate": "2026-01-23 00:00:00"
+    },
+    {
+      "url": "https://dev.to/mohammad222pr/structuring-a-fastapi-project-best-practices-53l6",
+      "title": "Structuring a FastAPI Project: Best Practices - DEV Community",
+      "content": "Mar 14, 2025 · This article outlines a structured approach to organizing FastAPI projects, inspired by the official documentation and best practices. Recommended FastAPI Project Structure",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/mohammad222pr/structuring-a-fastapi-project-best-practices-53l6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        4,
+        5
+      ],
+      "score": 0.9,
+      "category": "general",
+      "publishedDate": "2025-03-14T00:00:00",
+      "pubdate": "2025-03-14 00:00:00"
+    },
+    {
+      "url": "https://medium.com/@lautisuarez081/fastapi-best-practices-and-design-patterns-building-quality-python-apis-31774ff3c28a",
+      "title": "FastAPI: SOLID Principles and Design Patterns | Medium",
+      "content": "Sep 11, 2024 · However, to get the most out of this powerful tool, it is essential to follow some good practices and design patterns that allow us to write clean, maintainable and scalable code.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@lautisuarez081/fastapi-best-practices-and-design-patterns-building-quality-python-apis-31774ff3c28a",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing",
+        "startpage"
+      ],
+      "positions": [
+        3,
+        9
+      ],
+      "score": 0.8888888888888888,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@abipoongodi1211/fastapi-best-practices-a-complete-guide-for-building-production-ready-apis-bb27062d7617",
+      "title": "FastAPI Best Practices: A Complete Guide for Building Production ...",
+      "content": "Quick Reference Checklist · Use Gunicorn with Uvicorn workers · Add health check endpoints · Implement structured logging · Use proper resource ...",
+      "publishedDate": "2025-11-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@abipoongodi1211/fastapi-best-practices-a-complete-guide-for-building-production-ready-apis-bb27062d7617",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-11-10 00:00:00"
+    },
+    {
+      "url": "https://www.reddit.com/r/Python/comments/wrt7om/fastapi_best_practices/",
+      "title": "FastAPI Best Practices : r/Python - Reddit",
+      "content": "Although FastAPI is a great framework with fantastic documentation, it's not quite obvious how to build larger projects for beginners.",
+      "publishedDate": "2022-08-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/Python/comments/wrt7om/fastapi_best_practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2022-08-19 00:00:00"
+    },
+    {
+      "url": "https://fastlaunchapi.dev/blog/fastapi-best-practices-production-2026",
+      "title": "FastAPI Best Practices for Production: Complete 2026 Guide",
+      "content": "Jan 28, 2026 · This comprehensive guide covers everything you need to know to deploy FastAPI applications to production in 2026, based on real-world patterns implemented in the FastLaunchAPI …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "fastlaunchapi.dev",
+        "/blog/fastapi-best-practices-production-2026",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://deepwiki.com/zhanymkanov/fastapi-best-practices",
+      "title": "zhanymkanov/fastapi-best-practices | DeepWiki",
+      "content": "Apr 18, 2025 · This document provides an overview of the FastAPI Best Practices repository, which contains opinionated conventions and architectural approaches for building scalable, maintainable …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "deepwiki.com",
+        "/zhanymkanov/fastapi-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/tutorial/bigger-applications/",
+      "title": "Bigger Applications - Multiple Files - FastAPI",
+      "content": "History, Design and Future · Benchmarks · Repository ... then go to the parent of that package (there's no parent package, app is the top level )...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "fastapi.tiangolo.com",
+        "/tutorial/bigger-applications/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://fastapi.tiangolo.com/",
+      "title": "FastAPI",
+      "content": "FastAPI is a modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints. The key features are: Fast: Very high performance, on par with NodeJS …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "fastapi.tiangolo.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=kmJz8w5ij8Y",
+      "title": "15 FastAPI Best Practices For Production - YouTube",
+      "content": "I've curated a list of 15 FastAPI best practices and anti-patterns that every FastAPI developer should know to build production-grade web ...",
+      "publishedDate": "2025-07-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=kmJz8w5ij8Y",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-13 00:00:00"
+    },
+    {
+      "url": "https://technostacks.com/blog/mastering-fastapi-a-comprehensive-guide-and-best-practices/",
+      "title": "Mastering FastAPI: A Comprehensive Guide and Best Practices",
+      "content": "Feb 19, 2024 · Check out the FastAPI comprehensive guide here! Find out best practices, boost performance, master testing, deployment, and related FAQs.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "technostacks.com",
+        "/blog/mastering-fastapi-a-comprehensive-guide-and-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.linkedin.com/pulse/fastapi-best-practices-condensed-guide-examples-nuno-bispo-9pd2e",
+      "title": "FastAPI Best Practices: A Condensed Guide with Examples - LinkedIn",
+      "content": "This guide presented essential best practices for building FastAPI applications. By setting up and structuring your project for scalability, using Pydantic for ...",
+      "publishedDate": "2024-04-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.linkedin.com",
+        "/pulse/fastapi-best-practices-condensed-guide-examples-nuno-bispo-9pd2e",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-04-30 00:00:00"
+    },
+    {
+      "url": "https://asifmuhammad.com/articles/building-restful-apis-with-fastapi-best-practices",
+      "title": "Building RESTful APIs with FastAPI: Best Practices and Patterns",
+      "content": "Learn best practices for building production-ready RESTful APIs with FastAPI. Covering architecture, error handling, validation, documentation, and security.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "asifmuhammad.com",
+        "/articles/building-restful-apis-with-fastapi-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://codezup.com/learn-build-scalable-apis-with-fastapi-hands-on-guide/",
+      "title": "How to Build Scalable APIs with FastAPI – A Comprehensive Guide",
+      "content": "Apr 4, 2025 · Discover how to build scalable and efficient APIs using FastAPI. This hands-on guide covers best practices, real-world examples, and tips for creating robust backend services.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codezup.com",
+        "/learn-build-scalable-apis-with-fastapi-hands-on-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://developer-service.blog/fastapi-best-practices-a-condensed-guide-with-examples/",
+      "title": "FastAPI Best Practices: A Condensed Guide with Examples",
+      "content": "Key Features and Importance of Best Pratices · Maintainability: Adhering to best practices ensures that your code is well-organized, easy to ...",
+      "publishedDate": "2024-04-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "developer-service.blog",
+        "/fastapi-best-practices-a-condensed-guide-with-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-04-30 00:00:00"
+    },
+    {
+      "url": "https://pt.stackoverflow.com/questions/157034/o-que-%C3%A9-o-npm-e-o-node",
+      "title": "O que é o NPM e o Node? - Stack Overflow em Português",
+      "content": "Oct 6, 2016 · O título da pergunta já diz tudo. Há muitos artigos sobre isso, mas de uma forma clara e para iniciante, o que é de facto o NPM e o que faz? Tal como o Node? O que é que contribuem na …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "pt.stackoverflow.com",
+        "/questions/157034/o-que-%C3%A9-o-npm-e-o-node",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.w3schools.com/nodejs/nodejs_architecture.asp",
+      "title": "Node.js Architecture - W3Schools",
+      "content": "Node.js uses a single-threaded, event-driven architecture that is designed to handle many connections at once, efficiently and without blocking the main thread.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.w3schools.com",
+        "/nodejs/nodejs_architecture.asp",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/33578075",
+      "title": "知乎 - 有问题，就会有答案",
+      "content": "国外有一篇非常好的Node.js 介绍文章，从原理入手讲解，在这里给大家翻译一下（本人非翻译出身，一些地方结合了点个人 ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/33578075",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vitalii-zdanovskyi.medium.com/a-definitive-guide-to-building-a-nodejs-app-using-clean-architecture-and-typescript-41d01c6badfa",
+      "title": "A definitive guide to building a NodeJS app, using Clean ...",
+      "content": "Of course, we're going to use Type Script (With the whole clean architecture, it would be a waste not to utilize static typing and interfaces), ...",
+      "publishedDate": "2025-03-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vitalii-zdanovskyi.medium.com",
+        "/a-definitive-guide-to-building-a-nodejs-app-using-clean-architecture-and-typescript-41d01c6badfa",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-03-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/634587715",
+      "title": "2024年nodejs凉了吗？凉到什么程度了？ - 知乎",
+      "content": "尤其国外，node做服务非常多，不像国内bff多。 可能真正用node的都忙着赚钱，没空分享吧。 著名开发者mcolina又搞了他的创业项目 promattic，全部node，他是fastify作者，可见国外对node认可度极高 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/634587715",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.logrocket.com/node-js-project-architecture-best-practices/",
+      "title": "Node.js project architecture best practices - LogRocket Blog",
+      "content": "js stems from how it integrates non-blocking I/O with its event-driven architecture. Node.js can process numerous requests concurrently without ...",
+      "publishedDate": "2024-08-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.logrocket.com",
+        "/node-js-project-architecture-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-08-30 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/574241902",
+      "title": "前端开发中 Node.js 的作用是什么？ - 知乎",
+      "content": "谢邀。Node.js 赋予了 JavaScript 很多没有的能力，例如读写文件、发起跨域的网络请求、连接数据库等。 前端边界因 Node.js 变得很广，一个前端也可以做后端的工作，俗称全栈工程师。 在阅读 Node.js …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/574241902",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/node/comments/fu33we/a_guide_for_designing_nodejs_backend_architecture/",
+      "title": "A guide for designing Node.js backend architecture like a Pro - Reddit",
+      "content": "220 votes, 48 comments. Good stuff. I really enjoyed looking through the code and reading the article. One question I have, ...",
+      "publishedDate": "2020-04-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/node/comments/fu33we/a_guide_for_designing_nodejs_backend_architecture/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2020-04-03 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/2001975920689423905",
+      "title": "大家都在电脑上安装了openclaw了吗？ - 知乎",
+      "content": "请问你是在Windows还是在mac或者是在Linux下装的呢？成功了吗？有谁在Windows下成功安装了呢？请分享一下…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/2001975920689423905",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://afteracademy.com/article/design-node-js-backend-architecture-like-a-pro",
+      "title": "Design NodeJs Backend Architecture like a Pro - AfterAcademy",
+      "content": "Node.js backend architecture in Typescript. Learn the concepts behind building a highly maintainable and performant backend server ...",
+      "publishedDate": "2025-05-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "afteracademy.com",
+        "/article/design-node-js-backend-architecture-like-a-pro",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-05-12 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1979482353974916229",
+      "title": "Anthropic 宣布收购 Bun，这对 Node.js 冲击有多大？对 AI 编码生态意 …",
+      "content": "node，deno，bun 三个里面，自己体验下来，bun 是最简单的，没有历史包袱，不太需要开发着过多的折腾。 Anthropic 收购 bun 后肯定会和 claude code 深度集成。 不管是云端提供 sandbox 或者是最 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1979482353974916229",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/node-js/node-js-web-application-architecture/",
+      "title": "Node.js Web Application Architecture - GeeksforGeeks",
+      "content": "Node.js Server Architecture: To manage several concurrent clients, Node.js employs a “Single Threaded Event Loop\" design. The JavaScript event- ...",
+      "publishedDate": "2025-01-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/node-js/node-js-web-application-architecture/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-01-16 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/585023012?write",
+      "title": "目前最好的node web框架是哪个? - 知乎",
+      "content": "Hono. 一个目前不算很完善的全栈toolkit, 优点是性能好, 因为早期定位边缘计算, 所以和deno、cloudflare worker适配性很高, 自己的小项目可以直接白嫖cloudflare的免费额度. 内置一个性能不错且基本满足 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/585023012",
+        "",
+        "write",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://capaciteam.com/using-node-js-for-backend-development/",
+      "title": "The Pros & Cons of Using Node.js for Backend Development",
+      "content": "Node.js's event-driven architecture is one of its most appealing features. This model is perfect for handling multiple concurrent connections efficiently, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "capaciteam.com",
+        "/using-node-js-for-backend-development/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/458718651",
+      "title": "Node.js 如何创建虚拟环境？ - 知乎",
+      "content": "May 10, 2021 · Node.js 如何创建虚拟环境？ 举个例子： 我在D盘装了node.js、这个D盘的node我就不动它了！ 可以基于D盘的node，在E盘或F盘或G盘创建node虚拟环境。 这样的效果… 显示全部 关注 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/458718651",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/afteracademy/nodejs-backend-architecture-typescript",
+      "title": "afteracademy/nodejs-backend-architecture-typescript: Node.js ...",
+      "content": "Node.js Backend Architecture Typescript - Learn to build a backend server for production ready blogging platform like Medium and FreeCodeCamp.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/afteracademy/nodejs-backend-architecture-typescript",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/topic/19569535",
+      "title": "node.js - 知乎",
+      "content": "Node.js是一个Javascript运行环境 (runtime environment)，发布于2009年5月，由Ryan Dahl开发，实质是对Chrome V8引擎进行了封装。Node.js对一些特殊用例进行优化，提供替代的API，使得V8在非 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/topic/19569535",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ksolves.com/blog/node-js/architecture-guide",
+      "title": "Node.js Architecture: A Beginner's Guide - Ksolves",
+      "content": "Node.js uses a single-threaded, event-driven model powered by the libuv library, enabling it to handle thousands of concurrent client requests ...",
+      "publishedDate": "2025-11-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ksolves.com",
+        "/blog/node-js/architecture-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-11-20 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/583909934",
+      "title": "来，告诉你Node.js究竟是什么？ - 知乎",
+      "content": "Feb 13, 2023 · 以下文字版： Node.js究竟是什么? Node.js 是一种基于 Chrome V8 引擎的 JavaScript 运行时环境，它使得 JavaScript 可以在服务器端运行。Node.js 可以在服务器端运行 JavaScript 代码， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/583909934",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/ernest_litsa_6cbeed4e5669/advanced-nodejs-and-express-backend-development-best-practices-patterns-and-tools-452",
+      "title": "Advanced Node.js and Express Backend Development",
+      "content": "Node.js, paired with Express.js, remains a go-to choice for developers building RESTful APIs and backend services. While basic implementations ...",
+      "publishedDate": "2025-04-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/ernest_litsa_6cbeed4e5669/advanced-nodejs-and-express-backend-development-best-practices-patterns-and-tools-452",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-04-16 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/485758060",
+      "title": "什么是 JWT？ - 知乎",
+      "content": "Header JWT第一部分是头部分，它是一个描述JWT元数据的Json对象，通常如下所示。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/485758060",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@shubhamatucsd/the-complete-guide-to-oauth-2-0-openid-connect-and-jwt-token-verification-f2516c196f3b",
+      "title": "The Complete Guide to OAuth 2.0, OpenID Connect, and JWT Token ...",
+      "content": "OAuth 2.0 is a security standard that allows users to grant third-party applications limited access to their resources without sharing their ...",
+      "publishedDate": "2025-07-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@shubhamatucsd/the-complete-guide-to-oauth-2-0-openid-connect-and-jwt-token-verification-f2516c196f3b",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-07-14 00:00:00"
+    },
+    {
+      "url": "https://pt.stackoverflow.com/questions/155013/o-que-%c3%a9-e-para-que-serve-jwt",
+      "title": "O que é e para que serve JWT? - Stack Overflow em Português",
+      "content": "Sep 26, 2016 · Vi em algum comentário aqui no site, em alguma pergunta, falando sobre JWT para resolver um problema de autenticação. Já tinha visto o termo vagamente anteriormente e eu …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "pt.stackoverflow.com",
+        "/questions/155013/o-que-%c3%a9-e-para-que-serve-jwt",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://namastedev.com/blog/understanding-oauth2-jwt-and-modern-authentication-models/",
+      "title": "Understanding OAuth2, JWT, and Modern Authentication Models",
+      "content": "Understanding OAuth2, JWT, and Modern Authentication Models TL;DR: OAuth2 is a widely-used authorization framework that allows third-party ...",
+      "publishedDate": "2026-03-12T13:36:17.994250",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "namastedev.com",
+        "/blog/understanding-oauth2-jwt-and-modern-authentication-models/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2026-03-12 13:36:17"
+    },
+    {
+      "url": "https://www.zhihu.com/question/600082482",
+      "title": "【5分钟背八股】什么是 Token?什么是 JWT?如何基于Token进行身份验 …",
+      "content": "在Web应用程序中，Token通常作为HTTP请求的头部或参数进行传递。 JWT（JSON Web Token）是一种基于Token的身份验证机制，它是一种开放标准（RFC 7519），用于在各个系统之间安全地传输 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/600082482",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.paradigmadigital.com/dev/architecture-patterns-microservices-security-jwt/",
+      "title": "Architecture Patterns in Microservices: Security with JWT - Paradigma",
+      "content": "9 Sept 2025 ... JSON Web Tokens (JWT) is a standard (RFC 7519) for securely representing claims using JSON and digital signatures. A typical JWT consists of ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.paradigmadigital.com",
+        "/dev/architecture-patterns-microservices-security-jwt/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1926440260059002695",
+      "title": "统一身份认证：OIDC、OAuth2、SAML2、JWT、CAS 等主流认证协议 …",
+      "content": "CAS 是“老牌学生证”，在校园内通行的协议，稳定但逐步被OIDC替代。 JWT 是“身份证格式”，不管哪种协议都可能使用它来传递信息，它只是一个格。 以上，真正的统一身份认证协议，企业内就是OIDC …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1926440260059002695",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.secureauth.com/ciam/en/using-jwt-profile-for-oauth-2-0-authorization-flows.html",
+      "title": "Using JWT Profile for OAuth 2.0 Authorization Flows",
+      "content": "JSON Web Token (JWTs) is a JSON-based security token encoding that enables sharing of identity and security data between independent security domains. Such ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.secureauth.com",
+        "/ciam/en/using-jwt-profile-for-oauth-2-0-authorization-flows.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/274566992",
+      "title": "jwt与token+redis，哪种方案更好用？ - 知乎",
+      "content": "在设计no session系统时，遇到了有两种可选方案：jwt与token+redis。JWT: 生成并发给客户端之后，后台是…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/274566992",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://strapi.io/blog/jwt-vs-oauth",
+      "title": "JWT vs OAuth: Build a Future-Proof Authentication System - Strapi",
+      "content": "JWT is a token format used to securely transmit data, while OAuth is an authorization framework designed to delegate access.",
+      "publishedDate": "2025-04-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "strapi.io",
+        "/blog/jwt-vs-oauth",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-04-11 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/364616467",
+      "title": "JWT认证中如何防止他人冒充token？ - 知乎",
+      "content": "JWT认证中如何防止他人冒充token？ 看JWT的文章中，作者写到JWT的交互过程 ： 1.用户请求登录服务器 2。 服务器接到请求生成一个jwt-token 3.把这个jwt-token发回… 显示全部 关注者 133 被浏览",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/364616467",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://openid.net/specs/oauth-v2-jarm-final.html",
+      "title": "JWT Secured Authorization Response Mode for OAuth 2.0 (JARM)",
+      "content": "The JWT MUST furthermore contain the authorization endpoint response parameters as defined for the particular response types, even in case of an ...",
+      "publishedDate": "2022-11-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "openid.net",
+        "/specs/oauth-v2-jarm-final.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2022-11-09 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/274566992/answers/updated",
+      "title": "jwt与token+redis，哪种方案更好用？ - 知乎",
+      "content": "从JWT和Token+Redis两者的交互流程看起来，似乎JWT方案更好一些，毕竟少了Token存储这个环节。 而且，如果将Token存储在Redis中，那Redis宕机就会出现系统不可用的情况，如果存储在数据库 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/274566992/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=xJA8tP74KD0",
+      "title": "API Authentication: JWT, OAuth2, and More - YouTube",
+      "content": "oAuth is for authorization. someone already highlighted so i dont want to mention again. Instead of using static images, you're using motion ...",
+      "publishedDate": "2024-11-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=xJA8tP74KD0",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-11-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/654157271",
+      "title": "jwt不是设定为一定期限有效的吗？怎么会有刷新的说法？ - 知乎",
+      "content": "JWT（JSON Web Token）在Java中的使用及刷新机制详解 背景与问题分析 作为一名具有10年工作经验的Java程序员，您提出的问题涉及到JWT的刷新机制及其实际应用。在现代的Web应用中，JWT被 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/654157271",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://aembit.io/blog/jwt-vs-oauth-tokens-authorization/",
+      "title": "JWT vs. OAuth: Understanding the Roles of Tokens and Authorization",
+      "content": "OAuth 2.0 defines the authorization flow and token lifecycle. OpenID Connect, an identity layer built on top of OAuth 2.0, provides authentication services and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aembit.io",
+        "/blog/jwt-vs-oauth-tokens-authorization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/590102452",
+      "title": "java web 项目中如何使用 JWT？ - 知乎",
+      "content": "2.0 JWT基本概念 2.0.1 什么是JWT JWT （JSON Web Token），是一种通过数字签名的方式，以JSON对象为载体，用于在各方之间安全地传输信息。它由三个部分组成，使用点 . 分隔： Header（ …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/590102452",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://supertokens.com/blog/oauth-vs-jwt",
+      "title": "OAuth vs JWT: Key Differences Explained | SuperTokens",
+      "content": "OAuth 2.0 can use JWTs as tokens, combining OAuth's robust authorization framework with JWT's compact, self-contained nature. Here's how they ...",
+      "publishedDate": "2024-07-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "supertokens.com",
+        "/blog/oauth-vs-jwt",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-07-20 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/683826989",
+      "title": "jwt 使用教程及 springboot 的使用 (认证授权, 简洁易上手)",
+      "content": "Feb 24, 2024 · 介绍 jwt (json web token), 一般用于认证, 双方之间传递安全信息的声明规范, 是一个开放的标志, 定义了一种简洁, 自包含的方法用于通信双方之间以 json 对象的形式安全的传递信息 可以通 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/683826989",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://workos.com/blog/what-is-api-authentication-a-guide-to-oauth-2-0-jwt-and-key-methods",
+      "title": "What Is API Authentication? A guide to OAuth 2.0, JWT, and key ...",
+      "content": "Basic authentication · API keys · Bearer tokens · OAuth 2.0 · JSON Web Tokens (JWT) · HMAC signatures · Session cookies · In review.",
+      "publishedDate": "2025-02-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "workos.com",
+        "/blog/what-is-api-authentication-a-guide-to-oauth-2-0-jwt-and-key-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-02-26 00:00:00"
+    }
+  ],
+  "total_articles": 56,
+  "saved_at": "2026-03-18T21:36:19.181488"
+}

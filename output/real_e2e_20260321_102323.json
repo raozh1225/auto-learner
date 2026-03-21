@@ -1,0 +1,33 @@
+{
+  "test_id": "20260321_102323",
+  "case_name": "影视网站",
+  "output_dir": "C:\\Users\\Administrator\\.openclaw-autoclaw\\workspace\\auto-learner\\output\\artifacts\\20260321_102323",
+  "results": {
+    "prd": {
+      "score": 86,
+      "length": 2513
+    },
+    "api": {
+      "score": 86,
+      "length": 2971
+    },
+    "database": {
+      "score": 72,
+      "length": 5263
+    },
+    "backend": {
+      "score": 86,
+      "length": 4220
+    },
+    "frontend": {
+      "score": 72,
+      "length": 5047
+    },
+    "deployment": {
+      "score": 86,
+      "length": 2179
+    }
+  },
+  "average_score": 81.33333333333333,
+  "timestamp": "2026-03-21T10:42:18.075447"
+}

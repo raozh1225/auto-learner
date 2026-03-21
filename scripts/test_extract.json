@@ -1,0 +1,30 @@
+{
+  "success": true,
+  "extracted": {
+    "concepts": [
+      "JSON 数据格式",
+      "REST API 设计",
+      "资源标识符",
+      "HTTP 方法",
+      "状态码规范"
+    ],
+    "practices": [
+      "使用 JSON 作为数据格式",
+      "使用标准 HTTP 方法",
+      "返回适当的 HTTP 状态码"
+    ],
+    "templates": [
+      "RESTful API 设计规范",
+      "JSON 响应模板",
+      "错误处理模板"
+    ],
+    "checklists": [
+      "检查 HTTP 方法是否正确使用",
+      "检查状态码是否准确",
+      "检查资源命名是否规范",
+      "检查数据格式是否为 JSON"
+    ],
+    "patterns": []
+  },
+  "quality_score": 0.55
+}

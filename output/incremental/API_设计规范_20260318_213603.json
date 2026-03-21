@@ -1,0 +1,1646 @@
+{
+  "topic": "API 设计规范",
+  "topic_id": "api-design-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://joker-gaming.asia/%E0%B8%9A%E0%B8%97%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1/%E0%B8%AA%E0%B8%A5%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%82%E0%B8%88%E0%B9%8A%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C/",
+      "title": "สล็อตค่ายโจ๊กเกอร์ รวมเกมแตกง่าย โบนัสดี 2026 - Joker Gaming",
+      "content": "สล็อตค่ายโจ๊กเกอร์ คือหนึ่งในผู้ให้บริการเกมที่ได้รับความนิยมสูงสุดในปี 2025 ด้วยจุดเด่นด้านเกมแตกง่าย โบนัสออกบ่อย และระบบที่มั่นคงปลอดภัย บทความนี้จะพาคุณรู้จักจุดแข็งของค่ายนี้ พร้อมรีวิวเกมดัง …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "joker-gaming.asia",
+        "/%E0%B8%9A%E0%B8%97%E0%B8%84%E0%B8%A7%E0%B8%B2%E0%B8%A1/%E0%B8%AA%E0%B8%A5%E0%B9%87%E0%B8%AD%E0%B8%95%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%A2%E0%B9%82%E0%B8%88%E0%B9%8A%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design",
+      "title": "Best practices for RESTful web API design - Microsoft Learn",
+      "content": "This article describes best practices for designing RESTful web APIs. It also covers common design patterns and considerations for building web APIs that are ...",
+      "publishedDate": "2025-05-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/azure/architecture/best-practices/api-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-05-08 00:00:00"
+    },
+    {
+      "url": "https://www.joker123.net/",
+      "title": "Joker Gaming",
+      "content": "1 day ago · We are constantly striving to give our members the most professional, exciting and satisfying online entertainment, with excellence service, the best games offering and highly professional staff in …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.joker123.net",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://stackoverflow.blog/2020/03/02/best-practices-for-rest-api-design/",
+      "title": "Best practices for REST API design - The Stack Overflow Blog",
+      "content": "Best practices for REST API design · Accept and respond with JSON · Use nouns instead of verbs in endpoint paths · Name collections with plural ...",
+      "publishedDate": "2020-03-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.blog",
+        "/2020/03/02/best-practices-for-rest-api-design/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2020-03-02 00:00:00"
+    },
+    {
+      "url": "https://www.jokerslotz999.com/",
+      "title": "JOKERSLOTZ999 | โจ๊กเกอร์สล็อตอันดับ 1 ในไทย บริการตลอด 24 ชั่วโมง",
+      "content": "แจกเครดิตฟรีตลอด 24 ชม. ท่านสามารถสมัครสมาชิก Joker Gaming ได้โดยตรง ที่นี่ โดยไม่ผ่านเอเย่นต์ หรือติดต่อทีมงานได้ที่ไลน์ 3cJJR. Click!",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.jokerslotz999.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@syedabdullahrahman/mastering-rest-api-design-essential-best-practices-dos-and-don-ts-for-2024-dd41a2c59133",
+      "title": "Mastering REST API Design Best Practices - Medium",
+      "content": "1 Sept 2024 ... Master REST API design with this comprehensive guide. Learn essential principles like effective URL design, proper HTTP method usage, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@syedabdullahrahman/mastering-rest-api-design-essential-best-practices-dos-and-don-ts-for-2024-dd41a2c59133",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://joker369-slot.app/",
+      "title": "โจ๊กเกอร์369 เว็บสล็อต แตกง่าย เข้าสู่ระบบ รับโปรโมชั่น",
+      "content": "ยินดีต้อนรับสู่ โจ๊กเกอร์369 แพลตฟอร์มเกมส์สล็อตที่ตอบโจทย์คนรักการเล่นเกมแบบสุดๆ ไม่ว่าคุณจะเป็นมือใหม่หรือเซียนเก๋า ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "joker369-slot.app",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://strapi.io/blog/restful-api-design-guide-principles-best-practices",
+      "title": "RESTful API Design Guide: Principles & Best Practices - Strapi",
+      "content": "Apply core REST principles: model resources as nouns, use HTTP methods for actions, maintain statelessness, and leverage caching for scalability ...",
+      "publishedDate": "2025-08-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "strapi.io",
+        "/blog/restful-api-design-guide-principles-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-08-21 00:00:00"
+    },
+    {
+      "url": "http://web.jokerslot99.com/login",
+      "title": "jokerslot99.com | เกมส์สล็อตออนไลน์, ระบบอัตโนมัติ & ฝากง่าย | ถอนไว ...",
+      "content": "สล็อตออนไลน์ ได้เงินจริง สมัครสมาชิก ทดลองเล่น เกมส์สล็อต ฟรี สามารถเล่น Slot Online Casino ได้ บนมือถือ ฟรีโบนัส 10% สมัครง่ายๆด้วยตนเอง ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "http",
+        "web.jokerslot99.com",
+        "/login",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://swagger.io/resources/articles/best-practices-in-api-design/",
+      "title": "Best Practices in API Design - Swagger",
+      "content": "Having the same plurality across all resources and collections respectively for consistency is good practice. Keeping these nouns self explanatory helps ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "swagger.io",
+        "/resources/articles/best-practices-in-api-design/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://jokerslotgame.com/",
+      "title": "Joker Slot Game | อันดับ 1 เกมสล็อตออนไลน์ยอดนิยมในไทย 2026",
+      "content": "Oct 14, 2025 · กำลังมองหาเกมสล็อตออนไลน์ที่สนุกและมีโอกาสทำเงินได้จริง? Joker Slot Game คือคำตอบที่คุณต้องการ! ด้วยความนิยมอันดับ 1 ในประเทศไทยปี 2025 เว็บไซต์ Jokerslotgame …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jokerslotgame.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.postman.com/rest-api-best-practices/",
+      "title": "REST API Best Practices: A Developer's Guide to Building Reliable ...",
+      "content": "REST API Best Practices: A Developer's Guide to Building Reliable APIs · Use consistent and meaningful resource naming · Use proper HTTP methods.",
+      "publishedDate": "2025-12-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.postman.com",
+        "/rest-api-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-12-22 00:00:00"
+    },
+    {
+      "url": "https://www.jokergames.net/",
+      "title": "Joker Gaming เกมโจ๊กเกอร์ออนไลน์ สล็อต ยิงปลา บิงโก เกมไพ่",
+      "content": "เพราะ ค่าย โจ๊กเกอร์ นอกจากจะมีเกมสล็อต และเกมยิงปลา ให้คุณได้เล่นอย่างมากมายรวมกันมากกว่า 100 เกมแล้ว หากคุณต้องการเกมที่น่าตื่นเต้น เราก็ยังมีอีกหลายหมวดเกม รอให้คุณได้มาลุ้นรางวัล ไม่ว่าจะเป็น บิงโก …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.jokergames.net",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://restfulapi.net/rest-api-best-practices/",
+      "title": "REST API Best Practices",
+      "content": "REST API Best Practices · 1. Use Consistent Naming Conventions and URL Structure · 2. Use HTTP Methods Correctly · 3. Statelessness is the Key · 4.",
+      "publishedDate": "2024-10-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "restfulapi.net",
+        "/rest-api-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-10-23 00:00:00"
+    },
+    {
+      "url": "https://139slots.com/",
+      "title": "139slots.com",
+      "content": "139slots.com offers a variety of online casino games and slot machines for players to enjoy.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "139slots.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://daily.dev/blog/restful-api-design-best-practices-guide-2024",
+      "title": "RESTful API Design Best Practices Guide 2024 - Daily.dev",
+      "content": "This guide covers essential practices for designing robust, scalable RESTful APIs in 2024: Resource-based architecture, Stateless communication, Client-server ...",
+      "publishedDate": "2024-06-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "daily.dev",
+        "/blog/restful-api-design-best-practices-guide-2024",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-06-22 00:00:00"
+    },
+    {
+      "url": "https://joker999s.com/",
+      "title": "Joker999 - เว็บเกมออนไลน์เว็บตรง แตกง่าย",
+      "content": "การสมัครสมาชิกกับ Joker999 นั้นง่ายมาก! เมื่อคุณสมัครสมาชิกใหม่ คุณจะได้รับ โบนัสต้อนรับทันที โดยไม่ต้องทำอะไรมาก เพียงแค่กรอกข้อมูลที่จำเป็นและยืนยันตัวตนผ่านรหัส OTP ก็สามารถเริ่มเล่นเกมได้ทันที.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "joker999s.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://api7.ai/learning-center/api-101/restful-api-best-practices",
+      "title": "RESTful APIs: Principles and Best Practices - API7.ai",
+      "content": "Designing a RESTful API involves adhering to best practices that ensure the API is intuitive, scalable, and secure. Here are some key best ...",
+      "publishedDate": "2025-02-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "api7.ai",
+        "/learning-center/api-101/restful-api-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-02-08 00:00:00"
+    },
+    {
+      "url": "https://jokerofficial.net/th/game/allgames",
+      "title": "เกมทั้งหมด | เล่นเกมทดลองฟรี | Joker Gaming",
+      "content": "สัมผัสความสนุกที่ Joker Slot Gaming กับเกมคาสิโนของเรา เพลิดเพลินกับเกมยิงปลาออนไลน์, บิงโกออนไลน์, ฟังกี้ออนไลน์ และเกมสล็อตทดลอง ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jokerofficial.net",
+        "/th/game/allgames",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.contentstack.com/blog/tech-talk/effective-restful-api-design-principles",
+      "title": "REST API design best practices guide - Contentstack",
+      "content": "Define requests clearly · Use standard exchange format · Provide standard headers · Version your APIs · Offer ways to filter, paginate, sort and ...",
+      "publishedDate": "2025-12-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.contentstack.com",
+        "/blog/tech-talk/effective-restful-api-design-principles",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-12-15 00:00:00"
+    },
+    {
+      "url": "https://zoom.us/join",
+      "title": "Join Meeting - Zoom",
+      "content": "Join a Zoom Meeting directly from your web browser using a meeting code or link.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/join",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://spec.openapis.org/oas/v3.1.0.html",
+      "title": "OpenAPI Specification v3.1.0",
+      "content": "The OpenAPI Specification (OAS) defines a standard, programming language-agnostic interface description for HTTP APIs.",
+      "publishedDate": "2021-02-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "spec.openapis.org",
+        "/oas/v3.1.0.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2021-02-15 00:00:00"
+    },
+    {
+      "url": "https://zoom.us/signin",
+      "title": "Sign In | Zoom",
+      "content": "Sign in to your Zoom account to join a meeting, update your profile, change your settings, and more!",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/signin",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://swagger.io/specification/",
+      "title": "OpenAPI Specification - Version 3.1.0 - Swagger",
+      "content": "The OpenAPI Specification (OAS) defines a standard, language-agnostic interface to HTTP APIs which allows both humans and computers to discover and understand ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "swagger.io",
+        "/specification/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://app.zoom.us/wc",
+      "title": "Zoom",
+      "content": "Zoom is a cloud-based platform for video conferencing, online meetings, and group chat, offering secure and HD-quality communication solutions.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "app.zoom.us",
+        "/wc",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/oai/openapi-specification",
+      "title": "OAI/OpenAPI-Specification - GitHub",
+      "content": "The OpenAPI Specification (OAS) defines a standard, programming language-agnostic interface description for HTTP APIs. This allows both humans and computers to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/oai/openapi-specification",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://accel.zoom.us/",
+      "title": "Zoom - Video Conferencing",
+      "content": "Zoom unifies cloud video conferencing, simple online meetings, and cross platform group chat into one easy-to-use platform. Our solution offers the best video, audio, and screen-sharing experience across …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "accel.zoom.us",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OpenAPI_Specification",
+      "title": "OpenAPI Specification - Wikipedia",
+      "content": "The OpenAPI Specification, previously known as the Swagger Specification, is a specification for a machine-readable interface definition language for ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/OpenAPI_Specification",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://live.zoom.us/",
+      "title": "Zoom - Video Conferencing, Web Conferencing, Online Meetings, …",
+      "content": "Zoom unifies cloud video conferencing, simple online meetings, and cross platform group chat into one easy-to-use platform. Our solution offers the best video, audio, and screen-sharing experience across …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "live.zoom.us",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://beeceptor.com/docs/concepts/openapi-what-is-new-3.1.0/",
+      "title": "OpenAPI 3.1.0 Compared to 3.0.3 - Beeceptor",
+      "content": "If you work with API specifications, you've likely come across the OpenAPI Specification (OAS). OpenAPI 3.1.0 brought some important changes that directly ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "beeceptor.com",
+        "/docs/concepts/openapi-what-is-new-3.1.0/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://zoom.us/signup",
+      "title": "Sign Up Free | Zoom",
+      "content": "Free sign up for Zoom virtual meetings and chat. Host secure, free video conference calls on any device and collaborate with others using team chat messages.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/signup",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://swagger.io/blog/swagger-supports-openapi-3-1/",
+      "title": "Announcing Swagger support for the OpenAPI 3.1 Specification",
+      "content": "Swagger now enables those working across RESTful and Event-Driven APIs by supporting all versions of the OpenAPI Specification and AsyncAPI ...",
+      "publishedDate": "2023-06-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "swagger.io",
+        "/blog/swagger-supports-openapi-3-1/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2023-06-19 00:00:00"
+    },
+    {
+      "url": "https://zoom.us/download",
+      "title": "Download Center for Zoom Apps and Plugins | Zoom",
+      "content": "Download Zoom apps, plugins, and add-ons for mobile devices, desktop, web browsers, and operating systems. Available for Mac, PC, Android, Chrome, and Firefox.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/download",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.smartbear.com/swagger/studio/docs/en/openapi-3-1-support.html",
+      "title": "OpenAPI 3.1 Support | Swagger Studio Documentation",
+      "content": "OpenAPI 3.1 specifications begin with openapi: 3.1.0 . ... badge. To search for APIs that use the OpenAPI 3.1 specification, click on the search bar and choose ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.smartbear.com",
+        "/swagger/studio/docs/en/openapi-3-1-support.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://zoom.us/test",
+      "title": "Join a Test Meeting | Zoom",
+      "content": "Preview your next Zoom Meeting using out test meeting tool to check your settings and display.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/test",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.openapis.org/blog/2021/02/18/openapi-specification-3-1-released",
+      "title": "OpenAPI Specification 3.1.0 Released",
+      "content": "The OpenAPI Specification 3.1.0 has been released. This new version now supports 100% compatibility with the latest draft (2020-12) of JSON Schema.",
+      "publishedDate": "2021-02-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.openapis.org",
+        "/blog/2021/02/18/openapi-specification-3-1-released",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2021-02-18 00:00:00"
+    },
+    {
+      "url": "https://zoom.us/de/signin",
+      "title": "Anmelden | Zoom",
+      "content": "Melden Sie sich bei Ihrem Zoom Konto an, um an einem Meeting teilzunehmen, Ihr Profil zu aktualisieren, Ihre Einstellungen zu ändern und vieles mehr.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/de/signin",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.apimatic.io/blog/2021/09/migrating-to-and-from-openapi-3-1",
+      "title": "OpenAPI 3.1 - What's New, and How to Migrate to/from Other API ...",
+      "content": "21 Sept 2021 ... The OpenAPI Initiative announced the latest API specification format OpenAPI 3.1 earlier this year. OpenAPI 3.1 introduces multiple new ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.apimatic.io",
+        "/blog/2021/09/migrating-to-and-from-openapi-3-1",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://zoom.us/de/join",
+      "title": "An Meeting teilnehmen | Zoom",
+      "content": "Nehmen Sie mit einem Meeting-Code oder Link direkt über Ihren Webbrowser an einem Zoom-Meeting teil.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zoom.us",
+        "/de/join",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://spec.openapis.org.cn/oas/v3.1.0.html",
+      "title": "OpenAPI 规范v3.1.0",
+      "content": "然后，OpenAPI 定义可用于文档生成工具来显示API、代码生成工具来使用各种编程语言生成服务器和客户端、测试工具以及许多其他用例。 3. 定义. 3.1 OpenAPI ...",
+      "publishedDate": "2021-02-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "spec.openapis.org.cn",
+        "/oas/v3.1.0.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2021-02-15 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/264629587",
+      "title": "什么是 GraphQL？ - 知乎",
+      "content": "GraphQL 在这一层之上，所以无论 GraphQL 怎么写我都不可能看到我不该看到的信息。 第二，并不是所有场景都适用于 GraphQL 的，有些很简单的事情就应该用 RESTful API 来实现。 Facebook 内部 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/264629587",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.meegle.com/en_us/topics/graphql/graphql-schema-design-patterns",
+      "title": "GraphQL Schema Design Patterns - Meegle",
+      "content": "GraphQL schema design patterns streamline the development process by providing a clear and consistent structure for your API. Developers can easily understand ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.meegle.com",
+        "/en_us/topics/graphql/graphql-schema-design-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/51805890/how-to-do-a-simple-join-in-graphql",
+      "title": "How to do a simple join in GraphQL? - Stack Overflow",
+      "content": "Aug 12, 2018 · The graphql-java engine will still make N in-memory fetches to our code. The N requests to get the author of each book are satisfied by simply lookups in a hashmap that we loaded out of the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/51805890/how-to-do-a-simple-join-in-graphql",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://graphql.org/learn/best-practices/",
+      "title": "GraphQL Best Practices",
+      "content": "Some articles introduce some of the philosophy developed within Facebook around designing and deploying GraphQL services, while others are more tactical ...",
+      "publishedDate": "2026-02-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "graphql.org",
+        "/learn/best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2026-02-27 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/48731361/graphql-how-to-perform-where-clause",
+      "title": "Graphql - How to perform where clause - Stack Overflow",
+      "content": "Feb 11, 2018 · Graphql - How to perform where clause Ask Question Asked 8 years, 1 month ago Modified 4 years, 7 months ago",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/48731361/graphql-how-to-perform-where-clause",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://wundergraph.com/blog/graphql-schema-design-principles",
+      "title": "10 Principles for Designing Good GraphQL Schemas - WunderGraph",
+      "content": "Learn 10 proven principles for designing GraphQL schemas that scale. Covers capability-based design, error handling, nullability, ...",
+      "publishedDate": "2026-01-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "wundergraph.com",
+        "/blog/graphql-schema-design-principles",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2026-01-13 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/65861041/how-to-filter-list-objects-by-field-value-in-graphql",
+      "title": "How to filter list objects by field value in GraphQL?",
+      "content": "Jan 23, 2021 · How to filter list objects by field value in GraphQL? Asked 5 years, 1 month ago Modified 1 year, 2 months ago Viewed 74k times",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/65861041/how-to-filter-list-objects-by-field-value-in-graphql",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://graphql.org/conf/2025/schedule/9ef7eaa509478085ff75215c2b664f23/?name=Sponsored+Session%3A+Schema+Design+Patterns%3A+Leveraging+Existing+REST+APIs+for+Rapid+GraphQL+Adoption+-+Michael+Watson%2C+Apollo+GraphQL",
+      "title": "Schema Design Patterns: Leveraging Existing REST APIs for Rapid ...",
+      "content": "8 Sept 2025 ... Even dedicated GraphQL developers face the reality of enterprise environments: multiple REST endpoints requiring complex orchestration and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "graphql.org",
+        "/conf/2025/schedule/9ef7eaa509478085ff75215c2b664f23/",
+        "",
+        "name=Sponsored+Session%3A+Schema+Design+Patterns%3A+Leveraging+Existing+REST+APIs+for+Rapid+GraphQL+Adoption+-+Michael+Watson%2C+Apollo+GraphQL",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/38071714/when-and-how-to-use-graphql-with-microservice-architecture",
+      "title": "When and How to use GraphQL with microservice architecture",
+      "content": "I'm trying to understand where GraphQL is most suitable to use within a microservice architecture. There is some debate about having only 1 GraphQL schema that works as API Gateway proxying the req...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/38071714/when-and-how-to-use-graphql-with-microservice-architecture",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/andimarek/graphql-schema-design-patterns",
+      "title": "andimarek/graphql-schema-design-patterns - GitHub",
+      "content": "A generic objects which actually represents multiple types. It has a type field to recognize the actual type. Not every field makes sense for every actual type.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/andimarek/graphql-schema-design-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/42520663/how-to-send-graphql-query-by-postman",
+      "title": "How to send graphql query by postman? - Stack Overflow",
+      "content": "Mar 1, 2017 · Postman just released inbuilt GraphQL support in version 7.2. This version supports Sending GraphQL queries in request body as POST requests Support for GraphQL variables …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/42520663/how-to-send-graphql-query-by-postman",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.apollographql.com/docs/apollo-server/schema/schema",
+      "title": "GraphQL Schema Basics",
+      "content": "Your GraphQL server uses a schema to describe the shape of your available data. This schema defines a hierarchy of types with fields that are populated from ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.apollographql.com",
+        "/docs/apollo-server/schema/schema",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/419608206/answers/updated",
+      "title": "为什么 GraphQL 在国内的大厂中没有看到使用的？什么原因？",
+      "content": "为什么 GraphQL 在国内的大厂中没有看到使用的？ 什么原因？ 看了一下都是国外的公司，比如知名的公司，有 GitHub，Facebook, Airbnb, Twitter, Shopify, PayPal, Pi… 显示全部 关注者 30",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/419608206/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/programming/comments/1e5bfe7/design_a_graphql_schema_so_good_itll_make_rest/",
+      "title": "Design a GraphQL Schema So Good, It'll Make REST APIs Cry",
+      "content": "This article focuses on GraphQL schema design. It is not a comparison of whether GraphQL is good or bad, as there are many resources available for that.",
+      "publishedDate": "2024-07-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/programming/comments/1e5bfe7/design_a_graphql_schema_so_good_itll_make_rest/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-07-17 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/37397886/get-graphql-whole-schema-query",
+      "title": "Get GraphQL whole schema query - Stack Overflow",
+      "content": "May 24, 2016 · Update Using graphql-cli is now the recommended workflow to get and update your schema. The following commands will get you started: # install via NPM npm install -g graphql-cli # …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/37397886/get-graphql-whole-schema-query",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learning.atheros.ai/blog/graphql-best-practices-for-graphql-schema-design",
+      "title": "GraphQL best practices for GraphQL schema design",
+      "content": "GraphQL best practices for GraphQL schema design · Introduction · Using input object type for mutations · Returning affected objects as a result of mutations.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learning.atheros.ai",
+        "/blog/graphql-best-practices-for-graphql-schema-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/48003767/the-difference-between-mutation-and-query",
+      "title": "graphql - The difference between Mutation and Query - Stack Overflow",
+      "content": "Dec 28, 2017 · I'm reading GraphQL Docs about Query and Mutation. However, there is a lack of real examples which shows the difference and most importantly — when is it appropriate to use them.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/48003767/the-difference-between-mutation-and-query",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://some-natalie.dev/blog/graphql-tips/",
+      "title": "GraphQL patterns to know | Some Natalie's corner of the internet",
+      "content": "GraphQL patterns to know · SQL isn't that far from the truth · GET ALL THE DATA is an anti-pattern · Factoring queries · Tools make it better · Don't ...",
+      "publishedDate": "2024-04-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "some-natalie.dev",
+        "/blog/graphql-tips/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-04-23 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/39504986/document-a-graphql-api",
+      "title": "Document a GraphQL API - Stack Overflow",
+      "content": "Sep 15, 2016 · Autogenerate static GraphQL API documentation. SpectaQL is a Node.js library that generates static documentation for a GraphQL schema using a variety of options: From a live …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/39504986/document-a-graphql-api",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zmKFUDemcJ8",
+      "title": "Leveraging Existing REST APIs for Rapid GraphQL - Michael Watson",
+      "content": "... schema design patterns for effectively mapping ... Schema Design Patterns: Leveraging Existing REST APIs for Rapid GraphQL - Michael Watson.",
+      "publishedDate": "2026-03-12T13:36:01.745300",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=zmKFUDemcJ8",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-03-12 13:36:01"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:36:03.238390"
+}

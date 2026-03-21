@@ -1,0 +1,33 @@
+{
+  "test_id": "20260320_114545",
+  "case_name": "用户登录注册",
+  "output_dir": "C:\\Users\\Administrator\\.openclaw-autoclaw\\workspace\\auto-learner\\output\\artifacts\\20260320_114545",
+  "results": {
+    "prd": {
+      "score": 76,
+      "length": 773
+    },
+    "api": {
+      "score": 86,
+      "length": 2971
+    },
+    "database": {
+      "score": 72,
+      "length": 2402
+    },
+    "backend": {
+      "score": 86,
+      "length": 4096
+    },
+    "frontend": {
+      "score": 72,
+      "length": 5047
+    },
+    "deployment": {
+      "score": 86,
+      "length": 2179
+    }
+  },
+  "average_score": 79.66666666666667,
+  "timestamp": "2026-03-20T11:45:33.854848"
+}

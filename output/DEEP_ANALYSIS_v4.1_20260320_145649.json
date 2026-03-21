@@ -1,0 +1,154 @@
+{
+  "stats": {
+    "categories": 16,
+    "topics": 640,
+    "concepts": 2456,
+    "practices": 1515,
+    "templates": 1068,
+    "patterns": 0,
+    "empty_topics": 300,
+    "short_practices": 483,
+    "high_freq_concepts": 40,
+    "polluted_items": 5,
+    "by_category": {
+      "req-analysis": {
+        "topics": 62,
+        "concepts": 358,
+        "practices": 201,
+        "templates": 155,
+        "empty": 16,
+        "short_practices": 61
+      },
+      "api-design": {
+        "topics": 55,
+        "concepts": 68,
+        "practices": 53,
+        "templates": 21,
+        "empty": 42,
+        "short_practices": 12
+      },
+      "devops": {
+        "topics": 36,
+        "concepts": 121,
+        "practices": 73,
+        "templates": 51,
+        "empty": 21,
+        "short_practices": 33
+      },
+      "testing": {
+        "topics": 33,
+        "concepts": 135,
+        "practices": 65,
+        "templates": 53,
+        "empty": 15,
+        "short_practices": 13
+      },
+      "ui-design": {
+        "topics": 57,
+        "concepts": 389,
+        "practices": 214,
+        "templates": 179,
+        "empty": 5,
+        "short_practices": 28
+      },
+      "product-planning": {
+        "topics": 36,
+        "concepts": 308,
+        "practices": 186,
+        "templates": 137,
+        "empty": 1,
+        "short_practices": 86
+      },
+      "frontend-dev": {
+        "topics": 71,
+        "concepts": 316,
+        "practices": 231,
+        "templates": 152,
+        "empty": 26,
+        "short_practices": 67
+      },
+      "backend-dev": {
+        "topics": 52,
+        "concepts": 202,
+        "practices": 123,
+        "templates": 91,
+        "empty": 28,
+        "short_practices": 42
+      },
+      "security": {
+        "topics": 25,
+        "concepts": 51,
+        "practices": 48,
+        "templates": 17,
+        "empty": 14,
+        "short_practices": 15
+      },
+      "tech-architecture": {
+        "topics": 50,
+        "concepts": 190,
+        "practices": 98,
+        "templates": 83,
+        "empty": 26,
+        "short_practices": 35
+      },
+      "database": {
+        "topics": 72,
+        "concepts": 74,
+        "practices": 67,
+        "templates": 24,
+        "empty": 56,
+        "short_practices": 19
+      },
+      "release": {
+        "topics": 13,
+        "concepts": 56,
+        "practices": 52,
+        "templates": 24,
+        "empty": 0,
+        "short_practices": 32
+      },
+      "monitoring": {
+        "topics": 25,
+        "concepts": 53,
+        "practices": 29,
+        "templates": 28,
+        "empty": 16,
+        "short_practices": 21
+      },
+      "b2b-saas": {
+        "topics": 1,
+        "concepts": 8,
+        "practices": 4,
+        "templates": 0,
+        "empty": 0,
+        "short_practices": 0
+      },
+      "general": {
+        "topics": 47,
+        "concepts": 102,
+        "practices": 56,
+        "templates": 43,
+        "empty": 34,
+        "short_practices": 17
+      },
+      "patterns": {
+        "topics": 5,
+        "concepts": 25,
+        "practices": 15,
+        "templates": 10,
+        "empty": 0,
+        "short_practices": 2
+      }
+    }
+  },
+  "skills_installed": 14,
+  "skills_total": 14,
+  "gaps": {
+    "critical": 3,
+    "high": 15,
+    "medium": 10
+  },
+  "empty_topics": 300,
+  "short_practices": 483,
+  "polluted_items": 5
+}

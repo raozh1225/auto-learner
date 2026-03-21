@@ -1,0 +1,1644 @@
+{
+  "topic": "灰度发布与AB测试",
+  "topic_id": "testing-04",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/38669439",
+      "title": "为什么软件的第一批用户叫canary（金丝雀）? - 知乎",
+      "content": "Canary是金丝雀的意思。技术上表示最先的测试的意思。这个来自以前挖煤的时候，矿工都会先把金丝雀放进矿洞，或者挖煤的时候一直带着金丝雀。金丝雀对甲烷和一氧化碳浓度比较敏感，会先报警。所 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/38669439",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.cloud.google.com/deploy/docs/deployment-strategies/canary",
+      "title": "Use a canary deployment strategy - Google Cloud Documentation",
+      "content": "A canary deployment is a progressive rollout of an application that splits traffic between an already-deployed version and a new version, rolling it out to a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.cloud.google.com",
+        "/deploy/docs/deployment-strategies/canary",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/588055722",
+      "title": "微软宣布Windows Insider Program新增Canary测试通道 ... - 知乎",
+      "content": "Mar 7, 2023 · Canary通道用于让Windows桌面客户端的测试版本保持在最新的开发周期，同时 掌控NV的开发和收集反馈的工作。 Canary通道的版本还包括对Windows内核的重大更改、新的API等。 Dev是 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/588055722",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.aws.amazon.com/whitepapers/latest/overview-deployment-options/canary-deployments.html",
+      "title": "Canary deployments - Overview of Deployment Options on AWS",
+      "content": "Canary deployments are a type of blue/green deployment strategy that is more risk-averse. This strategy involves a phased approach in which traffic is shifted ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.aws.amazon.com",
+        "/whitepapers/latest/overview-deployment-options/canary-deployments.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/557147058",
+      "title": "微软宣布 Edge Canary 每天将提供两次更新，如何从商业角度解读此举？",
+      "content": "微软宣布 Edge Canary 每天将提供两次更新，如何从商业角度解读此举？ 9 月 30 日消息，对于那些喜欢尝鲜的用户来说，微软 Edge Canary 浏览器带来了一个好消息: 微软宣布更新加倍，每天最多发布两 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/557147058",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://codefresh.io/learn/software-deployment/what-are-canary-deployments/",
+      "title": "What Are Canary Deployments? Process and Visual Example",
+      "content": "A canary deployment is a method that exposes a new feature to an early sub-segment of users. The goal is to test new functionality on a subset of customers.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "codefresh.io",
+        "/learn/software-deployment/what-are-canary-deployments/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/644296775",
+      "title": "求各位大佬给个微软edge canary安装包或者怎么下载啊？ - 知乎",
+      "content": "Feb 14, 2024 · 求各位大佬给个微软edge canary安装包或者怎么下载啊？ 之前的浏览器没有更新，一直有内置的阅读区add text功能，新电脑下载的没有了，请各位大佬给个有这个功能的浏览器安装包 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/644296775",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://semaphore.io/blog/what-is-canary-deployment",
+      "title": "What Is Canary Deployment? - Semaphore",
+      "content": "1 Sept 2020 ... In software engineering, canary deployment is the practice of making staged releases. We roll out a software update to a small part of the users ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "semaphore.io",
+        "/blog/what-is-canary-deployment",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1972178330811115940.html",
+      "title": "谷歌浏览器版本Stable,beta,dev,Canary都是什么意思有什么区别",
+      "content": "Sep 11, 2025 · 谷歌浏览器的Stable、Beta、Dev、Canary版本分别代表不同开发阶段的版本，主要区别在于更新频率、功能稳定性和适用场景。 Stable（稳定版）是面向普通用户的最终发布版本，功能经 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1972178330811115940.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.gitlab.com/user/project/canary_deployments/",
+      "title": "Canary deployments | GitLab Docs",
+      "content": "Canary deployments are a popular continuous deployment strategy, where a small portion of the fleet is updated to the new version of your application.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.gitlab.com",
+        "/user/project/canary_deployments/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1924900339577725667.html",
+      "title": "dev,bata,canary是什么意思_百度知道",
+      "content": "dev：开发中的版本 bata：测试中的版本 canary： 金丝雀 版本 Dev在软件开发中多用于 开发软件 的代号，与Beta (测试版)的意思相近，其意思为\"开发中的版本\" (即development version或development …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1924900339577725667.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@bounouh.fedi/a-practical-guide-to-canary-deployments-in-kubernetes-4c6fe9070df2",
+      "title": "A Practical Guide to Canary Deployments in Kubernetes - Medium",
+      "content": "In Kubernetes, you can achieve a Canary Deployment by using multiple deployments with different configurations and routing traffic between them ...",
+      "publishedDate": "2024-11-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@bounouh.fedi/a-practical-guide-to-canary-deployments-in-kubernetes-4c6fe9070df2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2024-11-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/524961419",
+      "title": "Dev可以翻译成开发者版，Canary则翻译成什么版？ - 知乎",
+      "content": "Canary 是金丝雀的意思，Canary 版本也就是金丝雀版本。为什么版本发布会叫这个名字呢？ 其实这和采矿行业有关系，英文中有一句话叫做 canary in a coal mine，点击查看其 维基百科。它讲的是在工人 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/524961419",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.harness.io/harness-devops-academy/what-is-a-canary-deployment",
+      "title": "What is a Canary Deployment? - Harness",
+      "content": "A canary deployment is a software release strategy that allows for the gradual and controlled rollout of new features or software updates to a subset of users ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.harness.io",
+        "/harness-devops-academy/what-is-a-canary-deployment",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1396635528258999900.html",
+      "title": "怎么获得Edge浏览器的Canary金丝雀版本_百度知道",
+      "content": "Oct 12, 2025 · 要获得Edge浏览器的Canary金丝雀版本，可按照以下步骤操作： 搜索并进入「Microsoft Edge Insider」网站 打开浏览器，在搜索引擎中输入「Microsoft Edge Insider」，进入官方网站。 点 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1396635528258999900.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://launchdarkly.com/blog/four-common-deployment-strategies/",
+      "title": "What is canary deployment? | LaunchDarkly",
+      "content": "In a canary deployment, your operations or DevOps team rolls out the new deployment of your application to a specific group or percentage of ...",
+      "publishedDate": "2023-01-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "launchdarkly.com",
+        "/blog/four-common-deployment-strategies/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2023-01-30 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1315768835378759739.html",
+      "title": "win11 canary如何回到beta频道？win11canary回到beta方法",
+      "content": "Feb 19, 2025 · win11 canary如何回到beta频道？win11canary回到beta方法要将Windows 11 Canary频道切换回Beta频道，可以按照以下步骤操作：一、打开设置并进入Windows Update点击开始菜单，选 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1315768835378759739.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://octopus.com/devops/software-deployments/blue-green-vs-canary-deployments/",
+      "title": "Blue/green Versus Canary Deployments: 6 Differences And How To ...",
+      "content": "Blue/green versus canary deployments: Choosing the right deployment strategy · Blue/green deployment: Requires maintaining two full environments, ...",
+      "publishedDate": "2025-01-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "octopus.com",
+        "/devops/software-deployments/blue-green-vs-canary-deployments/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-01-28 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/584465713.html",
+      "title": "Google Chrome Canary 是什么？_百度知道",
+      "content": "Google Chrome Canary即常说的Chrome的 金丝雀 版本 金丝雀（Canary）版Chrome是Google推出的一个特别版Chrome。 可以同时安装/运行两个Chrome版本，比如，安装Chrome 稳定版/Beta测试版/开 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/584465713.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://developers.redhat.com/articles/2024/03/26/canary-deployment-strategy-openshift-service-mesh",
+      "title": "Canary deployment strategy with OpenShift Service Mesh",
+      "content": "A canary deployment is a strategy where the operator releases a new version of their application to a small percentage of the production traffic ...",
+      "publishedDate": "2024-03-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "developers.redhat.com",
+        "/articles/2024/03/26/canary-deployment-strategy-openshift-service-mesh",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-03-26 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1766403201666286348.html",
+      "title": "后缀名为.AB的是什么文件，怎么打开_百度知道",
+      "content": "Sep 7, 2024 · 后缀名为.AB的文件通常是Android系统的备份文件格式。 这种文件可能包含应用程序、系统数据以及用户数据，用于保存和恢复Android设备的快照。AB文件分为加密和未加密两种类型，文 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1766403201666286348.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/A/B_testing",
+      "title": "A/B testing - Wikipedia",
+      "content": "A/B testing (also known as · bucket testing, · split-run testing or · split testing) is a user-experience research method. A/B tests consist of a randomized ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/A/B_testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/612682849",
+      "title": "「AB型」血型有什么特殊的吗？ - 知乎",
+      "content": "AB型血的人容易患心血管疾病：一些研究表明，AB型血的人比其他血型的人更容易患心血管疾病，如心肌梗塞、脑卒中等。 AB型血又可以进一步分为AB1、AB2、AB3等多种不同的亚型，这些亚型在某些 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/612682849",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.optimizely.com/optimization-glossary/ab-testing/",
+      "title": "What is A/B testing? With examples - Optimizely",
+      "content": "A/B testing (also known as split testing or bucket testing) is a methodology for comparing two versions of a webpage or app against each other to determine ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.optimizely.com",
+        "/optimization-glossary/ab-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/468750358562638605.html",
+      "title": "word中怎么打弧AB? 数学符号弧ab的输入方法_百度知道",
+      "content": "Jun 9, 2025 · word中怎么打弧AB? 数学符号弧ab的输入方法在Word中打数学符号弧AB，可以通过以下步骤实现：一、基本操作步骤打开Word文档：首先，确保你的计算机上已经打开了Word应用程序， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/468750358562638605.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.abtasty.com/resources/ab-testing/",
+      "title": "The Ultimate A/B Testing Guide - AB Tasty",
+      "content": "There are generally two main approaches used by A/B testers when it comes to statistical significance: Frequentist and Bayesian tests. 1. Frequentist Approach.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.abtasty.com",
+        "/resources/ab-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1701792293242420908.html",
+      "title": "英语ab级成绩查询入口（方便快捷查询你的英语成绩）",
+      "content": "Sep 23, 2023 · 如果你是一名学生，你一定会经常参加各种考试，其中英语AB级考试是不可避免的。那么，你知道如何查询自己的英语AB级成绩吗？在本文中，我们将为你介绍英语AB级成绩查询入口以及 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1701792293242420908.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.nngroup.com/articles/ab-testing/",
+      "title": "A/B Testing 101 - NN/G",
+      "content": "A/B testing is a quantitative research method that tests two or more design variations with a live audience to determine which variation performs best.",
+      "publishedDate": "2024-08-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nngroup.com",
+        "/articles/ab-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-08-30 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/445484570378349204.html",
+      "title": "后缀名为.AB的是什么文件，怎么打开_百度知道",
+      "content": "Jun 14, 2025 · 后缀名为.AB的文件是Android系统的备份文件格式。以下是关于.AB文件及其打开方式的详细解答： 文件类型： .AB文件通常用于保存和恢复Android设备的快照，可能包含应用程序、系统数 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/445484570378349204.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://business.adobe.com/blog/basics/learn-about-a-b-testing",
+      "title": "A/B Testing — What it is, examples, and best practices",
+      "content": "22 Sept 2025 ... This method is a conversion rate optimization (CRO) technique that businesses use to increase engagement and boost conversions. Whether it's ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "business.adobe.com",
+        "/blog/basics/learn-about-a-b-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/338435516",
+      "title": "a-b，a+b，ab， (a+b)²， (a-b)² 之间有什么关系？ - 知乎",
+      "content": "求大佬解答！！！ 可以将a＋b与（a＋b）²理解为同一种东西 a＋b，a－b，ab，a²＋b²，a²－b²之间有一定关系，可以利用 完全平方公式 知二推三，即知道两个的值可以算出其他三个的。 此外，他们之间 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/338435516",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0164121224000542",
+      "title": "A/B testing: A systematic literature review - ScienceDirect.com",
+      "content": "A/B testing, also referred to as online controlled experimentation or continuous experimentation, is a form of hypothesis testing where two variants of a piece ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sciencedirect.com",
+        "/science/article/pii/S0164121224000542",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/349993488",
+      "title": "英语前缀 ab-、abs- 为什么有时表示加强语义，有时表示相反、变坏等 …",
+      "content": "Oct 10, 2019 · 英语前缀 ab-、abs- 为什么有时表示加强语义，有时表示相反、变坏等意思？ 是两种不同词源吗？ 英语前缀 ab-/abs- 为什么有时表示加强语义，有时表示相反、变坏等意思？ 是两种不同词 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/349993488",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.fullstory.com/blog/ab-testing/",
+      "title": "What is A/B Testing? A Complete Guide - FullStory",
+      "content": "A/B testing, also called split or bucket testing, involves presenting two versions (A as the control and B as the variant) to comparable visitors or viewers ...",
+      "publishedDate": "2024-02-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.fullstory.com",
+        "/blog/ab-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-02-09 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/314854699",
+      "title": "AB型血真的是万能受血者，O型血真的是万能输血者吗？",
+      "content": "Mar 6, 2019 · 而A型血的人不能输给B型血任何东西（反之亦然），因为细胞和血清不允许，而它们都可以给O型血人输血清，给AB 型血的人输血细胞，且它们可以接受O型血的血细胞，AB型血的血清。 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/314854699",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://hbr.org/2017/06/a-refresher-on-ab-testing",
+      "title": "A Refresher on A/B Testing - Harvard Business Review",
+      "content": "... testing method has risen in popularity over the last couple of ... testing: reacting to early data without letting the test run its ...",
+      "publishedDate": "2017-06-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "hbr.org",
+        "/2017/06/a-refresher-on-ab-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2017-06-28 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/427521652",
+      "title": "方阵A,B,满足AB = I,BA是否等于I? - 知乎",
+      "content": "Oct 26, 2020 · 特征值一个问题是无论是由 行列式 还是向量来反推矩阵的关系是很难的。虽然在一般的情况下ab=1并不能得到ba=1，但矩阵是个特例，我提供了一个比较简单的方法，可以认识到行列式的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/427521652",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.statsig.com/perspectives/ab-testing-methodology",
+      "title": "A/B testing methodology - Statsig",
+      "content": "Simply put, A/B testing means showing two different versions of a feature or design to random groups of users. Then, teams measure how each ...",
+      "publishedDate": "2024-02-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.statsig.com",
+        "/perspectives/ab-testing-methodology",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-02-15 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/477578741",
+      "title": "标准差后面的ab代表什么？ - 知乎",
+      "content": "在某些科学研究和数据分析的背景下，尤其是在生物医学、农业实验等领域，标准差后面的字母ab并不是直接指代标准差的属性，而是用来表示统计显著性差异。这种标记方法通常用于多组数据的比较中， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/477578741",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vwo.com/ab-testing/",
+      "title": "What is A/B Testing? A Practical Guide With Examples | VWO",
+      "content": "Ideally, there are four basic testing methods – A/B testing, Split URL testing, Multivariate testing, and Multipage testing. We've already ...",
+      "publishedDate": "2026-02-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vwo.com",
+        "/ab-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-02-27 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1899845875230045270",
+      "title": "单细胞测序的barcodes、feature、matrix数据有什么 ... - 知乎",
+      "content": "功能注释桥梁：通过 feature 的生物学信息（如参与的信号通路、细胞功能），将表达数据与生物学意义关联。 例如，分析免疫细胞时，CD3D 基因作为 T 细胞特征 feature，可用于识别 T 细胞亚群。 三 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1899845875230045270",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/ExperiencedDevs/comments/1cb2mzm/what_is_the_ideal_way_to_add_implementation/",
+      "title": "What is the ideal way to add implementation switch or feature flags ...",
+      "content": "You can use a feature flag DB which allows you to add additional complexity based on which columns are true / false. Then wrap endpoints, or ...",
+      "publishedDate": "2024-04-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/ExperiencedDevs/comments/1cb2mzm/what_is_the_ideal_way_to_add_implementation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-04-23 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/593092285/answers/updated",
+      "title": "characteristic、attribute、feature 分别是什么意思? - 知乎",
+      "content": "A feature is a part of something that makes it special or able to work better, such as a bonus feature on a DVD or a smartphone feature that provides faster Internet connections.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/593092285/answers/updated",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://launchdarkly.com/blog/what-are-feature-flags/",
+      "title": "Feature Flags 101: Use Cases, Benefits, and Best Practices",
+      "content": "Feature flags are a software development concept that allow you to enable or disable a feature without modifying the source code or requiring a ...",
+      "publishedDate": "2023-11-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "launchdarkly.com",
+        "/blog/what-are-feature-flags/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2023-11-17 00:00:00"
+    },
+    {
+      "url": "https://www.tenforums.com/windows-updates-activation/220105-update-feature-update-windows-10-version-22h2-keeps-crashing.html",
+      "title": "update \"feature update to windows 10 version 22h2\" keeps crashing",
+      "content": "Jun 23, 2025 · update \"feature update to windows 10 version 22h2\" keeps crashing Recently resurrected an old W10 32 bit machine because it has old software that won't install/run on my 64 bit machines. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tenforums.com",
+        "/windows-updates-activation/220105-update-feature-update-windows-10-version-22h2-keeps-crashing.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://frontegg.com/guides/feature-flags",
+      "title": "Feature Flags: Use Cases and Examples - Frontegg",
+      "content": "Furthermore, feature flags can be used to implement a 'kill switch' for new features. If a new feature is causing problems, it can be quickly ...",
+      "publishedDate": "2024-03-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "frontegg.com",
+        "/guides/feature-flags",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-03-13 00:00:00"
+    },
+    {
+      "url": "https://www.tenforums.com/tutorials/7247-turn-windows-features-off-windows-10-a.html",
+      "title": "Turn Windows Features On or Off in Windows 10 | Tutorials",
+      "content": "Jul 3, 2021 · Turning off a feature doesn't uninstall it from your PC or reduce the amount of hard drive space used by it. After you turn off a feature, you can turn it back on at any time. This tutorial will …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tenforums.com",
+        "/tutorials/7247-turn-windows-features-off-windows-10-a.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@ignatovich.dm/implementing-feature-flags-in-react-a-comprehensive-guide-f85266265fb3",
+      "title": "Implementing Feature Flags in React: A Comprehensive Guide",
+      "content": "Implementing Feature Flags in React · Step 1: Install the Library · Step 2: Create a Feature Flag Context · Step 3: Use Flags in Components.",
+      "publishedDate": "2024-12-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@ignatovich.dm/implementing-feature-flags-in-react-a-comprehensive-guide-f85266265fb3",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-12-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/593092285?write",
+      "title": "characteristic、attribute、feature 分别是什么意思? - 知乎",
+      "content": "我现在觉着，关于语言学的一切问题，都可以交给ChatGPT，准确而且通俗易懂。 而且在词义，翻译或者解释这种场景下，几乎也不存在胡编乱造的现象，或者说很少。 可以说目前最好的语言学习工 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/593092285",
+        "",
+        "write",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=VBCYqp8l3Lc",
+      "title": "How To Build Feature Flags Like A Senior Dev In 20 Minutes",
+      "content": "... implement and provide tons of value. Materials/References: GitHub Code: https://github.com/WebDevSimplified/feature-flags-sample-code ...",
+      "publishedDate": "2024-10-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=VBCYqp8l3Lc",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-10-29 00:00:00"
+    },
+    {
+      "url": "https://www.tenforums.com/tutorials/157692-install-uninstall-connect-wireless-display-feature-windows-10-a.html",
+      "title": "Install or Uninstall Connect Wireless Display Feature in Windows 10",
+      "content": "Aug 31, 2020 · How to Install or Uninstall Miracast Connect Wireless Display Feature to Project to this PC in Windows 10 Miracast is a wireless technology your PC, laptop, or tablet can use to project your …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tenforums.com",
+        "/tutorials/157692-install-uninstall-connect-wireless-display-feature-windows-10-a.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.getunleash.io/guides/feature-flag-best-practices",
+      "title": "11 principles for building and scaling feature flag systems",
+      "content": "With feature flags, developers can turn specific features or code segments on or off at runtime without needing a code deployment or rollback. Organizations ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.getunleash.io",
+        "/guides/feature-flag-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/593092285",
+      "title": "characteristic、attribute、feature 分别是什么意思? - 知乎",
+      "content": "character、characterize 是什么意思？ 先简单说一下框架语义学的基础知识之一。词的出现是基于人们对不同概念的认知，而在认知这些概念的过程中，有时会因观察视角的不同造成对同一个实体用不同的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/593092285",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://martinfowler.com/articles/feature-toggles.html",
+      "title": "Feature Toggles (aka Feature Flags) - Martin Fowler",
+      "content": "Feature Toggles (often also refered to as Feature Flags) are a powerful technique, allowing teams to modify system behavior without changing code. They fall ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "martinfowler.com",
+        "/articles/feature-toggles.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.tenforums.com/windows-updates-activation/215568-still-stuck-22h2.html",
+      "title": "Still stuck on 22H2 Solved - Windows 10 Forums",
+      "content": "Oct 14, 2025 · W10 22H2 is the end of the W10 family. If you're worried that Windows Update will force your PC to upgrade to W11 23H2, then you can block it following this tutorial: How to Specify Target …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tenforums.com",
+        "/windows-updates-activation/215568-still-stuck-22h2.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.railway.com/p/implement-feature-flags-from-scratch",
+      "title": "Implementing Feature Flags from Scratch - Railway Blog",
+      "content": "Implementing feature flags in your application? You've come to the right place! This guide covers a few different types of feature flags and ...",
+      "publishedDate": "2024-12-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.railway.com",
+        "/p/implement-feature-flags-from-scratch",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-12-13 00:00:00"
+    },
+    {
+      "url": "https://www.tenforums.com/tutorials/99025-enable-disable-access-windows-features-windows-10-a.html",
+      "title": "Enable or Disable Access to Windows Features in Windows 10",
+      "content": "Nov 29, 2017 · Some programs and features included with Windows, such as Internet Information Services, must be turned on before you can use them. Certain other features are turned on by …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tenforums.com",
+        "/tutorials/99025-enable-disable-access-windows-features-windows-10-a.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.optimizely.com/optimization-glossary/feature-flags/",
+      "title": "What are feature flags? - Optimizely",
+      "content": "Feature flags let you deploy new features without making them visible to all users immediately or make features visible only to specific subsets of users and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.optimizely.com",
+        "/optimization-glossary/feature-flags/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/36183499?sort=created",
+      "title": "如何才能写好feature article？最重要的部分是调查内容还是研究结论？",
+      "content": "feature article强调的是人们感兴趣的事实，并且把这个事实中的人物让读者产生思考，最好是运用不寻常的角度来抓住读者们的兴趣。 feature article的特点包括：①需要有吸引读者情感方面的内容。 ②故 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/36183499",
+        "",
+        "sort=created",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cloudbees.com/blog/ultimate-feature-flag-guide",
+      "title": "The Ultimate Feature Flag Getting Started Guide - CloudBees",
+      "content": "It's no different with your implementation of feature flag management. Do your best to group toggle points as close together as possible, rather than having ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cloudbees.com",
+        "/blog/ultimate-feature-flag-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:20.727722"
+}

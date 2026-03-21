@@ -1,0 +1,3057 @@
+{
+  "topic": "市场分析与赛道选择",
+  "topic_id": "product-planning-03",
+  "is_incremental": true,
+  "articles": [
+    {
+      "template": "default.html",
+      "url": "https://blog.hubspot.com/marketing/tam-sam-som",
+      "title": "TAM, SAM & SOM: What Do They Mean & How Do You Calculate Them?",
+      "content": "SAM is a segment of TAM you can use to identify the addressable potential of a market segment, or the amount you can realistically market or sell to, making it easier to estimate revenue and audience targets. Serviceable addressable market is most useful for businesses to objectively estimate the part of the market they can acquire to figure out their targets. SOM Definition: The size of the SAM you can potentially convert.",
+      "publishedDate": "2025-02-27T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "blog.hubspot.com",
+        "/marketing/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        1,
+        8
+      ],
+      "score": 2.25,
+      "category": "general",
+      "pubdate": "2025-02-27 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/36476896",
+      "title": "能不能详细解释下技术接受模型？ - 知乎",
+      "content": "技术接受模型（TAM，Technology Acceptance Model）是用来分析影响用户接受新技术的重要因素的一种理论模型；该模型于1989年由Davis等人提出，是管理学中MIS（Management Information …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/36476896",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.cleverly.co/blog/tam-sam-som",
+      "title": "TAM, SAM, SOM Explained: How to Calculate Your Market Size",
+      "content": "SOM is the most actionable number, reflecting the realistic market share you can win given your competition and resources. Confusing TAM with achievable revenue is one of the most common and costly mistakes in market sizing. Companies that align TAM, SAM, and SOM with a targeted outbound strategy are better positioned to hit revenue goals ...",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.cleverly.co",
+        "/blog/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        15,
+        3
+      ],
+      "score": 0.7999999999999999,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1553644640056413907.html",
+      "title": "TAM SAM SOM 名词释义 - 百度知道",
+      "content": "Nov 2, 2024 · TAM SAM SOM 名词释义在探讨产品市场分析时，TAM、SAM和SOM等名词往往会被提及，但其背后的含义和对产品发展的重要性却鲜有人深入理解。这些名词分别代表潜在市场、可触达市 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1553644640056413907.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "Market Sizing Methods: How to Calculate TAM, SAM, and SOM",
+      "content": "This method is harder to execute but produces more defensible numbers. Bottom-up sizing forces you to confront real constraints: sales team capacity, conversion rates, average deal size, and churn. It connects market sizing directly to your go-to-market plan.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "url": "https://www.advergize.com/market-sizing-methods/",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "www.advergize.com",
+        "/market-sizing-methods/",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://www.zhihu.com/question/526779182",
+      "title": "技术接受模型（TAM）怎么用啊？ - 知乎",
+      "content": "技术接受模型（TAM）怎么用啊？ 要自己编问卷，本科，不需要预调研之类，直接用其中的自变量，但是不知道怎么用，也找不到方向，感觉其他论文里面都有点乱，搞不懂要设计那些维度， 显示全部 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/526779182",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "Scalepath | B2B Market Sizing & TAM, SAM, SOM analysis",
+      "url": "https://www.scalepath.io/",
+      "content": "Fuel smarter growth with custom market sizing Scalepath helps B2B companies deeply understand their total addressable market (TAM, SAM, SOM) to align teams ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.scalepath.io",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/74459532.html",
+      "title": "在一些财务报表中，遇到 TAM Revenue，问TAM是什么意思？我知 …",
+      "content": "Total addressable market (TAM), also called total available market, is a term that is typically used to reference the revenue opportunity available for a product or service.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/74459532.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "GitHub - SiatMMLab/Awesome-Diffusion-Model-Based-Image-Editing-...",
+      "url": "https://github.com/SiatMMLab/Awesome-Diffusion-Model-Based-Image-Editing-Methods",
+      "content": "Name Name Last commit message Last commit date Latest commit History 78 Commits 78 Commits .github .github EditEval_v1 EditEval_v1 media...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/SiatMMLab/Awesome-Diffusion-Model-Based-Image-Editing-Methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.icanpitch.com/blog/tam-sam-som-market-sizing-guide",
+      "title": "TAM SAM SOM: Complete Market Sizing Guide for Startups (2026) | ICanPitch",
+      "content": "Framework: \"This market does not exist today, so we have sized it using [proxy markets / analogous adoption curves / customer surveys]. Our conservative TAM is $X based on [methodology], though the market could be significantly larger if [adoption assumptions prove true].\" This shows you have thought rigorously about sizing while acknowledging the inherent uncertainty in new categories. VCs appreciate this honesty. TAM (Top-Down): $9.4B enterprise collaboration software (Gartner 2014) SAM (Bottom-Up): 15M knowledge workers in tech companies x $100 ARPU = $1.5B · SOM (Year 5): 500K paid users x $100 ARPU = $50M revenue (3.3% of SAM)",
+      "publishedDate": "2026-01-07T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/heWY-F6iPWp1G_Arlpl31x8DUclRDUzyuOrqA-aa1-U/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pY2Fu/cGl0Y2guY29tL3Rh/bS1zYW0tc29tLW1h/cmtldC1zaXppbmct/b2cucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.icanpitch.com",
+        "/blog/tam-sam-som-market-sizing-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        14,
+        1
+      ],
+      "score": 2.142857142857143,
+      "category": "general",
+      "pubdate": "2026-01-07 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://foundationinc.co/lab/tam-sam-som",
+      "title": "TAM, SAM, SOM: How to Calculate Them for Your Industry",
+      "content": "SAM is the portion of TAM that a company can realistically serve with its current product offerings, distribution channels, and target market. Considering the company’s limitations and competition, it is a more focused estimate of the potential ...",
+      "publishedDate": "2024-08-02T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/b94r5sgwx2YF-jsWC-7j81P7KwG_bbJ7tiGHcPn_u2Q/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9mb3Vu/ZGF0aW9uaW5jLmNv/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI0/LzAxL2ltYWdlMy5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "foundationinc.co",
+        "/lab/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        4,
+        4
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-08-02 00:00:00"
+    },
+    {
+      "title": "这个生意能做多大?用AI测算TAM/SAM/SOM市场规模(附麦肯...",
+      "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1773910807&ver=6607&signature=-MR0QgM30-1La-4ee1u91H01c9QSppHRiPs2wSuyns92sa5fNcWl1xqt-mxfoXvaD8aakVhPw3yR59piBsyBkIgzkzPuKwmNW4aGa9IOGo4jrwP8f6mclJiaJx1Rnd%2AZ&new=1",
+      "content": "",
+      "publishedDate": "2026-03-12T00:00:00",
+      "thumbnail": "https://img01.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fsz_mmbiz_jpg%2FdFpLicUoI1tfGuGBYWuiauIJuqUKwoibgPcxGfBjg0EnBSHK1YLGv2H9h5BPMJWcq2MUCHiaMcialVTZIu588jZIiagax30dkrMjRUbPrDf4PPuK4%2F0%3Fwx_fmt%3Djpeg&sign=5c0b3baf1bc9ad7bfba7313bdaa238fa",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "http",
+        "mp.weixin.qq.com",
+        "/s",
+        "",
+        "src=11&timestamp=1773910807&ver=6607&signature=-MR0QgM30-1La-4ee1u91H01c9QSppHRiPs2wSuyns92sa5fNcWl1xqt-mxfoXvaD8aakVhPw3yR59piBsyBkIgzkzPuKwmNW4aGa9IOGo4jrwP8f6mclJiaJx1Rnd%2AZ&new=1",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2026-03-12 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://advertising.amazon.com/library/guides/tam-sam-som",
+      "title": "TAM SAM SOM: What It Means and How to Calculate | Amazon Ads",
+      "content": "To calculate TAM SAM SOM, you’ll need to gather insights on your market of interest, including the total number of potential customers, the average revenue per customer, and other relevant factors such as geographic location, demographics, market landscape, brand awareness, and marketing budget.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/znxfDnABRzfaXxZ2b53W9w6wqv2u230bk50MI4E6tX8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0cv/MDEvQWRQcm9kdWN0/c1dlYnNpdGUvaW1h/Z2VzL0Nhc2VTdHVk/aWVzL0VkaXRfQU1B/Wk9OX0NBU0VfcGlj/XzEucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "advertising.amazon.com",
+        "/library/guides/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3,
+        10
+      ],
+      "score": 0.8666666666666667,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.seerinteractive.com/insights/marketing-sizing-with-tam-sam-som",
+      "title": "Market Sizing with TAM SAM SOM (with calculator) | Seer Interactive",
+      "content": "In this blog, we'll simplify what TAM, SAM and SOM are, highlight their significance and guide you through calculating them with insights, offering a step-by-step approach, not just numbers. Market sizing is the process of estimating the potential size of a market for a particular product or ...",
+      "publishedDate": "2025-08-29T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/I7jo_Q9x9nJBpOejDSsle0CiJOqsm8yqcXmyKSSZxhI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2VlcmludGVyYWN0/aXZlLmNvbS9odWJm/cy9NYXJrZXRpbmcl/MjBTaXppbmclMjBU/QU0lMmMlMjBTQU0l/MmMlMjBTT00ucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.seerinteractive.com",
+        "/insights/marketing-sizing-with-tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        5,
+        7
+      ],
+      "score": 0.6857142857142857,
+      "category": "general",
+      "pubdate": "2025-08-29 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.data-mania.com/blog/top-down-market-sizing-tam-sam-som-guide/",
+      "title": "Top-Down Market Sizing: Step-by-Step TAM/SAM/SOM (with Examples + Template) | Data-Mania, LLC",
+      "content": "Start with TAM (Total Addressable Market): Use a reliable, high-level figure, like industry-wide revenue or total spending. Define SAM (Serviceable Available Market): Apply filters like geography, customer size, or product fit to narrow down your audience. Calculate SOM (Serviceable Obtainable Market): Estimate what percentage of SAM you can realistically reach in the short term. Published June 20, 2023",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/1PaHFsD5xoopWvMWDn7k3zxAxNn94To_ZGOnrJYbEfo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWcu/eW91dHViZS5jb20v/dmkveU9oM0JvbzRh/Sm8vaHFkZWZhdWx0/LmpwZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.data-mania.com",
+        "/blog/top-down-market-sizing-tam-sam-som-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "duckduckgo"
+      ],
+      "positions": [
+        17,
+        5
+      ],
+      "score": 0.5176470588235295,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.antler.co/blog/tam-sam-som",
+      "title": "TAM, SAM & SOM: How To Calculate The Size Of Your Market | Antler",
+      "content": "It involves estimating the total addressable market (TAM), serviceable addressable market (SAM), and serviceable obtainable market (SOM) to determine the potential revenue and growth opportunities.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/CWU3GNqYYjStiMepCbXLMcXaTj3sFtvwGIi7vr2CDBo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/OGQ2MjJmYzA3M2M3/ZTVkZWFkMTEwNWUv/NjhmMDg5NzBmMzk5/YTMwNDhkODc1MmE4/XzY4ODE4OTRkZTQ0/MTk3M2UyYzYxYjVl/NV82N2RjYmU0NGRm/MWY1NTRjYTgyN2I3/ODZfVEFNJTI1MkMl/MjUyMFNBTSUyNTIw/JTI1MjYlMjUyMFNP/TV8uYXZpZg",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.antler.co",
+        "/blog/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "title": "...(GPT-5.1) Industry Disruption Analysis 2025: Predictions, Market ...",
+      "url": "https://sparkco.ai/blog/ai-agent-framework-gpt-51",
+      "content": "TAM/SAM/SOM methodology for market sizing and Monte Carlo simulation for adoption curves. Total Addreable Addressable Market (SAM) narrows to ...",
+      "publishedDate": "2025-11-15T00:00:00",
+      "thumbnail": "https://img03.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fv3b.fal.media%2Ffiles%2Fb%2Fkoala%2F4PKI7d47ItkGHvYscTNo9_output.png&sign=c2db3f120d2d47990f0c23c52ebe3706",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "sparkco.ai",
+        "/blog/ai-agent-framework-gpt-51",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-11-15 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://hginsights.com/2025/03/07/tam-sam-som-the-complete-guide-to-market-sizing/",
+      "title": "TAM, SAM, SOM: The Complete Guide to Market Sizing",
+      "content": "In this guide, you’ll learn how to build a TAM SAM SOM framework that’s proven to help your organization allocate resources more effectively, move faster, and align GTM teams around the best market opportunities · TAM, SAM, and SOM are three important metrics used to determine the size of the ...",
+      "publishedDate": "2025-03-07T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/6nWxzfXfuqjCvZiXdahrNvoj9xyiM3_zzBpAQABnxgU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9oZ2lu/c2lnaHRzLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNS8x/MC9CbG9nLU5ldy0y/LTEucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "hginsights.com",
+        "/2025/03/07/tam-sam-som-the-complete-guide-to-market-sizing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-03-07 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/252168232026651044.html",
+      "title": "tam什么意思_百度知道",
+      "content": "Apr 11, 2024 · tam是Total Addressable Market的缩写，意思是可开发市场。 TAM代表了一个产品或服务在特定市场中的潜在最大销售额。它通常用于评估一个市场的吸引力和一个公司的市场机会。计 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/252168232026651044.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "Bilmart sam kant Jobs, Employment | Freelancer",
+      "url": "https://www.freelancer.com/job-search/bilmart-sam-kant/",
+      "content": "TAM, SAM , SOM methodology and results – SWOT matrix for the sector overall – ... Financial Analysis Market Research Market Sizing Pitch Deck Writing Research ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.freelancer.com",
+        "/job-search/bilmart-sam-kant/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1715840900240906540.html",
+      "title": "TAM SAM SOM 名词释义 - 百度知道",
+      "content": "Jul 23, 2025 · TAM SAM SOM 名词释义 TAM（Total Available Market） - 潜在市场 潜在市场是指理论上产品或服务可以覆盖的最大市场范围，即在全球范围内，如果产品或服务能够无阻碍地进入所有市 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1715840900240906540.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "title": "Free TAM SAM SOM Calculator - Market Sizing for Startups",
+      "content": "Calculate TAM, SAM, and SOM with step-by-step guidance. Get investor-ready market sizing with top-down and bottom-up methods. Free calculator.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "url": "https://pmtoolkit.ai/calculators/market-sizing",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "pmtoolkit.ai",
+        "/calculators/market-sizing",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/720511851201153405.html",
+      "title": "阿里tam是干嘛的 - 百度知道",
+      "content": "Mar 9, 2022 · 阿里的技术服务经理-TAM . 作为阿里云智能在客户侧的服务界面，全流程深入了解大型企业业务场景，与企业的IT、应用架构、人员合作，针对客户现有IT架构进行梳理与分析，协助并提 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/720511851201153405.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1378548348743198579.html",
+      "title": "tam-tam是什么乐器 - 百度知道",
+      "content": "Dec 17, 2023 · tam-tam是指乐器锣，属于多类的打击乐器，有木锣、皮锣、筛锣、土锣，锣是用铜等冶炼而成的，其结构比较简单，锣由锣体、锣架（锣绳）、锣槌三部分组成。锣身呈一个圆形的弧面， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1378548348743198579.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/565156986175393372.html",
+      "title": "什么是tam模型 - 百度知道",
+      "content": "Aug 4, 2024 · TAM模型即技术接受模型。 TAM模型是一种用于研究用户对技术或系统接受程度的理论框架。该模型主要探讨用户接受新技术或系统的决定性因素，以及这些技术如何影响用户的行为意图和 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/565156986175393372.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "TSM apzīmē Nodokļu sistēmas modernizācija - Tax Systems ...",
+      "url": "https://www.abbreviationfinder.org/lv/acronyms/tsm_tax-systems-modernization.html",
+      "content": "Ko nozīmē TSM? Nodokļu sistēmas modernizācija ir viena no tā nozīmēm. Tālāk varat lejupielādēt attēlu, lai to izdrukātu vai kopīgotu ar draugiem, izmantojot ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.abbreviationfinder.org",
+        "/lv/acronyms/tsm_tax-systems-modernization.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "title": "TAM SAM SOM: The Complete Market Sizing Guide for Startups",
+      "content": "Learn how to calculate TAM, SAM, and SOM for your business plan using top-down and bottom-up approaches, along with practical examples.",
+      "img_src": "",
+      "iframe_src": "",
+      "audio_src": "",
+      "thumbnail": "",
+      "publishedDate": null,
+      "pubdate": "",
+      "length": null,
+      "views": "",
+      "author": "",
+      "metadata": "",
+      "priority": "",
+      "engines": [
+        "duckduckgo"
+      ],
+      "open_group": false,
+      "close_group": false,
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "url": "https://upmetrics.co/blog/tam-sam-som-market-size-metrics",
+      "engine": "duckduckgo",
+      "parsed_url": [
+        "https",
+        "upmetrics.co",
+        "/blog/tam-sam-som-market-size-metrics",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "title": "TAM, SAM, SOM: Market Size Explained with Examples",
+      "url": "https://www.thepowermba.com/en/entrepreneurship/tam-sam-som",
+      "content": "What is TAM SAM SOM? When thinking about TAM, SAM, and SOM, try to view them as total potential market, attainable market, and share of the market ...",
+      "publishedDate": "2020-11-18T00:00:00",
+      "thumbnail": "https://img02.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fframerusercontent.com%2Fimages%2FQuUL19S0IWIQ4fHvAscxTonWCCY.png&sign=356ba82f7c68431d81bb5e6f8bf4dabd",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.thepowermba.com",
+        "/en/entrepreneurship/tam-sam-som",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2020-11-18 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.goingvc.com/post/how-investors-use-tam-sam-som-to-evaluate-startups",
+      "title": "How Investors Use TAM, SAM, SOM to Evaluate Startups",
+      "content": "That would result in a TAM of roughly $67.5 billion. SAM: If the product targets small to mid-sized businesses (SMBs) in North America, about 35% of the global market, the SAM might be $23.6 billion. SOM: With a focused marketing strategy, the startup could reasonably aim to capture 0.5% of that SAM, or about $118 million.",
+      "publishedDate": "2025-07-03T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/Nr3vOe55yl0kAZlEQvt4fDqFjGYgLyI_GI4NcBjtpuk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/MGMzYTM1YzlkYjJj/ZjU3YjVkNmExOTgv/NjcxOWJkMjY3MzEy/ZDUxNjliMDk5MWY0/XzI0JTIwSW1hZ2Vy/eS5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.goingvc.com",
+        "/post/how-investors-use-tam-sam-som-to-evaluate-startups",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-03 00:00:00"
+    },
+    {
+      "title": "标准答案！ 麦肯锡内训的3个Market Sizing测算方法 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/539774245",
+      "content": "麦肯锡秋招面试真题： 三分钟请你预估环球影城一天人流量 PwC秋招面试真题： 请回答伦敦有多少个红绿灯 面试咨询最怕碰到Market Sizing，我真的栓Q ...",
+      "publishedDate": "2022-07-10T00:00:00",
+      "thumbnail": "https://img01.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fpic4.zhimg.com%2Fv2-b68d4c02dc9a0da268acd3b86f5ae1d3_r.jpg&sign=55984b7a39f437e99259897cbf852240",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhuanlan.zhihu.com",
+        "/p/539774245",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2022-07-10 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/?lang=zh-Hant",
+      "title": "有问题，就会有答案 - 知乎",
+      "content": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/",
+        "",
+        "lang=zh-Hant",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.pragmaticinstitute.com/resources/articles/product/doing-market-analysis-easy-right/",
+      "title": "Choosing a Market Analysis Framework | Pragmatic Institute",
+      "content": "Learn how to choose a market analysis framework for a product, with pros and cons of SWOT and the Six Forces Model from a product expert.",
+      "publishedDate": "2024-05-31T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.pragmaticinstitute.com",
+        "/resources/articles/product/doing-market-analysis-easy-right/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-05-31 00:00:00"
+    },
+    {
+      "title": "Macro5Product Market Analysis How Is Output Determined宏观经...",
+      "url": "https://wenku.baidu.com/view/7ab3ad0b4b73f242336c5ff4.html",
+      "content": "",
+      "publishedDate": "2013-09-10T00:00:00",
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "wenku.baidu.com",
+        "/view/7ab3ad0b4b73f242336c5ff4.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2013-09-10 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/selection/",
+      "title": "知乎 - 知乎",
+      "content": "知乎是一个中文互联网高质量问答社区和创作者聚集的原创内容平台，提供知识共享、互动交流和个人成长机会。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/selection/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "GitHub - CaptainTsao/prophet: Financial markets analysis framework ...",
+      "url": "https://github.com/CaptainTsao/prophet",
+      "content": "analysis = prophet . analyze_backtest ( backtest ) print ( analysis ) # # | sharpe | 1.... # date (Market might not be open) and we don't want examples to fail. today = datetime ( ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/CaptainTsao/prophet",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/50409325",
+      "title": "bazaar , market, supermarket, fair如何理解这几个市场的区别？",
+      "content": "(1)bazaar (2)fair 在 英语 中有些情况下都包含或表示“ 市集 ”的意思。以下是部分词语的详细解释和区别: bazaar ba.zaar [bə`zɑr; bəˋzɑ:]《源自波斯语“市场”的意思》可数名词1 (东方国家的) 商场,商店街,市 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/50409325",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/xen/market/vip/remix-album",
+      "title": "盐选专栏 - 知乎",
+      "content": "知乎盐选专栏提供精选内容，包括小说、故事和其他优质文章，满足用户多样化的阅读需求。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/xen/market/vip/remix-album",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "Product-Based Market Analysis Using Deep Learning | SpringerLink",
+      "url": "https://link.springer.com/chapter/10.1007/978-981-16-2008-9_6",
+      "content": "Abstract Product Market Analysis understands how the market reacts to a ... which is a framework built on Tensorflow, a machine learning library. A total of ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "link.springer.com",
+        "/chapter/10.1007/978-981-16-2008-9_6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/xen/market/vip-privileges",
+      "title": "盐选会员 - 知乎",
+      "content": "购买后请在盐言故事 APP 或 知乎 APP 浏览会员内容",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/xen/market/vip-privileges",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.pragmaticinstitute.com/product/framework/",
+      "title": "Product Management Framework | Pragmatic Institute",
+      "content": "Manage the portfolio like a \"product\" (business plan, positioning, buying process, market requirements and marketing plan). ... Illustrate the vision and key phases of deliverables for the product.",
+      "publishedDate": "2025-12-08T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/COJiZ9D3Jg9UJ--W3FHt80cUh4WMj98oGBBHXQGFylw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cHJhZ21hdGljaW5z/dGl0dXRlLmNvbS9w/cm9kdWN0L3dwLWNv/bnRlbnQvdXBsb2Fk/cy9zaXRlcy8zLzIw/MjUvMDIvUHJhZ21h/dGljLUluc3RpdHV0/ZS1GcmFtZXdvcmst/RWJvb2stQ292ZXIt/MS5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.pragmaticinstitute.com",
+        "/product/framework/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-12-08 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://slideworks.io/resources/how-to-write-a-market-analysis-framework-template",
+      "title": "How to Write a Market Analysis (Framework and Template)",
+      "content": "Drawing on best practices from ... framework for creating a market analysis and provide a practical, step-by-step approach to executing it. The goal is to equip you with a simple playbook to analyze your market and form winning strategies for your business. Most businesses have nearly unlimited options when deciding what to focus on. Should we enter this market, go after this customer segment, lower the price, or develop a new digital product...",
+      "publishedDate": "2025-07-10T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/iGfRDw0tgOU4jelGuXn6d6X3U9c_3JrO-h_B2WHP26U/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zbGlk/ZXdvcmtzLWNtcy5p/bWdpeC5uZXQvbWFy/a2V0X2FuYWx5c2lz/X2Q0YzEzZGY0YjMu/anBnP2F1dG89Zm9y/bWF0Jnc9MTYwMCZx/PTg1",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "slideworks.io",
+        "/resources/how-to-write-a-market-analysis-framework-template",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-07-10 00:00:00"
+    },
+    {
+      "title": "Friction Product & Material Market Report Size, Analysis By 2025",
+      "url": "https://www.alliedmarketresearch.com/friction-products-and-materials-market",
+      "content": "Niducted by following key product positioning and monitoring of the top competitors within the market framework. A comprehensive analysis of all regions is provided to determine...",
+      "publishedDate": "2026-01-17T00:00:00",
+      "thumbnail": "https://img03.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fwww.alliedmarketresearch.com%2Fpublic%2Fassets%2Fsampleimages%2Ffriction-products-and-materials-market-1556864843.jpeg&sign=548970922f5e5eee070534db72fe68e3",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.alliedmarketresearch.com",
+        "/friction-products-and-materials-market",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2026-01-17 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.demandmetric.com/content/market-research-framework",
+      "title": "Market Research Framework | Demand Metric",
+      "content": "Be sure to DOWNLOAD the PDF version of this framework as all the white boxes are linked to Demand Metric tools & resources to help you execute the activities involved in this framework. The five stages of this market research framework include:",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/Ff6XVuIJjt0AHmD6HcQdzLj4uccWfy6YjM_JZ49ZZ04/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/N2VjYzNjYjdiMThk/YWY0N2ViZGE1OGYv/NjdmNmY1YThlNGQz/MWRhOGRkMTgxZDI2/X21hcmtldF9yZXNl/YXJjaF9mcmFtZXdv/cmsuanBlZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.demandmetric.com",
+        "/content/market-research-framework",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.ecologic.eu/14810",
+      "title": "The SWITCH-ON Market Analysis Framework | Ecologic Institute",
+      "content": "... The purpose of the SWITCH-ON Market Analysis Framework (MAF) is to provide developers with guidelines and supplementary resources to support the analysis of new and existing markets for SWITCH-ON products and services.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/VVSjWJgO9YOlfA6l9-R_ssFBtOp9eZgpXfZeMUJB0ic/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZWNvbG9naWMuZXUv/c2l0ZXMvZGVmYXVs/dC9maWxlcy9wcmVz/ZW50YXRpb24vMjAx/Ny9zd2l0Y2gtb24t/cGItMS5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.ecologic.eu",
+        "/14810",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.mbaskool.com/business-concepts/marketing-and-strategy-terms/17901-market-analysis-framework.html",
+      "title": "Market Analysis Framework - Definition & Importance | Marketing | MBA Skool",
+      "content": "Market Analysis Framework is a tool which is used by the companies and entrepreneurs to study the market for its products or services. By using market analysis frameworks in detail, companies get to understand the competitive dynamics of the ...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/7zrzzR0AgaXGuhsb471C_icaqmr8px_JGJ8To85wWhA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/bWJhc2tvb2wuY29t/LzIwMTlfaW1hZ2Vz/L3N0b3JpZXMvanVu/X2ltYWdlcy9tYXJr/ZXQtYW5hbHlzaXMt/ZnJhbWV3b3JrLmpw/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.mbaskool.com",
+        "/business-concepts/marketing-and-strategy-terms/17901-market-analysis-framework.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://solsten.io/blog/product-market-potential",
+      "title": "The Market Potential Analysis Framework",
+      "content": "This is where the Market Potential Analysis Framework comes in. Through studying successful and failed game launches, we’ve developed a five-step framework for analyzing market potential. This framework helps you move from theoretical market size to realistic market potential. Start by defining your basic product ...",
+      "publishedDate": "2025-07-10T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/oktkxe6YilwPh1Kd1dWH4yNvXFIee2JrZKY7mK2R4iM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zb2xz/dGVuLmlvL2FwaS9p/bWFnZXMvP3BhdGg9/MjAyNC8wNC9tYXJr/ZXQtcG90ZW50aWFs/LTEuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "solsten.io",
+        "/blog/product-market-potential",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-10 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.launchnotes.com/blog/the-ultimate-product-market-fit-framework-a-comprehensive-guide",
+      "title": "The Ultimate Product Market Fit Framework: A Comprehensive Guide | LaunchNotes",
+      "content": "Studying your competitors' offerings is also essential to evaluate market demand. What are their strengths and weaknesses? How does your product compare? By conducting a thorough competitive analysis, you can identify gaps in the market that your product can fill, or areas where you can differentiate yourself from the competition.",
+      "publishedDate": "2022-12-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/jy6Ns4DMtxKWkWP-0Dkzdqq_C3wj9yovM42ylVt6JMU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/NTE0YzUwNmJhODBi/NGExM2Y3NWRlY2Qv/Njc1MzkwNWM5MWVh/YjI3YjIxZDk2MzRl/XzY1YTk3MDczMjM5/OGY0ODk0MWRhN2Q2/Zl9rNzE1b01GWUZP/TGxQcHZQWVZpRVI2/WGhCZndKQ0hiaFhZ/RHVZdzQ1SVJMM0U1/R0pBLW91dC0wLmF2/aWY",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.launchnotes.com",
+        "/blog/the-ultimate-product-market-fit-framework-a-comprehensive-guide",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2022-12-16 00:00:00"
+    },
+    {
+      "title": "新刊速递|市场营销杂志JoM《JournalofMarketing》2023年第5...",
+      "url": "http://mp.weixin.qq.com/s?src=11&timestamp=1773910810&ver=6607&signature=iZZVGFhXUfpEyky-la1Md-c9f2NY552ScwI2V5acGMP9JJTGHF%2AzG7IFWgz0ohfPkaUxTFqAzmhwUDlQBi8SFB4RvrKCCgKQ8ckji8AI1h8GfxFiUUFwUzTVEWvrddZT&new=1",
+      "content": "",
+      "publishedDate": "2023-08-08T00:00:00",
+      "thumbnail": "https://img01.sogoucdn.com/v2/thumb/crop/xy/ai/x/0/y/0/w/300/h/200/iw/225/ih/150/t/0/ir/3/retype_exclude_gif/ext/auto/q/75?t=2&appid=200997&url=https%3A%2F%2Fmmbiz.qpic.cn%2Fmmbiz_jpg%2FPy79BsYiauuOAiaFCN1w7HY0ZBMreenjYNcup0jbnl5ozEwQqrC0X8SFxXUiaOloib798cYA9enKqa3O60x51BxPhA%2F0%3Fwx_fmt%3Djpeg&sign=a4eff19c35695e27cbbc6954a4b71ba6",
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "http",
+        "mp.weixin.qq.com",
+        "/s",
+        "",
+        "src=11&timestamp=1773910810&ver=6607&signature=iZZVGFhXUfpEyky-la1Md-c9f2NY552ScwI2V5acGMP9JJTGHF%2AzG7IFWgz0ohfPkaUxTFqAzmhwUDlQBi8SFB4RvrKCCgKQ8ckji8AI1h8GfxFiUUFwUzTVEWvrddZT&new=1",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2023-08-08 00:00:00"
+    },
+    {
+      "title": "Chapter 3:The Product Market Analysis - MBA智库文档",
+      "url": "https://doc.mbalib.com/view/0332538a0fb39b1c51ec6c185205466f.html",
+      "content": "The Product Market AnalysisGang GongMarch 4, 2002 Copyright Notes:This ... how output is determined in Keynesian framework. The analysis in this chapter ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "doc.mbalib.com",
+        "/view/0332538a0fb39b1c51ec6c185205466f.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/",
+      "title": "知乎 - 有问题，就会有答案",
+      "content": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "Market Analysis_知乎",
+      "url": "https://zhuanlan.zhihu.com/p/605537995",
+      "content": "",
+      "publishedDate": "2023-02-11T00:00:00",
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhuanlan.zhihu.com",
+        "/p/605537995",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2023-02-11 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/367402136",
+      "title": "steam如何批量出售物品？ - 知乎",
+      "content": "Steam有自己的批量出售链接，长得像这个样子 https://steamcommunity.com/market/multisell?appid= (游戏id)&contextid=2&items []= (物品名称) 游戏 ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/367402136",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "GitHub - surajbarkale/prophet: Financial markets analysis framework for...",
+      "url": "https://github.com/surajbarkale/prophet",
+      "content": "analysis = prophet . analyze_backtest ( backtest ) print analysis # # | sharpe | 1.... # date (Market might not be open) and we don't want examples to fail. today = datetime ( ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/surajbarkale/prophet",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/263565524",
+      "title": "为人熟知的世界权威市场数据调查机构都有哪些？ - 知乎",
+      "content": "小海先来猜测一下题主提出这个问题的意图，是公司有新产品上市需要做市场调研？还是想做一下品牌分析和估值？或者了解一下竞品的情况？还是，又要写论文了？ 诚然，不管出于什么目的，引用权威 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/263565524",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/273895169",
+      "title": "如何在Steam上查看交易受限原因？ - 知乎",
+      "content": "Apr 19, 2018 · 如何在Steam上查看交易受限原因？ 显示全部",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/273895169",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.linkedin.com/pulse/7-innovative-frameworks-market-research-essmart-ladoc",
+      "title": "7 Innovative Frameworks for Market Research - Essmart",
+      "content": "We cannot provide a description for this page right now",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.linkedin.com",
+        "/pulse/7-innovative-frameworks-market-research-essmart-ladoc",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "title": "Best Real Estate Market Analysis Software of 2026 - Reviews & ...",
+      "url": "https://sourceforge.net/software/real-estate-market-analysis/",
+      "content": "Real estate market analysis software helps investors, real estate professionals, and ... and market analytics.With AI and a local legal framework, we index and update millions of ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "sourceforge.net",
+        "/software/real-estate-market-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/xen/market/new-salt-ranking-list?zh_hide_nav_bar=true",
+      "title": "盐选榜单 - 知乎",
+      "content": "盐选榜单提供知乎优质内容推荐，涵盖多领域知识与见解。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/xen/market/new-salt-ranking-list",
+        "",
+        "zh_hide_nav_bar=true",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "title": "Download Free Sample - Surgical Lasers Market",
+      "url": "https://www.coherentmarketinsights.com/insight/request-sample/2604",
+      "content": "framework of the Surgical Lasers Market Analysis - report. The full report， ... – Company market share analysis, product benchmarking, and detailed ...",
+      "publishedDate": null,
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.coherentmarketinsights.com",
+        "/insight/request-sample/2604",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "title": "the product market analysis - 道客巴巴",
+      "url": "https://www.doc88.com/p-53047708402334.html",
+      "content": "",
+      "publishedDate": "2019-08-24T00:00:00",
+      "thumbnail": null,
+      "engine": "sogou",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.doc88.com",
+        "/p-53047708402334.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "sogou"
+      ],
+      "positions": [
+        11
+      ],
+      "score": 0.09090909090909091,
+      "category": "general",
+      "pubdate": "2019-08-24 00:00:00"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/vi/dictionary/english/competitive",
+      "title": "COMPETITIVE | Định nghĩa trong Từ điển tiếng Anh Cambridge",
+      "content": "We live in a toughly competitive world. The two sisters have always been competitive, but they're also very supportive of each other. She's fiercely competitive and gets very upset if she loses at anything. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dictionary.cambridge.org",
+        "/vi/dictionary/english/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.aha.io/roadmapping/guide/templates/competitor-analysis",
+      "title": "Competitive Analysis Templates: Options for Product Teams",
+      "content": "Then create a competitor chart — showing exactly how your products stack up — and share competitor profiles in an Aha! Roadmaps presentation. Maintaining competitor profiles in the same tool you use for roadmapping helps integrate strategic thinking into your planning process. ... Visualize the market landscape with this PowerPoint template.",
+      "publishedDate": "2025-10-31T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.aha.io",
+        "/roadmapping/guide/templates/competitor-analysis",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-10-31 00:00:00"
+    },
+    {
+      "url": "http://tratu.soha.vn/dict/en_vn/Competitive",
+      "title": "Nghĩa của từ Competitive - Từ điển Anh - Việt",
+      "content": "Từ trái nghĩa adjective noncompetitive , unambitious Lấy từ « http://tratu.soha.vn/dict/en_vn/Competitive » Từ điển: Thông dụng | Toán & tin | Kinh tế",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "http",
+        "tratu.soha.vn",
+        "/dict/en_vn/Competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dictionary.zim.vn/anh-viet/competitive",
+      "title": "Competitive là gì? | Từ điển Anh - Việt | ZIM Dictionary",
+      "content": "Từ 'competitive' có nghĩa là có tính cạnh tranh, thường dùng để mô tả môi trường hoặc tính cách liên quan đến sự ganh đua.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dictionary.zim.vn",
+        "/anh-viet/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/ProductManagement/comments/o4ponx/i_have_to_do_a_detailed_competition_analysis_for/",
+      "title": "I have to do a detailed competition analysis for one of our biggest competitors. Suggest templates.",
+      "content": "I don’t really have a template; however, a key thing to keep in mind is: what’s the end goal of this competitive analysis? What question are you trying to answer? Is it to get an overview of the company? Is it to size a new market opportunity? Is it to determine what you need to “win” in the space? What you’ll have in the analysis will vary based on the goal. That said, here are typical things I’d expect to see: Feature gap analysis (what do they have vs. what we have) Strengths and weaknesses of the competitor (you can extend this to be a full SWOT analysis, so also add opportunities and threats) Revenue and growth of the competitor (if available) Market share Background on the competitor (e.g., how did they get started) Company/Product positioning (e.g., how do they position themselves in the market) More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/ProductManagement/comments/o4ponx/i_have_to_do_a_detailed_competition_analysis_for/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://mochidictionary.net/tu-dien-anh-viet/competitive",
+      "title": "competitive nghĩa là gì - Từ điển Anh-Việt Mochi Dictionary",
+      "content": "Cùng tìm hiểu ý nghĩa của từ competitive trong tiếng Việt và cách sử dụng trong thực tiễn. Bao gồm idioms, collocations, synonyms và các câu ví dụ.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mochidictionary.net",
+        "/tu-dien-anh-viet/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://lingolandedu.com/english-vietnamese-dictionary/competitive",
+      "title": "competitive nghĩa là gì? | Từ điển Anh-Việt Lingoland",
+      "content": "competitive nghĩa là gì? Xem định nghĩa chi tiết, phiên âm, ví dụ thực tế, từ đồng nghĩa, trái nghĩa và cách dùng competitive.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "lingolandedu.com",
+        "/english-vietnamese-dictionary/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.smartsheet.com/sites/default/files/IC-Competitive-Analysis-Landscape-9212.xlsx",
+      "title": "Competitive Analysis Landscape",
+      "content": "b]8\u0013,L\u0004V\u0004\u0012Xi0=2\u001ah8`y\u0019yr\u0004UkSl]Q\u0018JKN6~y\u0013\u0011mhA}[h \u0011Iʇ }ud\u000f29%\u001b {3p+k2Iq^y.͚\u0016LBU\u0003]\\\u000eB'F( *?Zp\u00177O\b>2r0JPXt\u001bqqm|m.\u001a ܐd\u000779TBq=)4@M\u0018}p-oi)V\u0003 \u0011V҂q4ٹ \u001b H!r \u0014\u000e\u0018yld>K\u0016\"[sC}y\u00031\u0001EKKR$\u0019zvT\u0001k,R\u000f6 *\b-\u00193\u0007pq{3&&rmB[6 \u0006 \u001ba\u0003(,1{Lf&XB\u0014u>d\u0019Lcc => '%Fˎ4xSY cÓ#\u0019;]%1{\u0001q\u0002\u0017Ґ a m-9P=ʿ|ōU\u0015М G ...",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.smartsheet.com",
+        "/sites/default/files/IC-Competitive-Analysis-Landscape-9212.xlsx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.babla.vn/tieng-anh-tieng-viet/competitive",
+      "title": "COMPETITIVE - nghĩa trong tiếng Tiếng Việt - từ điển bab.la",
+      "content": "Tìm tất cả các bản dịch của competitive trong Việt như ăn thua, cuộc chạy đua, cuộc thi và nhiều bản dịch khác.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.babla.vn",
+        "/tieng-anh-tieng-viet/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://asana.com/templates/competitive-analysis",
+      "title": "What’s the difference between a market analysis and competitive analysis template?",
+      "content": "Your competitive analysis is a subset of your market analysis. Use a market analysis template to run an analysis on everything that impacts your business in the full market landscape. Alternatively, use a competitive analysis template solely to gauge how you compare to competitors.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/1MKOEbUOV34SkODaMuPXBniBS3VwxVKp5dmkOPboX0s/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuYXNhbmEuYml6/L20vMjM2ZTRjYmM3/NzNiNDUxOC93ZWJp/bWFnZS1URzIzLXdl/Yi10aHVtYm5haWwt/MDIzLWNvbXBldGl0/aXZlLWFuYWx5c2lz/LXN0YXRpYy0yeC5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "asana.com",
+        "/templates/competitive-analysis",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4,
+        8
+      ],
+      "score": 0.75,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://miro.com/templates/competitor-landscape-analysis/",
+      "title": "Competitor Landscape Analysis Template | Miroverse",
+      "content": "By plotting the analysis based on your customer's needs you ensure you are able to easily find the gaps in the market and how best to target them · Once you fully understand your market it is now time to understand the competition you will face within the market for your concept. This will enable you to describe what the competitive landscape ...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/b3uxz24JuPqVQdBiMNdY-6q31Edx-NOPcCgZeK9r6N4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly90ZW1w/bGF0ZS1tZXRhZGF0/YS1zZXJ2aWNlLXN0/YXRpYy5taXJvLmNv/bS9pbWFnZXMvdGVt/cGxhdGVzLzRnZnI0/akxYZ044RjF5Y25Y/bnF5b2gvcHJldmll/dy0xNzA1NzUxODMz/MDI1LndlYnA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "miro.com",
+        "/templates/competitor-landscape-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.mural.co/templates/competitive-analysis",
+      "title": "Free competitive analysis template | Mural",
+      "content": "Evaluate the competitive forces like new entrants, substitutes, and rivalry, and plot out your strategy with fun and collaborative templates that make it easy to assess the landscape. Trend analysis: Track emerging trends and market shifts with Mural’s charts and sticky notes, making ...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/ajsO_HUT_hg9KmFMBFrf-nIYj0UPbdXtN0nsb-8qzVA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/MzA2MjEyOTExOTYy/MGE0NDc5MWEyZWIv/Njc1NzljZjJmNzlj/NTRkZWI0NmY4ZTlm/X2NvbXBldGl0aXZl/LWFuYWx5c2lzLndl/YnA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.mural.co",
+        "/templates/competitive-analysis",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.sorenkaplan.com/competitive-landscape-analysis-strategy-template/",
+      "title": "Competitive Landscape Analysis Strategy Template",
+      "content": "To maximize the effectiveness of Competitive Landscape Analysis, consider these complementary tools: SWOT Analysis Template – Helps assess internal strengths, weaknesses, opportunities, and threats.",
+      "publishedDate": "2025-02-24T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/8X-3Bt3xK0LTg9N0bgK86QHQSaa3mprgMgyQhlyImSo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/c29yZW5rYXBsYW4u/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDIxLzA5L0V4cGVy/aWVudGlhbC1JbnRl/bGxpZ2VuY2UtQm9v/ay1Db3Zlci5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.sorenkaplan.com",
+        "/competitive-landscape-analysis-strategy-template/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-02-24 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://moqups.com/templates/planning-and-ideation/strategic-planning/competitor-analysis/",
+      "title": "Competitor Analysis Template | Moqups",
+      "content": "Our competitor analysis template is a valuable tool that helps companies analyze and understand the competitive landscape in their industry. It is also a vital component in any business plan.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/L0hSM0UkD5QDpsxWD9Mg9enNh8usqZ_d6wBb6mCtRa0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9sYW5k/aW5nLm1vcXVwcy5j/b20vaW1nL3RlbXBs/YXRlcy9idXNpbmVz/cy1zdHJhdGVneS9j/b21wZXRpdG9yLWFu/YWx5c2lzLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "moqups.com",
+        "/templates/planning-and-ideation/strategic-planning/competitor-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://praxie.com/competitive-landscape-analysis-online-tools-templates/",
+      "title": "Competitive Landscape Analysis Online Tools & Templates – Best Practices from upBOARD",
+      "content": "The Competitive Landscape Analysis template provides strategists with a framework for aggregating key metrics related to your competitor’s performance and blends that information with data on best-in-class benchmarks across your industry. When all of the data sources are combined, this information becomes increasingly important to strategists as they develop long term competitive goals and objectives.",
+      "publishedDate": "2025-09-13T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/HKznVAwsC463X9Myz79zRFe3953TBLnxYuQb6LZgTac/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wcmF4/aWUuY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDIyLzA0L0Nv/bXBldGl0aXZlLUxh/bmRzY2FwZS1BbmFs/eXNpcy1UaHVtYm5h/aWwtVGVtcGxhdGUu/cG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "praxie.com",
+        "/competitive-landscape-analysis-online-tools-templates/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general",
+      "pubdate": "2025-09-13 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://youexec.com/resources/competitive-landscape-analysis-part-1",
+      "title": "Competitive Landscape Analysis (Part 1) Presentation Template",
+      "content": "Understanding your position in the market by comparing yourself against your competitors. Use our Competitive Landscape Analysis presentation to finetune your objectives and approaches and save hours of work. ... Every template is a business framework.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/UwnlRukxJHlPEcXfE_jO9_A0Xr4zBu8l_kbQ82UL7AM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kMWZh/OW42azJxbDdvbi5j/bG91ZGZyb250Lm5l/dC82VUpCUlVGSUk2/UzEyMlMxNTgyODQ1/OTYzLmdpZg.jpeg",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "youexec.com",
+        "/resources/competitive-landscape-analysis-part-1",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://creately.com/guides/industry-analysis-templates/",
+      "title": "20 Industry Analysis Templates to Know Your Competitive Landscape | Creately",
+      "content": "Conducting a thorough industry analysis is essential for making informed decisions and driving strategic growth. Here are 20 industry analysis templates to study your competitive landscape along with ready-to-use templates.",
+      "publishedDate": "2026-02-10T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/5pcincpelCA2V8dm2bjOanYlMCZ7EbOaN6xzNmKkAGk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jcmVh/dGVseS5jb20vc3Rh/dGljL2Fzc2V0cy9n/dWlkZXMvaW5kdXN0/cnktYW5hbHlzaXMt/dGVtcGxhdGVzL29n/LWltYWdlLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "creately.com",
+        "/guides/industry-analysis-templates/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        15
+      ],
+      "score": 0.06666666666666667,
+      "category": "general",
+      "pubdate": "2026-02-10 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://milanote.com/guide/competitive-landscape",
+      "title": "How to do a Competitive Landscape Analysis: Step-By-Step Guide",
+      "content": "In this guide, you'll learn the modern approach to conducting a competitive landscape analysis using Milanote. You can map out the process by yourself or invite your team to collaborate and give feedback. Plus, there's a free template to help you get started in minutes.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/rUO3c_nvMwpYAZD2QDBxt4zRVkrNEOyRA3vvNhmZKLU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMubWlsYW5vdGUu/Y29tL21pbGFub3Rl/LzljYmI2YmNmLTMx/MmYtNDg4Ni1hYTE0/LThjOTc2MTQ4MGU3/ZF9Db21wZXRpdGl2/ZStMYW5kc2NhcGUr/TWFwK0V4YW1wbGUu/cG5nP2F1dG89Y29t/cHJlc3MlMkNmb3Jt/YXQmdz0xMTQw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "milanote.com",
+        "/guide/competitive-landscape",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        16
+      ],
+      "score": 0.0625,
+      "category": "general"
+    },
+    {
+      "url": "https://vtudien.com/anh-viet/dictionary/nghia-cua-tu-competitive",
+      "title": "\"competitive\" là gì? Nghĩa của từ competitive trong tiếng Việt. Từ …",
+      "content": "Tra cứu từ điển Anh Việt online. Nghĩa của từ 'competitive' trong tiếng Việt. competitive là gì? Tra cứu từ điển trực tuyến.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vtudien.com",
+        "/anh-viet/dictionary/nghia-cua-tu-competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/assets/Olympus%20pdfs/Competitive%20Analysis.pdf",
+      "title": "Competitive Analysis Kit Needham",
+      "content": "Sample Templates for · Competitive Product Analysis · Sample · Feature 1 · Feature 2 · Feature 3 · Feature 4 · Feature 4 · You · Competitor 1 · Competitor 2 · Competitor 3 · Competitor 4 · Examples of Features · • Price · • Benefits · • Quality ·",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.cmu.edu",
+        "/swartz-center-for-entrepreneurship/assets/Olympus%20pdfs/Competitive%20Analysis.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://rdsic.edu.vn/blog/blog-4/competitive-vi-cb.html",
+      "title": "Competitive là gì? Ý Nghĩa, Ví Dụ Câu và Cách Sử Dụng Từ Competitive",
+      "content": "Bài viết này sẽ giúp bạn hiểu rõ hơn về cách sử dụng từ \"Competitive\" trong các tình huống khác nhau, với những ví dụ cụ thể và cách ứng dụng từ này trong giao tiếp hằng ngày.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "rdsic.edu.vn",
+        "/blog/blog-4/competitive-vi-cb.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vi.glosbe.com/en/vi/competitive",
+      "title": "competitive trong Tiếng Việt, dịch, Tiếng Anh - Từ điển Glosbe",
+      "content": "\"competitive\" như thế nào trong Tiếng Việt? Kiểm tra bản dịch của \"competitive\" trong từ điển Tiếng Anh - Tiếng Việt Glosbe: có sức cạnh tranh, cạnh tranh, đua tranh.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vi.glosbe.com",
+        "/en/vi/competitive",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.crayon.co/success/competitive-analysis-template",
+      "title": "Competitive Analysis Template | Crayon",
+      "content": "Analyze your competitive landscape and find opportunities to win in your market with this easy to use template. In order to win as a business, you need to analyze your competitors' strengths, weaknesses, and strategic moves. A complete competitive analysis covers every aspect of the business, from product to marketing to executive leadership.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.crayon.co",
+        "/success/competitive-analysis-template",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://dict.laban.vn/find?query=competitive",
+      "title": "competitive - Tìm kiếm | Laban Dictionary - Từ điển Anh - Việt, Việt",
+      "content": "Tìm kiếm competitive. Từ điển Anh-Việt - Tính từ: đua tranh, cạnh tranh. Từ điển Anh-Anh - adjective: [more ~; most ~], of or relating to a situation in which people or groups are trying to win a contest or …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dict.laban.vn",
+        "/find",
+        "",
+        "query=competitive",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.slideteam.net/powerpoint-presentation-slides/competitive-landscape.html",
+      "title": "Competitive Landscape PowerPoint Templates | Competitor Analysis PPT Templates | Competitor Analysis Presentation Templates | Competitive Templates Slides",
+      "content": "We have the collection of amazingly designed competitive intelligence PPT background images to assess the competition based on their resources, mission, and vision and core values. These Porter’s Five Forces competitive landscape PowerPoint templates can be used in various topics such as product launch, product planning, quarterly business review, business performance analysis and planning and more.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.slideteam.net",
+        "/powerpoint-presentation-slides/competitive-landscape.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        11
+      ],
+      "score": 0.09090909090909091,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.slidegeeks.com/powerpoint/Competitive-Landscape-Analysis",
+      "title": "Competitive Landscape Analysis - Slide Geeks",
+      "content": "Deliver an awe inspiring pitch with this creative competitive landscape analysis company specific diagrams pdf bundle. Topics like distribution channels, territories covered, opportunities can be discussed with this completely editable template.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.slidegeeks.com",
+        "/powerpoint/Competitive-Landscape-Analysis",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        21
+      ],
+      "score": 0.047619047619047616,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reforge.com/artifacts/c/strategy/competitive-landscape",
+      "title": "Competitive Landscape Templates and Examples",
+      "content": "We cannot provide a description for this page right now",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reforge.com",
+        "/artifacts/c/strategy/competitive-landscape",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        22
+      ],
+      "score": 0.045454545454545456,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://offers.hubspot.com/competitive-analysis-templates",
+      "title": "10 Competitive Analysis Templates for Sales, Marketing, Product & More",
+      "content": "That's why we've create ten competitive analysis templates. Download these templates to conduct a thorough analysis on one or many of the competitors in your landscape.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/9_GB_fXHasfnRnUGkv-ajEAtAbWcw_7UDx7kGuXL5g4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly81My5m/czEuaHVic3BvdHVz/ZXJjb250ZW50LW5h/MS5uZXQvaHViZnMv/NTMvQ29weSUyMG9m/JTIwTWVtbyUyMFRl/bXBsYXRlcyUyMCg3/KS5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "offers.hubspot.com",
+        "/competitive-analysis-templates",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        17
+      ],
+      "score": 0.058823529411764705,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.surveymonkey.com/market-research/resources/steps-to-create-a-competitive-landscape-analysis/",
+      "title": "7 Steps To Create A Competitive Landscape Analysis | SurveyMonkey",
+      "content": "Your competitive landscape is always changing and evolving. Technology and customer behavior changes. As such, your competitive landscape analysis should be a living report that gets dynamically updated and analyzed at a scheduled cadence (annually, semiannually, or quarterly).",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/iIQV8lYs_HIoNljItEtGEG_yVEIyhWtKDBa9m8xjenQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9wcm9k/LnNtYXNzZXRzLm5l/dC9hc3NldHMvY29u/dGVudC9zbS9tcngt/cmVzb3VyY2VzLXNl/by1mZWF0dXJlZC5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.surveymonkey.com",
+        "/market-research/resources/steps-to-create-a-competitive-landscape-analysis/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        18
+      ],
+      "score": 0.05555555555555555,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.tempo.io/blog/competitive-analysis-template",
+      "title": "Competitive analysis template for strategic insights | Tempo",
+      "content": "This guide explains what a competitive analysis template is, explores different types of analysis, and offers a repeatable process for evaluating your competitive landscape.",
+      "publishedDate": "2025-07-02T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/sjuw9kAS5FsT0sEV0ANby_bF6KvCeX-VIc46JMrkEt8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuY3RmYXNzZXRz/Lm5ldC85OXUwa2Vw/ZmF0c3kvM01MWnFT/cmQ5TmhJa2pFTGln/RGJBZi9lMDgyYmM4/YzBlNmEzZDUzNzE3/MjgxNGIwMTJkNjMy/OS90ZW1wb19ibG9n/LWdlbmVyaWMtMTIu/anBnP3c9MjAwMCZh/bXA7Zm09d2VicA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.tempo.io",
+        "/blog/competitive-analysis-template",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        19
+      ],
+      "score": 0.05263157894736842,
+      "category": "general",
+      "pubdate": "2025-07-02 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.sba.gov/business-guide/plan-your-business/market-research-competitive-analysis",
+      "title": "Market research and competitive analysis | U.S. Small Business Administration",
+      "content": "You can do market research using existing sources, or you can do the research yourself and go direct to consumers.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.sba.gov",
+        "/business-guide/plan-your-business/market-research-competitive-analysis",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://contentsquare.com/blog/market-research/",
+      "title": "What is the difference between market research and user research?",
+      "content": "There are lots of different ways you could conduct market research and collect customer data, but you don’t have to limit yourself to just one research method. 4 common types of market research techniques include surveys, interviews, focus groups, and customer observation.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "contentsquare.com",
+        "/blog/market-research/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4,
+        10
+      ],
+      "score": 0.7,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/copywriting/comments/yxzdj8/how_can_i_do_market_research/",
+      "title": "How can I do market research?",
+      "content": "Asking a question? Please check the FAQ . If it's a question related to starting out, please post it in the monthly Q&A/critique thread. Asking for a critique? Take down your post and repost it in the monthly Q&A/critique thread. Providing resources or tips? Deliver lots of FREE value. If you're self-promoting or linking to a resource that requires signup or payment, please disclose it or your post will be removed. I am a bot, and this action was performed automatically. Please contact the moderators of this subreddit if you have any questions or concerns. More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/copywriting/comments/yxzdj8/how_can_i_do_market_research/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.apu.apus.edu/area-of-study/business-and-management/resources/research-methods-for-marketing/",
+      "title": "Research Methods for Marketing: Growing Your Market Share | American Public University",
+      "content": "Research methods for marketing: Learn how to grow your market share with research, quantitative and qualitative methods, and competitive analysis.",
+      "publishedDate": "2026-01-15T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/BMq5OBrNAocKZS-pEk5c4aLfP9fXa2utZHJ9jl6KnTY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YXB1LmFwdXMuZWR1/L2ltYWdlcy9zaXRl/L2FwdS9tYXJrZXRp/bmctcmVzZWFyY2gt/bWV0aG9kcy5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.apu.apus.edu",
+        "/area-of-study/business-and-management/resources/research-methods-for-marketing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2026-01-15 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.driveresearch.com/market-research-company-blog/a-guide-to-market-research-methods/",
+      "title": "Ultimate Guide to Market Research Types & Methods (2025)",
+      "content": "This type of market research is commonly used after people attend an event or visit an establishment to collect perception information. Although, data can also be collected before or during a participant’s experience. The feedback received from intercept surveys is usually collected via tablets or paper and pencil interviewing techniques...",
+      "publishedDate": "2025-12-09T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/mn61luedonRzKvQiWmJ3ETHrd5WNxT5I5s77FhDVUvE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZHJpdmVyZXNlYXJj/aC5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjUvMDEvTWFu/LWhvbGRpbmctdGFi/bGV0LXdpdGgtZGF0/YS1ncmFwaGljLmpw/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.driveresearch.com",
+        "/market-research-company-blog/a-guide-to-market-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-12-09 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.salesforce.com/marketing/how-to-conduct-market-research/",
+      "title": "How To Conduct Market Research: A Guide | Salesforce US",
+      "content": "... Qualitative research focuses on exploring in-depth insights and understanding the underlying motivations, attitudes, and behaviors of consumers. It typically involves techniques such as focus groups, interviews, or ethnographic research.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/EHujeRGraZcIU0aNNtykEEQHxP1hAkIe4FbNu_OCL0Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93cC5z/ZmRjZGlnaXRhbC5j/b20vZW4tdXMvd3At/Y29udGVudC91cGxv/YWRzL3NpdGVzLzQv/MjAyMy8wNi9tYXJr/ZXRpbmctY2F0ZWdv/cnktb2cuanBnP3c9/MTAyNA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.salesforce.com",
+        "/marketing/how-to-conduct-market-research/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://about.crunchbase.com/guide/what-is-market-research",
+      "title": "How to Do Market Research - Methods, Examples & Templates",
+      "content": "The most commonly used approaches ... or groups. It is typically conducted through techniques like in-depth interviews, focus groups and content analysis — methods we’ll discuss further in the sections below...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/SidrjP222a5oeTZ0K8IZXSrqc6iXhX2vi7cJwNnRvGc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/cHJvZC53ZWJzaXRl/LWZpbGVzLmNvbS82/ODdlNmQwMzU5YzUx/N2JlMzg5ZWE0NjQv/NjhlZmNkYmY2ODBk/ZDFlNzJmODQyMmM2/X0NvbGxhYm9yYXRp/b25fUm91bmRlZC1D/b3JuZXJzLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "about.crunchbase.com",
+        "/guide/what-is-market-research",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.qualtrics.com/articles/strategy-research/market-research-types/",
+      "title": "The 8 Types of Market Research - Qualtrics",
+      "content": "Hiring a panel or using existing marketing lists can help with this. Secondary research is the use of data that has previously been collected, analysed and published (and therefore you do not own this data).",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/qhXQh3WuEhWv98gSC_J6nQTK582Dj8x1fLNsVS_J8KE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/cXVhbHRyaWNzLmNv/bS9zaXRlcy9kZWZh/dWx0L2ZpbGVzL3N0/eWxlcy9zdGFuZGFy/ZF9tZWRpdW1fcmV0/aW5hL3B1YmxpYy9t/aWdyYXRpb25zL2Fy/dGljbGVzX21haW5f/aW1hZ2UvbWFya2V0/LXJlc2VhcmNoLXR5/cGVzLmpwZy53ZWJw/P2l0b2s9ZWVsMFFJ/X00",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.qualtrics.com",
+        "/articles/strategy-research/market-research-types/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        11
+      ],
+      "score": 0.09090909090909091,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.contify.com/resources/blog/top-business-market-research-techniques/",
+      "title": "Top 10 Market Research Techniques to Grow Your Business",
+      "content": "Top 10 market research techniques and strategies to grow your business. Discover powerful market research tools and techniques for smart decisions.",
+      "publishedDate": "2025-12-03T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/-ECjVGChMGhfdLYCzHI4mB1NTVj5k2VpsTDY80T2lZE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Y29udGlmeS5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjQv/MDUvY29udGlmeS1v/Zy1pbWFnZS5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.contify.com",
+        "/resources/blog/top-business-market-research-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general",
+      "pubdate": "2025-12-03 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.investopedia.com/terms/m/market-research.asp",
+      "title": "How to Do Market Research, Types, and Example",
+      "content": "Research can include surveys, focus groups, interviews, and product testing. Market research uses both primary data (collected directly) and secondary data (existing external sources).",
+      "publishedDate": "2011-04-26T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/70KysrqmHBrF6b3HoCdMAWZUiWWs5y0d97UIYjuvUiU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/aW52ZXN0b3BlZGlh/LmNvbS90aG1iL1E0/T2ZwUU9tVTBFN2F6/eHBFZ0JtYmJVMEZp/cz0vMTUwMHgwL2Zp/bHRlcnM6bm9fdXBz/Y2FsZSgpOm1heF9i/eXRlcygxNTAwMDAp/OnN0cmlwX2ljYygp/L21hcmtldC1yZXNl/YXJjaC00MTkzMTgz/LTItYzdlOTBlNGQz/ZjdhNDE0OWE1YWJk/ODMzYjliM2FmMjMu/anBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.investopedia.com",
+        "/terms/m/market-research.asp",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general",
+      "pubdate": "2011-04-26 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.hanoverresearch.com/insights-blog/corporate/market-research-methods/",
+      "title": "Market Research Methods: What They Are and How to Use Them",
+      "content": "Learn the value, benefits, and challenges of data analytics, survey, qualitative, and secondary market research methods.",
+      "publishedDate": "2025-12-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/SIkphaBI0fJhYaCSFe-FCoq7EcBqtS1B2u7czaE2-lY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/aGFub3ZlcnJlc2Vh/cmNoLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMi8xMC9D/b21wdXRlcnMtTGFw/dG9wLVRhYmxldC5q/cGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.hanoverresearch.com",
+        "/insights-blog/corporate/market-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general",
+      "pubdate": "2025-12-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.askattest.com/blog/guides/market-research-methods",
+      "title": "11 Market Research Methods for Customer Insights in 2026",
+      "content": "There are two main types of market research: primary research (surveys, interviews, focus groups, observation, experiments, field trials and social listening) and secondary research (industry reports, competitor sites, government statistics, ...",
+      "publishedDate": "2026-02-04T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/k8ZP0Ph4o2D2xFcdL8llEGcR6o1CdkWcTs21_gUA-jM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YXNrYXR0ZXN0LmNv/bS93cC1jb250ZW50/L3VwbG9hZHMvMjAy/Mi8wNy9zdXJmYWNl/LThIUExwcjNoZWJV/LXVuc3BsYXNoLmpw/Zw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.askattest.com",
+        "/blog/guides/market-research-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        15
+      ],
+      "score": 0.06666666666666667,
+      "category": "general",
+      "pubdate": "2026-02-04 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.insight-management.org/sites/insight-management.org/files/Agency%20Market%20Place%20File%20Uploads/Charterhouse%20Research%20Fundamentals%20E-Book.pdf",
+      "title": "Fundamentals of market research techniques An e-book from Charterhouse Research",
+      "content": "market research · techniques · An e-book from · Charterhouse Research · Foreword · Charterhouse Research is pleased to bring you its Fundamentals of · market research techniques guide. The book is intended to be a basic step-by-step guide to market research ·",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.insight-management.org",
+        "/sites/insight-management.org/files/Agency%20Market%20Place%20File%20Uploads/Charterhouse%20Research%20Fundamentals%20E-Book.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.indeed.com/career-advice/career-development/methods-of-market-research",
+      "title": "10 Methods of Market Research | Indeed.com",
+      "content": "Learn how primary and secondary market research can help your business gain an advantage, and discover 10 methods of market research you can use.",
+      "publishedDate": "2024-08-16T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.indeed.com",
+        "/career-advice/career-development/methods-of-market-research",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-08-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://en.wikipedia.org/wiki/Market_research",
+      "title": "Market research - Wikipedia",
+      "content": "Its techniques encompass both qualitative techniques such as focus groups, in-depth interviews, and ethnography, as well as quantitative techniques such as customer surveys, and analysis of secondary data.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Market_research",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        19
+      ],
+      "score": 0.05263157894736842,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.dau.edu/tools/market-research-methods",
+      "title": "Market Research Methods | www.dau.edu",
+      "content": "The Market Research Report Guide for Improving the Tradecraft in Services Acquisition offers a common framework for conducting and documenting research. A checklist for considerations and techniques can be found in the Market Research Report Guide along with a template",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.dau.edu",
+        "/tools/market-research-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        22
+      ],
+      "score": 0.045454545454545456,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.brandwatch.com/blog/market-research-methods/",
+      "title": "10 Essential Methods for Effective Consumer and Market Research | Brandwatch",
+      "content": "It’s how brands collect insights about their target market and audience to make smarter decisions. Once upon a time, research meant in-person focus groups, cold calling, and paper surveys. Those methods still have their place, but now they’re joined by a whole new set of tools and techniques.",
+      "publishedDate": "2025-10-13T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/4ZzCx1j13T5rdE1FZVVOse4k5D0j3dKd4BiBOfMJyi8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zMTQ0/MTUucGNkbi5jby93/cC1jb250ZW50L3Vw/bG9hZHMvMjAxOS8x/MC9ibG9nLmpwZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.brandwatch.com",
+        "/blog/market-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        16
+      ],
+      "score": 0.0625,
+      "category": "general",
+      "pubdate": "2025-10-13 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.meltwater.com/en/blog/market-research",
+      "title": "How To Do Market Research: Definition, Types, Methods",
+      "content": "One-on-one interviews are one of the most common market research techniques. Beyond asking direct questions, skilled interviewers can uncover deeper motivations and emotions that drive purchasing decisions.",
+      "publishedDate": "2026-01-14T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/VyLNqC4X__bDjGm6g3AnU4fbIs0eGOPlworqI65M9yk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMucHJpc21pYy5p/by9tZWx0d2F0ZXIv/NDAzMDAxNmQtZTY5/My00NWU1LTlhZjUt/MjExMTZmY2Q3MjE2/X0ZCLUxJLVRXLTE5/MjB4MTA4MC5wbmc_/YXV0bz1jb21wcmVz/cyxmb3JtYXQmcmVj/dD0wLDAsMTkyMCw5/NjAmdz0xMjAwJmg9/NjAw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.meltwater.com",
+        "/en/blog/market-research",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        17
+      ],
+      "score": 0.058823529411764705,
+      "category": "general",
+      "pubdate": "2026-01-14 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.mymarketresearchmethods.com/an-overview-of-market-research-methods/",
+      "title": "An Overview of Market Research Methods",
+      "content": "The vast majority of techniques fit into one of six categories: (1) secondary research, (2) surveys, (3) focus groups, (4) interviews, (5) observation, or (6) experiments/field trials.",
+      "publishedDate": "2020-07-31T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/_q_w5CmK8V5EUz1JlnQrmPSl3IAyaoZyku0cyseCOzM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/bXltYXJrZXRyZXNl/YXJjaG1ldGhvZHMu/Y29tL3dwLWNvbnRl/bnQvdXBsb2Fkcy8y/MDExLzEwL3R5cGVz/LW9mLW1hcmtldC1y/ZXNlYXJjaC5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.mymarketresearchmethods.com",
+        "/an-overview-of-market-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        18
+      ],
+      "score": 0.05555555555555555,
+      "category": "general",
+      "pubdate": "2020-07-31 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.gwi.com/blog/types-of-market-research",
+      "title": "Types of Market Research: Methods & Examples | GWI",
+      "content": "Quick note on terminology: types of market research describe the kind of research you're doing (primary, qualitative, brand research, and so on). Methods describe how you do it (surveys, interviews, focus groups).",
+      "publishedDate": "2023-12-14T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/Ism2OKFJfV9JMXbcSu2aN-9I5YiGaOcI7HDehGauQjE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/Z3dpLmNvbS9odWJm/cy9JbXBvcnRlZF9C/bG9nX01lZGlhL1R5/cGVzLW9mLU1hcmtl/dC1SZXNlYXJjaF8t/TWV0aG9kcy1FeGFt/cGxlcy5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.gwi.com",
+        "/blog/types-of-market-research",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        20
+      ],
+      "score": 0.05,
+      "category": "general",
+      "pubdate": "2023-12-14 00:00:00"
+    }
+  ],
+  "total_articles": 100,
+  "saved_at": "2026-03-19T17:00:12.780887"
+}

@@ -1,0 +1,1646 @@
+{
+  "topic": "单元测试与集成测试",
+  "topic_id": "testing-02",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://zhidao.baidu.com/question/931785093901874979.html",
+      "title": "unit是什么意思？ - 百度知道",
+      "content": "Sep 30, 2024 · unit是什么意思？Unit的意思Unit是一个多义词，其含义根据上下文的不同而有所变化。1. 基本定义：Unit最常见的含义是“单位”。它可以表示度量衡中的单位，如长度、重量或容量的单位。 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/931785093901874979.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@kaanfurkanc/unit-testing-best-practices-3a8b0ddd88b5",
+      "title": "Unit Testing: Best Practices, Benefits, and xUnit Coding Examples",
+      "content": "Unit Testing Best Practices · 1- Naming. The name of unit test should describe the intent of the test to us clearly. · 2- Use AAA Pattern. Unit ...",
+      "publishedDate": "2023-11-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@kaanfurkanc/unit-testing-best-practices-3a8b0ddd88b5",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2023-11-19 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/2022556645383487508.html",
+      "title": "unit是什么单位 - 百度知道",
+      "content": "Jun 29, 2024 · unit是单位。 以下是详细的解释： 一、单位的概念 在单位制中，\"unit\"是一个基本的计量单位，用于表示某一物理量的标准大小。比如，在长度单位中，我们常用米、厘米等作为单位；在重 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/2022556645383487508.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ibm.com/think/insights/unit-testing-best-practices",
+      "title": "Unit Testing Best Practices - IBM",
+      "content": "11 best practices for unit testing · 1. Leverage mocks and stubs · 2. Study extreme use patterns · 3. Use of CI/CD pipelines · 4. Keep tests short, simple and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/insights/unit-testing-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/2002012222007000827.html",
+      "title": "UNITS是什么意思 unit是什么意思_百度知道",
+      "content": "Apr 6, 2025 · UNITS是什么意思 unit是什么意思UNITS和unit均表示“单位”的意思。以下是关于它们的详细解释：1. UNITS（复数形式）含义：UNITS是unit的复数形式，表示多个单位。在计量、计数或者组 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/2002012222007000827.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices",
+      "title": "Best practices for writing unit tests - .NET - Microsoft Learn",
+      "content": "Best practices · Avoid infrastructure dependencies · Follow test naming standards · Arrange your tests · Write minimally passing tests · Avoid magic ...",
+      "publishedDate": "2025-03-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/dotnet/core/testing/unit-testing-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-03-22 00:00:00"
+    },
+    {
+      "url": "https://ai.baidu.com/support/news?action=detail&id=724",
+      "title": "UNIT搭建企业智能对话系统的应用介绍——百度大脑AI开放平台",
+      "content": "Dec 24, 2018 · 随着近些年来科技的发展，相信企业服务及企业都面临着很多的重复性的劳动及投入，现在这些问题是可以通过人工智能来解决掉，今天来介绍一款功能强大的百度智能对话与交互产 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ai.baidu.com",
+        "/support/news",
+        "",
+        "action=detail&id=724",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/softwaredevelopment/comments/slt2zn/unit_testing_best_practices/",
+      "title": "Unit testing best practices? : r/softwaredevelopment - Reddit",
+      "content": "Unit testing best practices? · Tests should have a minimal scope · Tests should act as documentation · Tests should be deterministic · Tests ...",
+      "publishedDate": "2022-02-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/softwaredevelopment/comments/slt2zn/unit_testing_best_practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2022-02-06 00:00:00"
+    },
+    {
+      "url": "https://ai.baidu.com/ai-doc/UNIT/Lkipmh0tz",
+      "title": "产品介绍 - 百度AI开放平台",
+      "content": "Jan 12, 2021 · 什么是UNIT？ 随着AI技术和理念的兴起，很多产品都希望采用对话式的人机交互方式。然而对话系统的研发对于大多数开发者而言却是一个很困难的工作，对技术和数据的要求都很高。 为 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ai.baidu.com",
+        "/ai-doc/UNIT/Lkipmh0tz",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testdevlab.com/blog/the-ultimate-guide-to-unit-testing",
+      "title": "The Ultimate Guide to Unit Testing: Best Practices, Pros & Cons",
+      "content": "18 Sept 2024 ... 15 best practices for effective unit testing · 1. Write testable code · 2. Isolate the unit under test · 3. Write clear and descriptive test ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testdevlab.com",
+        "/blog/the-ultimate-guide-to-unit-testing",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1438914982465833099.html",
+      "title": "unit是什么单位 外贸 - 百度知道",
+      "content": "unit是什么单位 外贸unit在外贸中是1个货物单位，这个单位是以每1个产品来划分的，比如case就是1盒，unit 是1个，常见在报价单上，比如 unit price 单价。单价是指某种商品单位数量的价格，也指商品 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1438914982465833099.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/blogs/unit-testing-best-practices/",
+      "title": "10 Unit Testing Best Practices - GeeksforGeeks",
+      "content": "Unit Testing Best Practices · 1. Planning a Test · 2. Writing a Clean and Readable Test · 3. Use AAA Pattern · 4. Deterministic Tests · 5. Try ...",
+      "publishedDate": "2025-10-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/blogs/unit-testing-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-10-07 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/636216193860962444.html",
+      "title": "兄弟 3150打印机换鼓后继续报replace the drum unit，听说要清数值？ …",
+      "content": "Aug 19, 2024 · 在更换兄弟3150打印机的鼓单元后，如果打印机仍然显示“replace the drum unit”的提示，这通常意味着鼓单元的计数器没有被重置。 打印机鼓单元有一个内置的计数器，用于跟踪鼓的使 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/636216193860962444.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.augmentcode.com/guides/unit-testing-best-practices-that-focus-on-quality-over-quantity",
+      "title": "15 Unit Testing Best Practices That Focus on Quality Over Quantity ...",
+      "content": "18 Sept 2025 ... Unit testing best practices for 2025: improve reliability, reduce flaky tests, and focus on meaningful coverage with faster CI feedback.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.augmentcode.com",
+        "/guides/unit-testing-best-practices-that-focus-on-quality-over-quantity",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://ai.baidu.com/unit/v2",
+      "title": "百度智能云-登录",
+      "content": "百度智能云登录百度营销账号，提供智能语音、图像、NLP等多项人工智能技术服务，帮助用户提升竞争力。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ai.baidu.com",
+        "/unit/v2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://brightsec.com/blog/unit-testing-best-practices/",
+      "title": "Unit Testing Best Practices: 9 Ways to Make Unit Tests Shine",
+      "content": "Unit Testing Best Practices · 1. Write Readable, Simple Tests · 2. Write Deterministic Tests · 3. Test One Scenario Per Test · 4. Unit Tests ...",
+      "publishedDate": "2022-06-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "brightsec.com",
+        "/blog/unit-testing-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2022-06-20 00:00:00"
+    },
+    {
+      "url": "https://ai.baidu.com/tech/unit",
+      "title": "智能对话平台UNIT-百度AI开放平台",
+      "content": "智能对话平台UNIT 百度UNIT搭载业界领先的对话理解和对话管理技术、引入语音和知识建设能力，为企业和个人开发者轻松定制专业、可控、稳定的对话系统提供全方位技术与服务 立即使用 技术文档 功 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "ai.baidu.com",
+        "/tech/unit",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://gist.github.com/vadymhimself/763e96dd8495bb77325efd082e63c9f5",
+      "title": "Writing Great Unit Tests: Best and Worst Practices - gists · GitHub",
+      "content": "Make each test orthogonal (i.e., independent) to all the others · Test only one code unit at a time · Mock out all external services and state · Avoid unnecessary ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "gist.github.com",
+        "/vadymhimself/763e96dd8495bb77325efd082e63c9f5",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/404871765225150365.html",
+      "title": "外贸如何描述产品，piece 和unit怎么用？_百度知道",
+      "content": "May 26, 2025 · 外贸如何描述产品，piece 和unit怎么用？在外贸中描述产品时，“piece”和“unit”的使用方法如下：1. “piece”的用法： 适用于单件或单个产品：当描述单个、独立的产品时，可以使用“piece” …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/404871765225150365.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.testrail.com/blog/how-to-write-unit-tests/",
+      "title": "How to Write Unit Tests: Techniques for Smarter, More Effective ...",
+      "content": "Unit tests should be precise, dependable, and follow established best practices. In practical terms, this means organizing related test cases ...",
+      "publishedDate": "2026-03-11T13:36:56.670853",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.testrail.com",
+        "/blog/how-to-write-unit-tests/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-03-11 13:36:56"
+    },
+    {
+      "url": "https://answers.microsoft.com/Thread/289B5A8C-B367-401B-BA65-29D679969010",
+      "title": "Microsoft Q&A | Microsoft Learn",
+      "content": "Microsoft 365 and Office A line of subscription services offered by Microsoft which adds to and includes the Microsoft Office product line.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/Thread/289B5A8C-B367-401B-BA65-29D679969010",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@foxietamine/ui-tests-for-react-using-jest-most-common-testing-patterns-part-4-54aa32724364",
+      "title": "UI Tests for React using JEST — most common testing patterns (part 4)",
+      "content": "10 Sept 2022 ... This chapter in the React/Jest saga provides an extensive list of examples of various types of tests and common usages of the testing ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@foxietamine/ui-tests-for-react-using-jest-most-common-testing-patterns-part-4-54aa32724364",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://answers.microsoft.com/zh-hans/windowslive/forum/email/%E6%83%B3%E6%89%BE%E5%9B%9E%E4%BB%A5%E5%89%8D/e3a61cea-c0fa-447d-a810-fc7cbcb913d2",
+      "title": "Microsoft 问答 | Microsoft Learn",
+      "content": "Microsoft的技术问题和答案的家。 开始询问、回答和浏览有关 .Net、Azure 或 Teams 等产品的问题。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/zh-hans/windowslive/forum/email/%E6%83%B3%E6%89%BE%E5%9B%9E%E4%BB%A5%E5%89%8D/e3a61cea-c0fa-447d-a810-fc7cbcb913d2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jestjs.io/docs/tutorial-react-native",
+      "title": "Testing React Native Apps - Jest",
+      "content": "Run yarn test to run tests with Jest. ... If you are upgrading your react-native application and previously used the jest-react-native preset, ...",
+      "publishedDate": "2025-06-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jestjs.io",
+        "/docs/tutorial-react-native",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-06-10 00:00:00"
+    },
+    {
+      "url": "https://answers.microsoft.com/ja-jp/windows/forum/windows8_1-desktop/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A1/e38acc37-a75f-427c-a2f8-6bc80d40430d",
+      "title": "スタートメニューのアプリ側のタイルが別カテゴリーグループに移動 …",
+      "content": "お世話になります。 何方かご存じの方がいらっしゃいましたらお知恵を拝借したいです。 Windows8.1Proなんですがスタートメニューのアプリ側のタイルが別のカテゴリーグループに移動 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/ja-jp/windows/forum/windows8_1-desktop/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%88%E3%83%A1/e38acc37-a75f-427c-a2f8-6bc80d40430d",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://legacy.reactjs.org/docs/testing-recipes.html",
+      "title": "Testing Recipes - React",
+      "content": "Common testing patterns for React components. Note: This page assumes you're using Jest as a test runner.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "legacy.reactjs.org",
+        "/docs/testing-recipes.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://answers.microsoft.com/zh-hans/surface/forum/surfacepro-surfver_surfpro7p-surftop_network",
+      "title": "Object moved - answers.microsoft.com",
+      "content": "Object moved Object moved to here.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/zh-hans/surface/forum/surfacepro-surfver_surfpro7p-surftop_network",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://create-react-app.dev/docs/running-tests/",
+      "title": "Running Tests - Create React App",
+      "content": "By default, when you run npm test , Jest will only run the tests related to files changed since the last commit. This is an optimization ...",
+      "publishedDate": "2025-01-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "create-react-app.dev",
+        "/docs/running-tests/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-01-27 00:00:00"
+    },
+    {
+      "url": "https://www.answers.microsoft.com/?dg=microsoft.public.msn.dialup&tid=f9cf7c4d-c5b9-4945-97c3-0f0166ddfb3e&p=1",
+      "title": "Microsoft Community",
+      "content": "",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.answers.microsoft.com",
+        "/",
+        "",
+        "dg=microsoft.public.msn.dialup&tid=f9cf7c4d-c5b9-4945-97c3-0f0166ddfb3e&p=1",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://mcpmarket.com/tools/skills/jest-testing-patterns",
+      "title": "Jest Testing Patterns Claude Code Skill | AI Unit Testing - MCP Market",
+      "content": "The Jest Testing Patterns skill equips Claude with advanced capabilities to architect, write, and debug tests within the Jest framework.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mcpmarket.com",
+        "/tools/skills/jest-testing-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.answers.microsoft.com/en-us/protect/forum/protect_other-protect_scanning/windows-10-broserair/b017ab47-ccc0-40ea-8fb0-ce5998800a01",
+      "title": "Microsoft Community",
+      "content": "",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.answers.microsoft.com",
+        "/en-us/protect/forum/protect_other-protect_scanning/windows-10-broserair/b017ab47-ccc0-40ea-8fb0-ce5998800a01",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.expo.dev/develop/unit-testing/",
+      "title": "Unit testing with Jest - Expo Documentation",
+      "content": "Jest is the most widely used unit and snapshot JavaScript testing framework. In this guide, you will learn how to set up Jest in your ...",
+      "publishedDate": "2026-02-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.expo.dev",
+        "/develop/unit-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-02-26 00:00:00"
+    },
+    {
+      "url": "https://answers.microsoft.com/en-us/windows/forum/windows_8-windows_store/all-windows-metro-ui-apps-not-working-just/17eae1c8-19c9-4888-9e5e-00f22281ac25",
+      "title": "All windows metro UI apps not working just continue to try and load",
+      "content": "Nov 12, 2012 · Hi, for the past 2 days, all my windows metro UI apps are not working (messenger, mail, people, bing etc). However 3rd party apps like Tweetro works fine. I want to try and uninstall the apps …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/en-us/windows/forum/windows_8-windows_store/all-windows-metro-ui-apps-not-working-just/17eae1c8-19c9-4888-9e5e-00f22281ac25",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/reactjs/how-to-test-react-components-using-jest/",
+      "title": "How to Test React Components using Jest ? - GeeksforGeeks",
+      "content": "How to Test React Components using Jest ? · Test 1: Testing if the text element is rendered correctly to the DOM. · Test 2: Testing the content of ...",
+      "publishedDate": "2025-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/reactjs/how-to-test-react-components-using-jest/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-07-23 00:00:00"
+    },
+    {
+      "url": "https://answers.microsoft.com/en-us/windows/forum/windows_7-hardware/programs-stop-responding-when-keyboard-is-used/5be63746-8e9c-4731-9818-5028a6ffe6b1",
+      "title": "Programs stop responding when keyboard is used",
+      "content": "Oct 15, 2014 · When starting to type in any program the program stops responding. This happens for the first 30-40 minutes after starting up my laptop, and then everything runs fine. The same problem …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/en-us/windows/forum/windows_7-hardware/programs-stop-responding-when-keyboard-is-used/5be63746-8e9c-4731-9818-5028a6ffe6b1",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/typescript/comments/16hzm8m/tricks_patterns_for_testing_with_jest/",
+      "title": "Tricks & patterns for testing with Jest? : r/typescript - Reddit",
+      "content": "13 Sept 2023 ... I can write all sorts of tests using jest, however I often find myself wrestling with it. I understand how to mock imports, create spies etc ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/typescript/comments/16hzm8m/tricks_patterns_for_testing_with_jest/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://answers.microsoft.com/en-us/windows/forum/windows_vista-windows_programs/when-i-cut-a-movie-on-movie-maker-everything-goes/5ce01079-52de-461c-a7ef-6c228cca3395",
+      "title": "When I cut a movie on movie maker everything goes smooth, but …",
+      "content": "Nov 25, 2009 · Windows Vista has Movie maker, my movie clips get cut shorter or even in half when I go and preview my movie.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/en-us/windows/forum/windows_vista-windows_programs/when-i-cut-a-movie-on-movie-maker-everything-goes/5ce01079-52de-461c-a7ef-6c228cca3395",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://jestjs.io/docs/configuration",
+      "title": "Configuring Jest",
+      "content": "An array of regexp pattern strings that are matched against all file paths before executing the test. If the file path matches any of the ...",
+      "publishedDate": "2025-10-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "jestjs.io",
+        "/docs/configuration",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-10-14 00:00:00"
+    },
+    {
+      "url": "https://answers.microsoft.com/en-us/windows/forum/windows_vista-windows_programs/is-powershell-required-application-for-vista-sp2/9bff4283-7759-49dd-9878-d841601f33b8",
+      "title": "is powershell required application for vista sp2",
+      "content": "Mar 28, 2013 · PowerShell is a language used for programming compatible with the Windows platform. Specifically, PowerShell supports Windows 7, XP, Vista and Windows Server 2003 and 2008. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "answers.microsoft.com",
+        "/en-us/windows/forum/windows_vista-windows_programs/is-powershell-required-application-for-vista-sp2/9bff4283-7759-49dd-9878-d841601f33b8",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/myogeshchavan97/master-react-testing-step-by-step-jest-vitest-react-testing-libraryj-3k60",
+      "title": "Master React Testing Step-by-Step: Jest, Vitest & React Testing Library",
+      "content": "Unit Tests focus on testing individual pieces of code in isolation - a single function, a component, or a hook. They are fast to run and help ...",
+      "publishedDate": "2026-01-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/myogeshchavan97/master-react-testing-step-by-step-jest-vitest-react-testing-libraryj-3k60",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2026-01-26 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/36456920/specify-which-pytest-tests-to-run-from-a-file",
+      "title": "Specify which pytest tests to run from a file - Stack Overflow",
+      "content": "Similarly, Is there a way to select multiple tests, having no common pattern in test name, from different directories with pytest? pytest -k <pattern> allows a single pattern. One option is to have a …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/36456920/specify-which-pytest-tests-to-run-from-a-file",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.pytest.org/",
+      "title": "pytest documentation",
+      "content": "The pytest framework makes it easy to write small, readable tests, and can scale to support complex functional testing for applications and libraries. PyPI ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.pytest.org",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/18011902/how-to-pass-a-parameter-to-a-fixture-function-in-pytest",
+      "title": "How to pass a parameter to a fixture function in Pytest?",
+      "content": "53 As @chilicheech pointed, this way is documented by official at least since pytest 6.2 (released at 2020-12-13): Override a fixture with direct test parametrization | How to use fixtures — pytest …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/18011902/how-to-pass-a-parameter-to-a-fixture-function-in-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://realpython.com/pytest-python-testing/",
+      "title": "pytest Tutorial: Effective Python Testing",
+      "content": "pytest is a popular testing framework for Python that simplifies the process of writing and executing tests. To start using pytest , install it with pip in ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "realpython.com",
+        "/pytest-python-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/23337471/how-do-i-properly-assert-that-an-exception-gets-raised-in-pytest",
+      "title": "How do I properly assert that an exception gets raised in pytest?",
+      "content": "Using pytest.raises is likely to be better for cases where you are testing exceptions your own code is deliberately raising, whereas using @pytest.mark.xfail with a check function is probably better for …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/23337471/how-do-i-properly-assert-that-an-exception-gets-raised-in-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://docs.pytest.org/en/stable/getting-started.html",
+      "title": "Get Started - pytest documentation",
+      "content": "pytest discovers all tests following its Conventions for Python test discovery, so it finds both · test_ prefixed functions. There is no need to subclass ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "docs.pytest.org",
+        "/en/stable/getting-started.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/70015634/how-to-test-async-function-using-pytest",
+      "title": "How to test async function using pytest? - Stack Overflow",
+      "content": "Nov 18, 2021 · You can make pytest-asyncio automatically detect async def test_* functions as proper test by adding a file in your tests/ folder called pytest.ini with the following content:",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/70015634/how-to-test-async-function-using-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://semaphore.io/community/tutorials/testing-python-applications-with-pytest",
+      "title": "Testing Python Applications with Pytest - Semaphore Tutorial",
+      "content": "This tutorial will demonstrate how to write tests for Python code with pytest, and how to utilize it to cater for a wide range of testing scenarios.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "semaphore.io",
+        "/community/tutorials/testing-python-applications-with-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/17571438/how-to-control-test-case-execution-order-in-pytest",
+      "title": "How to control test case execution order in pytest?",
+      "content": "The pytest-ordering plugin appears to be abandoned at the moment. An actively-maintained fork of it has been created named pytest-order and should probably be used instead. @FrankT Can you modify …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/17571438/how-to-control-test-case-execution-order-in-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=EgpLj86ZHFQ",
+      "title": "Please Learn How To Write Tests in Python… • Pytest Tutorial",
+      "content": "Get started with the Careerist QA Program today! https://crst.co/TECHWITH-2984FB40 In this video, I'm going to teach you how to write unit ...",
+      "publishedDate": "2025-02-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=EgpLj86ZHFQ",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-02-25 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/14405063/how-to-see-normal-stdout-stderr-console-print-output-from-code-during-a-pytest",
+      "title": "How to see normal stdout/stderr console print () output from code ...",
+      "content": "Apr 1, 2022 · pytest <test_file.py> -s -> is the best answer for this question. If you're looking to see the values of any variable, or outcome of any function and or anything similar while running pytest then …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/14405063/how-to-see-normal-stdout-stderr-console-print-output-from-code-during-a-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://circleci.com/blog/pytest-python-testing/",
+      "title": "Pytest: Getting started with automated testing for Python - CircleCI",
+      "content": "Pytest is a popular, flexible, and easy-to-use software testing framework for Python. It offers a comprehensive suite of features to streamline the testing ...",
+      "publishedDate": "2025-01-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "circleci.com",
+        "/blog/pytest-python-testing/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-01-06 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/24617397/how-do-i-print-to-console-in-pytest",
+      "title": "python - How do I print to console in pytest? - Stack Overflow",
+      "content": "pytest will not print to the console when I use print. The documentation seems to say that it should work by default. I am using pytest my_tests.py to run this test: import myapplication as tum cl...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/24617397/how-do-i-print-to-console-in-pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/python/pytest-tutorial-testing-python-application-using-pytest/",
+      "title": "Unit Testing in Python using Pytest Framework - GeeksforGeeks",
+      "content": "Pytest is an open-source testing framework that has redefined simplicity and efficiency in Python testing.",
+      "publishedDate": "2026-03-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/python/pytest-tutorial-testing-python-application-using-pytest/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2026-03-06 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/50016862/grouping-tests-in-pytest-classes-vs-plain-functions",
+      "title": "Grouping tests in pytest: Classes vs plain functions",
+      "content": "Apr 25, 2018 · 141 I'm using pytest to test my app. pytest supports 2 approaches (that I'm aware of) of how to write tests: In classes: test_feature.py -> class TestFeature -> def test_feature_sanity In …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/50016862/grouping-tests-in-pytest-classes-vs-plain-functions",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.freecodecamp.org/news/how-to-use-pytest-a-guide-to-testing-in-python/",
+      "title": "How to Use pytest: A Simple Guide to Testing in Python",
+      "content": "pytest is a popular testing framework for Python that makes it easy to write and run tests. Unlike unittest and other Python testing frameworks.",
+      "publishedDate": "2025-07-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.freecodecamp.org",
+        "/news/how-to-use-pytest-a-guide-to-testing-in-python/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-07-08 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/41304311/running-pytest-test-functions-inside-a-jupyter-notebook",
+      "title": "Running pytest test functions inside a jupyter notebook",
+      "content": "Dec 23, 2016 · I'm working on a presentation about python testing options, and one of the technologies I want to demo is pytest. I'm planning to do the presentation from an jupyter/ipython notebook. Ideally …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/41304311/running-pytest-test-functions-inside-a-jupyter-notebook",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/nkpydev/python-testing-unit-tests-pytest-and-best-practices-45gl",
+      "title": "Python Testing – Unit Tests, Pytest, and Best Practices",
+      "content": "In this post, we'll cover: Why testing is important, Writing basic unit tests using unittest, Using pytest for simple and powerful testing, Best practices for ...",
+      "publishedDate": "2025-03-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/nkpydev/python-testing-unit-tests-pytest-and-best-practices-45gl",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-03-08 00:00:00"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/62221654/how-to-get-coverage-reporting-when-testing-a-pytest-plugin",
+      "title": "How to get coverage reporting when testing a pytest plugin?",
+      "content": "Jun 5, 2020 · The repo itself is a pytest plugin. I've changed the repo to use tox along with pytest-cov, and converted the \"raw\" tests to use pytester as suggested in the pytest documentation when testing …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/62221654/how-to-get-coverage-reporting-when-testing-a-pytest-plugin",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/pytest-dev/pytest",
+      "title": "The pytest framework makes it easy to write small tests, yet ... - GitHub",
+      "content": "The pytest framework makes it easy to write small tests, yet scales to support complex functional testing for applications and libraries.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/pytest-dev/pytest",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:04.142142"
+}

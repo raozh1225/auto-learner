@@ -1,0 +1,495 @@
+{
+  "records": [
+    {
+      "skill_id": "test",
+      "knowledge_id": "k1",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:04:32.427706",
+      "context": ""
+    },
+    {
+      "skill_id": "test",
+      "knowledge_id": "k1",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:05:42.546846",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:12:58.680958",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:13:58.110719",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:14:16.876779",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:14:27.092009",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:34:44.608487",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T19:51:11.974103",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:35:29.792072",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:35:49.010858",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:35:58.443993",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:35:58.479304",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:41:46.160835",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:41:53.164461",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:41:53.202456",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:42:38.693862",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:42:38.728956",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:48:12.678766",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:48:12.721443",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:49:35.936434",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:49:35.976317",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:53:32.913507",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:53:32.961976",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:53:55.470978",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T20:53:55.513731",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T21:00:49.344471",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T21:00:49.395248",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T22:28:46.180188",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T22:28:46.217483",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T22:43:38.892058",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T22:43:38.940031",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:08:11.577313",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:08:11.624035",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:26:57.318807",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:26:57.353407",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:36:29.746293",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:36:29.783988",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:41:00.111791",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:41:00.148283",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:42:25.753732",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:42:25.800178",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:42:55.239584",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-20T23:42:55.275106",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T08:43:53.423035",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T08:43:53.478241",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T10:19:55.708361",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T10:19:55.755189",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T10:35:01.677817",
+      "context": ""
+    },
+    {
+      "skill_id": "test-skill",
+      "knowledge_id": "test-knowledge",
+      "knowledge_type": "concept",
+      "success": true,
+      "user_rating": null,
+      "feedback": "",
+      "used_at": "2026-03-21T10:35:01.734512",
+      "context": ""
+    }
+  ],
+  "last_updated": "2026-03-21T10:35:01.735028"
+}

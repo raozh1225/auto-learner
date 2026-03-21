@@ -1,0 +1,1647 @@
+{
+  "topic": "系统架构设计",
+  "topic_id": "system-design-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://people.cs.pitt.edu/~chang/231/y20/ZhuSem.ppt",
+      "title": "Microservices - people.cs.pitt.edu",
+      "content": "Today I’m going to talk about microservices In this seminar, I’m going to talk about these things: So, what is microservice? Microservice is a kind of software architecture.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "people.cs.pitt.edu",
+        "/~chang/231/y20/ZhuSem.ppt",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://microservices.io/patterns/microservices.html",
+      "title": "Pattern: Microservice Architecture",
+      "content": "Design an architecture that structures the application as a set of two or more independently deployable, loosely coupled, components, aka services.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "microservices.io",
+        "/patterns/microservices.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://librarytechnology.org/docs/23781.pptx",
+      "title": "PowerPoint Presentation",
+      "content": "Get an introduction to the microservices architecture and how it differs from the monolithic style of software development. Microservices have emerged as the preferred approach for complex business …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "librarytechnology.org",
+        "/docs/23781.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/capital-one-tech/10-microservices-design-patterns-for-better-architecture-befa810ca44e",
+      "title": "10 microservices design patterns for better architecture - Medium",
+      "content": "10 microservices design patterns for better architecture · 1. Database per service pattern · 2. Saga pattern · 3. API gateway pattern · 4.",
+      "publishedDate": "2024-01-09T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/capital-one-tech/10-microservices-design-patterns-for-better-architecture-befa810ca44e",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-01-09 00:00:00"
+    },
+    {
+      "url": "https://web.ntpu.edu.tw/%7Emyday/teaching/1132/SE/1132SE04_Software_Engineering.pptx",
+      "title": "Software Engineering",
+      "content": "Software customers Software services Source: Ian Sommerville (2019), Engineering Software Products: An Introduction to Modern Software Engineering, Pearson. Microservices architecture – key design …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "web.ntpu.edu.tw",
+        "/%7Emyday/teaching/1132/SE/1132SE04_Software_Engineering.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/microservices/design/patterns",
+      "title": "Design patterns for microservices - Azure Architecture Center",
+      "content": "Learn how designs that use microservices can increase the velocity of application releases by deploying small, autonomous services independently.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/azure/architecture/microservices/design/patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.se.rit.edu/~swen-440/slides/instructor-specific/Stumbo/Architectural%20Patterns%20and%20Design%20Tactics.pptx",
+      "title": "Architectural Patterns and Design Tactics",
+      "content": "Microservices Architecture Pattern Context - deploy server based enterprise applications that support a variety of browser and native mobile clients. The application handles client requests by executing …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.se.rit.edu",
+        "/~swen-440/slides/instructor-specific/Stumbo/Architectural%20Patterns%20and%20Design%20Tactics.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/system-design/microservices-design-patterns/",
+      "title": "Microservices Design Patterns - GeeksforGeeks",
+      "content": "25 Sept 2025 ... Microservices is an architectural style where an application is built as a collection of small, independent services, each handling a specific ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/system-design/microservices-design-patterns/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.comp.hkbu.edu.hk/~hansyip/comp7780/week01/week01.pptx",
+      "title": "Comp 7780 Special topics in Knowledge & information management",
+      "content": "With API, applications talk to each other without any user knowledge or intervention. Microservices microService (mS) What is microService(mS)? microService is a new concept, an architectural style …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.comp.hkbu.edu.hk",
+        "/~hansyip/comp7780/week01/week01.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/microservices-design-patterns",
+      "title": "Design Patterns for Microservices - IBM",
+      "content": "Microservices design patterns serve as strategies for building software by using microservices architecture, an approach that breaks down single applications ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ibm.com",
+        "/think/topics/microservices-design-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://neu-se.github.io/CS4530-Spring-2026/Slides/Module%2011.2%20Application%20Level%20Patterns.pptx",
+      "title": "A title - neu-se.github.io",
+      "content": "overall system complexity Microservices are (a) highly scalable and (b) trendy Microservices at Netflix: 100s of microservices 1000s of daily production changes 10,000s of instances BUT:",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "neu-se.github.io",
+        "/CS4530-Spring-2026/Slides/Module%2011.2%20Application%20Level%20Patterns.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.atlassian.com/microservices/cloud-computing/microservices-design-patterns",
+      "title": "7 Essential Microservices Design Patterns | Atlassian",
+      "content": "Microservices design patterns are strategies for solving everyday problems in building and maintaining a microservices architecture.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/microservices/cloud-computing/microservices-design-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://cdn.oreillystatic.com/en/assets/1/event/164/Study%20the%20past%20if%20you%20would%20define%20the%20future_%20How%20Gang%20of%20Four%20patterns%20are%20more%20relevant%20than%20ever%20with%20microservice%20architecture%20Presentation.pptx",
+      "title": "PowerPoint Presentation",
+      "content": "Gang of Four’sDesign Patterns for Microservices Hari Ramamurthy @hari_ram Thomas Gamble @gambtho So you want to use microservices?",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "cdn.oreillystatic.com",
+        "/en/assets/1/event/164/Study%20the%20past%20if%20you%20would%20define%20the%20future_%20How%20Gang%20of%20Four%20patterns%20are%20more%20relevant%20than%20ever%20with%20microservice%20architecture%20Presentation.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.openlegacy.com/blog/microservices-architecture-patterns/",
+      "title": "Microservices Architecture Design Patterns: Your Guide - OpenLegacy",
+      "content": "Microservices design patterns are software patterns that generate reusable autonomous services. The aim is to allow developers who use microservices to speed ...",
+      "publishedDate": "2023-12-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.openlegacy.com",
+        "/blog/microservices-architecture-patterns/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2023-12-28 00:00:00"
+    },
+    {
+      "url": "https://gdoc.io/uploads/IT-Simple-Resume-16933.pptx",
+      "title": "gdoc.io",
+      "content": "Designed and implemented a scalable microservices architecture, resulting in a 30% improvement in system performance. Developed REST APIs for seamless integration with third-party services, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "gdoc.io",
+        "/uploads/IT-Simple-Resume-16933.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dzone.com/articles/design-patterns-for-microservices",
+      "title": "Microservices Design Patterns: Essential Guide - DZone",
+      "content": "There are several other key microservice architecture patterns, such as the sidecar pattern, chained microservice, branch microservice, event ...",
+      "publishedDate": "2024-10-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dzone.com",
+        "/articles/design-patterns-for-microservices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-10-23 00:00:00"
+    },
+    {
+      "url": "https://wiki.automotivelinux.org/_media/c_m_group_slides_oct22.pptx",
+      "title": "PowerPoint Presentation",
+      "content": "In-Vehicle Microservices Provide a normalized, consistent, secure data access layer that allows developers to create new insights & microservices Application Encapsulation Containers provide self …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "wiki.automotivelinux.org",
+        "/_media/c_m_group_slides_oct22.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=S_m-KgWpTio",
+      "title": "Microservices Architecture Patterns | Edureka Rewind - YouTube",
+      "content": "Comments · Microservices Design Patterns | Microservices Architecture Patterns | Edureka Rewind · Microservices explained - the What, Why and ...",
+      "publishedDate": "2024-02-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=S_m-KgWpTio",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-02-16 00:00:00"
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs6465/2019fa/Slides/Zookeeper.pptx",
+      "title": "PowerPoint 簡報 - Department of Computer Science",
+      "content": "Apache Zookeeper and -services Zookeeper can manage information in your system IP addresses, version numbers, and other configuration information of your microservices. The health of the …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cs.cornell.edu",
+        "/courses/cs6465/2019fa/Slides/Zookeeper.pptx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://microservices.io/patterns/",
+      "title": "A pattern language for microservices",
+      "content": "Monolithic architecture - architect an application as a single deployable unit · Microservice architecture - architect an application as a collection of ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "microservices.io",
+        "/patterns/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/537356799",
+      "title": "什么是域名？域名的格式是什么? - 知乎",
+      "content": "在互联网中，域名是网站的地址，类似于人类的姓名，用来标识一个唯一的网络主机。域名由多个部分组成，其中一级域名和二级域名是最常见的两个部分。那么，一级域名是什么意思，一级域名和二级域 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/537356799",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/edgaremmanuel/implementing-domain-driven-design-day-1-fi9",
+      "title": "Implementing Domain Driven Design - Day 1 - DEV Community",
+      "content": "One of the greatest challenges in using DDD can be the time and effort required to think about the business domain, research concepts and terminology.",
+      "publishedDate": "2024-11-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/edgaremmanuel/implementing-domain-driven-design-day-1-fi9",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-11-20 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/479149723",
+      "title": "机器学习里的常说的分布以及domain什么意思，有什么明确的形式化说 …",
+      "content": "以下的回答基于统计机器学习的视角。 在Domain Adaptation/Domain Generalization的研究领域，Domain究竟是指什么？ 具体地，一个Domain是一个联合概率分布P (x,y)，其中， x 是数据的特征 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/479149723",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@aman.toumaj/mastering-domain-driven-design-a-tactical-ddd-implementation-5255d71d609f",
+      "title": "Mastering Domain-Driven Design: A Tactical DDD Implementation",
+      "content": "Build a scalable E-Commerce API with .NET 10. Learn Clean Architecture, Rich Domain Models, and DDD patterns to move beyond CRUD in this ...",
+      "publishedDate": "2026-01-04T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@aman.toumaj/mastering-domain-driven-design-a-tactical-ddd-implementation-5255d71d609f",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2026-01-04 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/60099156",
+      "title": "如何理解函数domain，codomain和range？ - 知乎",
+      "content": "domain就是定义域； codomain是函数可能存在值的域； range是函数 实际值的域； 所以 1、domain和range中的值根据函数（规则）一 一对应； 2、range是codomian的子集；",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/60099156",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/ExperiencedDevs/comments/11ohfyn/domain_driven_design_is_anybody_actually/",
+      "title": "Domain Driven Design - Is anybody *actually* implementing it as the ...",
+      "content": "I've never actually seen DDD being fully implemented as intended by Evans back then. Everybody seems to think that this is the holy grail of system design.",
+      "publishedDate": "2023-03-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/ExperiencedDevs/comments/11ohfyn/domain_driven_design_is_anybody_actually/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2023-03-11 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/zm/art/354740610",
+      "title": "《小王爱迁移》系列之二十八：一篇综述带你全面了解迁移学习的领域 …",
+      "content": "Dec 19, 2023 · 理论 我们从Domain adaptation理论出发，分析影响不同领域学习结果的因素，如 -divergence、 divergence等，继而过渡到领域Domain generalization问题中，分析影响模型泛化到新 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/zm/art/354740610",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.oreilly.com/library/view/implementing-domain-driven-design/9780133039900/",
+      "title": "Implementing Domain-Driven Design [Book] - O'Reilly",
+      "content": "Implementing Domain-Driven Design presents a top-down approach to understanding domain-driven design (DDD) in a way that fluently connects strategic patterns to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.oreilly.com",
+        "/library/view/implementing-domain-driven-design/9780133039900/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/23965315",
+      "title": "CFD模拟中，关于网格或者区域，文献中经常提到的四个词 …",
+      "content": "CFD 中相关专业词汇 grid 和 mesh 一般不加区分地使用，指网格，除非文献有特别说明的其它含义，或者约定俗称的提法。比如multigrid不叫multimesh，mesh sequence不叫grid sequence。 column没遇 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/23965315",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.amazon.com/Implementing-Domain-Driven-Design-Vaughn-Vernon/dp/0321834577",
+      "title": "Implementing Domain-Driven Design: Vernon, Vaughn - Amazon.com",
+      "content": "What's it about? A practical guide to implementing domain-driven design principles and patterns for building flexible, scalable, and business-aligned software ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.amazon.com",
+        "/Implementing-Domain-Driven-Design-Vaughn-Vernon/dp/0321834577",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/350997624",
+      "title": "python 中为啥会出现math domain error? - 知乎",
+      "content": "二、math domain error是因为arccos函数里的值不在定义域（-1，1）内，原因可能是因为python计算时自动四舍五入了，导致arccos里面的三角函数相乘相加后略大于1或略小于-1。 建议在arccos括号里 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/350997624",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://abp.io/architecture/domain-driven-design",
+      "title": "Domain Driven Design with .NET - ABP.IO",
+      "content": "... implementing domain-driven design in your .NET applications ... implementation to an evolving model of the core business domain. DDD is ...",
+      "publishedDate": "2026-03-13T13:35:51.284510",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "abp.io",
+        "/architecture/domain-driven-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-03-13 13:35:51"
+    },
+    {
+      "url": "https://www.zhihu.com/question/505814976",
+      "title": "CV中，域随机化 (Domain Randomization) 与数据增广有何异同？",
+      "content": "Dec 13, 2021 · 完全不同的东西， domain randomization 是一个domain adpatation的子方向。 比如自动驾驶里需要用仿真器，但却需要在真实环境里部署，所以需要进行sim2real，这就是一个 domain …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/505814976",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/jason4wy/d3/blob/master/Implementing%20Domain-Driven%20Design.pdf",
+      "title": "Implementing Domain-Driven Design.pdf - jason4wy/d3 - GitHub",
+      "content": "Implementing Domain-Driven Design.pdf · Latest commit · History · Breadcrumbs. d3. /. Implementing Domain-Driven Design.pdf. Top. File metadata and controls.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/jason4wy/d3/blob/master/Implementing%20Domain-Driven%20Design.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1955042741965792252",
+      "title": "什么是时钟域（Clock Domain）？ - 知乎",
+      "content": "create clock -period 2 [get ports clk] 时钟偏斜（clock skew） 时钟偏斜指的是同一个时钟信号到达两个不同寄存器clk pin之间的时间差值，skew的定义就是时钟最长路径减去最短路径的值。 时钟抖 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1955042741965792252",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://careers.moneyforward.vn/blog/implementing-domain-driven-design",
+      "title": "Implementing Domain Driven Design - Money Forward Vietnam",
+      "content": "Domain-Driven Design (DDD) is an approach to software development that focuses on the development of programming a domain model that has a rich understanding ...",
+      "publishedDate": "2023-11-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "careers.moneyforward.vn",
+        "/blog/implementing-domain-driven-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2023-11-14 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/20985038",
+      "title": "什么是 Domain model？怎么用？ - 知乎",
+      "content": "谢邀。 百度和wiki上关于Domain model的资料挺多，也都很全面，我简单说一下我的理解和表现。 1. 表现对象与对象之间的关系。 产品经理接到确定要做一个产品，首先当然是去了解为什么要做这个， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/20985038",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.port.io/glossary/domain-driven-design",
+      "title": "What is Domain-Driven Design? Benefits, Challenges ...",
+      "content": "Implementing DDD requires collaboration between technical experts and domain experts to ensure that the software accurately reflects and serves the business' ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.port.io",
+        "/glossary/domain-driven-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/264381580",
+      "title": "各位知友有在domain上租房的经历吗？ - 知乎",
+      "content": "谢邀 Domain和Realestate区别不大，也是通过房源的联系方式联系中介看房，看房结束后填写申请表给房主决定。 个人认为如果你不能实地看房，中介如果没有办法操作视频看房，你租到的可能性并不大。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/264381580",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0164121225002055",
+      "title": "Domain-Driven Design in software development: A systematic ...",
+      "content": "The goal of DDD is to bridge the gap between technical implementation and business requirements, resulting in more effective communication between developers ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sciencedirect.com",
+        "/science/article/pii/S0164121225002055",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://board.de.metin2.gameforge.com/index.php?board/23-news/",
+      "title": "News - Metin2 DE",
+      "content": "News — Game Hier erfahrt ihr, was im Spiel vor sich geht. Inklusive: Eventkalender und Serverstatus",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board.de.metin2.gameforge.com",
+        "/index.php",
+        "",
+        "board/23-news/",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@esaddag/event-driven-architecture-modern-applications-and-best-practices-e4cb26d40db6",
+      "title": "Event-Driven Architecture: Modern Applications and Best Practices",
+      "content": "Best Practices for Implementing EDA · 1. Event Granularity: Ensure events are neither too coarse nor too fine-grained. · 2. Idempotency: Design ...",
+      "publishedDate": "2024-07-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@esaddag/event-driven-architecture-modern-applications-and-best-practices-e4cb26d40db6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-07-14 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9234069?hl=en",
+      "title": "Automatically collected events - Analytics Help",
+      "content": "Automatically collected events are triggered by basic interactions with your app and/or site (as indicated under the event name in the table below). As long as you use the Google tag or the Google Ana",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/9234069",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://tyk.io/learning-center/event-driven-architecture-best-practices/",
+      "title": "Tools and best practices for building event-driven architectures - Tyk.io",
+      "content": "Best practices when developing event-based architectures · Make sure events are well-named and identifiable — · Don't overdo the events — ...",
+      "publishedDate": "2024-08-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "tyk.io",
+        "/learning-center/event-driven-architecture-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-08-02 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9356037?hl=en",
+      "title": "[GA4] Event - Analytics Help - Google Help",
+      "content": "An event allows you to measure a specific interaction or occurrence on your website or app. For example, you can use an event to measure when someone loads a page, clicks a link, or completes a …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/9356037",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://aws.amazon.com/blogs/architecture/best-practices-for-implementing-event-driven-architectures-in-your-organization/",
+      "title": "Best practices for implementing event-driven architectures in ... - AWS",
+      "content": "In this blog, we'll explore the crucial components and architectural decisions you should consider when adopting event-driven patterns.",
+      "publishedDate": "2023-07-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aws.amazon.com",
+        "/blogs/architecture/best-practices-for-implementing-event-driven-architectures-in-your-organization/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2023-07-24 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/13965727?hl=en",
+      "title": "[GA4] Conversions vs. key events in Google Analytics",
+      "content": "Key events A key event is an event that measures an action that's particularly important to the success of your business. When someone triggers the event by performing the action, the key event is …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/13965727",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.datadoghq.com/blog/monitor-event-driven-architectures/",
+      "title": "Best practices for monitoring event-driven architectures - Datadog",
+      "content": "Best practices for monitoring event-driven architectures · Implement distributed tracing · View all of your services, components, and ...",
+      "publishedDate": "2024-12-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.datadoghq.com",
+        "/blog/monitor-event-driven-architectures/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-12-19 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/calendar/answer/72143?hl=en&co=GENIE.Platform%3DDesktop",
+      "title": "Create an event - Computer - Google Calendar Help",
+      "content": "Optional: If you want to add guests to your event, on the left click Search for people and start typing the names of your guests. Click any time on the calendar that doesn't already have an event scheduled. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/calendar/answer/72143",
+        "",
+        "hl=en&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://solace.com/what-is-event-driven-architecture/",
+      "title": "The Complete Guide to Event-Driven Architecture - Solace",
+      "content": "The 6 Principles of Event-Driven Architecture · Use a network of event brokers to make sure the right “things” get the right events. · Use topics to make sure you ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "solace.com",
+        "/what-is-event-driven-architecture/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9267735?hl=en",
+      "title": "[GA4] Recommended events - Analytics Help - Google Help",
+      "content": "To learn how to set up a recommended event on your website, see Set up events. For your app project, see Log events. The data from these events automatically update predefined dimensions and metrics …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/9267735",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.gravitee.io/blog/event-driven-architecture-patterns",
+      "title": "Best Architectural Patterns for Event-Driven Systems - Gravitee",
+      "content": "Event-driven architecture (EDA) is the solution for, scalable, and real-time applications. Whether you're building microservices, ...",
+      "publishedDate": "2025-07-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.gravitee.io",
+        "/blog/event-driven-architecture-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-07-18 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/websearch/answer/9083858?hl=en",
+      "title": "Search for events on Google",
+      "content": "Event recommendations are based on what's popular or trending on Google and similarities with popular events in the past. If you’re signed in to your Google Account and have Personal results turned on, …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/websearch/answer/9083858",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven",
+      "title": "Event-Driven Architecture Style - Microsoft Learn",
+      "content": "Architecture · Simple event processing: An event immediately triggers an action in the consumer. · Basic event correlation: · Complex event ...",
+      "publishedDate": "2026-03-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/azure/architecture/guide/architecture-styles/event-driven",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2026-03-06 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/9322688?hl=en",
+      "title": "About events - Analytics Help - Google Help",
+      "content": "An event allows you to measure a specific interaction or occurrence on your website or app. For example, you can use an event to measure when someone loads a page, clicks a link, or completes a …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/9322688",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.birlasoft.com/articles/embracing-event-driven-architecture-core-principles-patterns-and-best-practices",
+      "title": "Embracing Event-Driven Architecture: Core Principles, Patterns, and ...",
+      "content": "Embracing Event-Driven Architecture: Core Principles, Patterns, and Best Practices · Clear event definitions: · Loose coupling: · Idempotent event ...",
+      "publishedDate": "2024-11-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.birlasoft.com",
+        "/articles/embracing-event-driven-architecture-core-principles-patterns-and-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2024-11-05 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/13316687?hl=en",
+      "title": "Event naming rules - Analytics Help - Google Help",
+      "content": "The following event names are reserved and cannot be used. However, you can use any automatically collected event names from the list below when you create or modify events in Google Analytics:",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/13316687",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.redhat.com/en/blog/event-driven-architecture-modern-applications",
+      "title": "Event-driven architecture for modern applications - Red Hat",
+      "content": "They are also strongly associated with best practices for cloud-native technologies (developing, deploying or consuming software on cloud).",
+      "publishedDate": "2025-02-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.redhat.com",
+        "/en/blog/event-driven-architecture-modern-applications",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-02-20 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/analytics/answer/13128484?hl=en",
+      "title": "Mark events as key events - Analytics Help - Google Help",
+      "content": "To measure a key event, you must create or identify an event that measures the important user interaction and then mark the event as a key event. After you mark an event as a key event, you can …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/analytics/answer/13128484",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.tinybird.co/blog/event-driven-architecture-best-practices-for-databases-and-files",
+      "title": "Event-driven architecture best practices for databases and files",
+      "content": "One event-driven architecture pattern is to send data from the backend to a message queue in parallel to the database, which relieves strain ...",
+      "publishedDate": "2025-04-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tinybird.co",
+        "/blog/event-driven-architecture-best-practices-for-databases-and-files",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-04-24 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:35:54.443848"
+}

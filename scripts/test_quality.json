@@ -1,0 +1,26 @@
+{
+  "concepts": [
+    "JSON 数据格式",
+    "HTTP 方法",
+    "REST API",
+    "资源标识",
+    "状态码"
+  ],
+  "practices": [
+    "使用 JSON 作为数据格式",
+    "使用 HTTP 方法进行操作",
+    "使用标准 HTTP 状态码",
+    "避免在 URL 中使用动词"
+  ],
+  "templates": [
+    "JSON 响应模板",
+    "HTTP 请求模板"
+  ],
+  "checklists": [
+    "验证 HTTP 方法使用是否正确",
+    "检查 JSON 数据格式规范性",
+    "确认资源标识符唯一性",
+    "验证状态码使用是否准确"
+  ],
+  "patterns": []
+}

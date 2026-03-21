@@ -1,0 +1,2779 @@
+{
+  "topic": "UI组件系统设计",
+  "topic_id": "ui-design-02",
+  "is_full": true,
+  "articles": [
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/Frontend/comments/183rke3/how_do_you_guys_build_and_maintain_a_component/",
+      "title": "r/Frontend on Reddit: How do you guys build and maintain a component library ?",
+      "content": "First of all, if possible, avoid using a custom component library. Opting to own and maintain any part of your codebase is a risk and has a cost ...",
+      "publishedDate": "2023-11-26T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/Frontend/comments/183rke3/how_do_you_guys_build_and_maintain_a_component/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        6,
+        1
+      ],
+      "score": 2.3333333333333335,
+      "category": "general",
+      "pubdate": "2023-11-26 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/21168599",
+      "title": "UI 设计是什么？ - 知乎",
+      "content": "谢邀！ 1.什么是UI设计？ 《百度百科》中对UI设计作了这样的定义：“UI即User Interface (用户界面)的简称，UI设计是指对软件的人机交互、操作逻辑、界面美观的整体设计。” 用户界面（User interface） …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/21168599",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.untitledui.com/blog/react-component-libraries",
+      "title": "14 Best React UI Component Libraries in 2026 (+ Alternatives to MUI & Shadcn) | Untitled UI",
+      "content": "Accessibility standards: Accessibility best practices (such as WCAG, WAI-ARIA) aren't optional in modern web development. We selected libraries that either bake in accessibility by design (React Aria, shadcn/ui, Untitled UI React) or provide clear guidance to developers on building accessible UI components, interfaces, and websites.‍",
+      "publishedDate": "2026-01-02T00:00:00",
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.untitledui.com",
+        "/blog/react-component-libraries",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2026-01-02 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.uiguideline.com/",
+      "title": "UI Guideline – Decoding the World's Leading Design Systems.",
+      "content": "For example, when you need to define or create a Sidebar component from scratch, you will no longer have to review system by system. Here you'll find all the necessary information to define your Sidebar, based on the wisdom of the best systems of the year. ... Explore 60 components analyzed from 20 design systems and UI Library, offering you refined insights and practical design solutions.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.uiguideline.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        5,
+        8
+      ],
+      "score": 0.65,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/65231806",
+      "title": "什么是UI设计？UI设计需要学习哪些软件？ - 知乎",
+      "content": "二、UI设计师的工作内容有哪些？ 说了这么多，你是不是想了解下UI设计师的真实工作内容？ 我们可以先来了解一下一款线上产品诞生需要经历的过程： 需求分析（产品经理） 交互原型设计（交互设计 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/65231806",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/327327095",
+      "title": "通俗简单解释一下，UI设计到底是啥？ - 知乎",
+      "content": "3.用户及市场研究 好的UI设计师不能仅仅懂设计，而不懂用户和市场，现在互联网产品对UI设计师的要求也越来越高了，设计师需要了解用户需求和喜好，才能做出更加符合预期的产品界面。 4. 原型设计 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/327327095",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.designsystemscollective.com/building-a-modern-component-library-my-journey-beyond-the-basics-ab7d0cc0ff38",
+      "title": "Building a Modern Component Library: My Journey Beyond the Basics",
+      "content": "Key Principles I Follow for a Successful Component Library · 1. ✓ Reusability · 2. ✓ Intuitive API · 3. ✓ Customization Capabilities · 4. ✓ ...",
+      "publishedDate": "2025-01-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.designsystemscollective.com",
+        "/building-a-modern-component-library-my-journey-beyond-the-basics-ab7d0cc0ff38",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-01-13 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/68753459",
+      "title": "什么是ui，你们对ui是怎么理解的？ - 知乎",
+      "content": "Nov 28, 2017 · UI设计按行业一般分为4种行业 分别是移动端UI设计，PC端UI设计，游戏端UI设计，以及其它端UI设计。 第一种：移动端UI设计 那么什么叫移动端UI设计呢，移动端UI设计就是手机平板上 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/68753459",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/reactjs/comments/1h0hyys/best_ui_components_library_that_are_easy_to_use/",
+      "title": "r/reactjs on Reddit: Best UI components library that are easy to use and still look good",
+      "content": "",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/reactjs/comments/1h0hyys/best_ui_components_library_that_are_easy_to_use/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.uxpin.com/studio/blog/best-practices-for-scalable-component-libraries/",
+      "title": "Best Practices for Scalable Component Libraries | UXPin",
+      "content": "This proactive approach helps catch ... library organized and free from duplicates, focus on building reusable components that adhere to well-defined design and development standards....",
+      "publishedDate": "2025-10-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/eb052kj1K3HV2soqZolqy2N9GTbSTb95GC3y4cgktZc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXhwaW4uY29tL3N0/dWRpby93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8wNi9pbWFn/ZV8wNzg1YTZhMDY3/ZTMwYTVlY2ZmMTBk/YmU4ZmE3NGNkNy5q/cGVn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/best-practices-for-scalable-component-libraries/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        2
+      ],
+      "score": 2.0,
+      "category": "general",
+      "pubdate": "2025-10-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.builder.io/blog/25-plus-ui-component-libraries",
+      "title": "An Overview of 25+ UI Component Libraries in 2023",
+      "content": "Mobile-first and fluid layouts are best practices here. In summary, a good UI framework balances consistency and flexibility while optimizing for performance, accessibility, and device support.",
+      "publishedDate": "2025-02-07T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/GRFEcbZm4-i94rcfr9GvV1bk38dHTiuxTwRiFsjode4/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzJTJGWUpJ/R2I0aTAxanZ3MFNS/ZEw1QnQlMkYzMjYx/OGJiYjdjZTE0NzJh/YjFkYjM1ZDYyODc5/NTU2MA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.builder.io",
+        "/blog/25-plus-ui-component-libraries",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-02-07 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.uxpin.com/studio/blog/ui-component-library-checklist-essential-elements/",
+      "title": "UI Component Library Checklist: Essential Elements | UXPin",
+      "content": "Pair heading and body fonts with consistent line heights to maintain a balanced look. Tools like Figma Style Libraries can ensure design and development stay aligned. These tokenized systems also address accessibility needs, which are covered ...",
+      "publishedDate": "2025-09-25T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/qywCpfj_imSBCmjQ4ExY3A4pc7Y2JfkvSA_x6vzKm_o/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXhwaW4uY29tL3N0/dWRpby93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8wMi9pbWFn/ZV85NmRiOTBmODM4/NDJmZTE2NzY4Y2Q5/N2M4NDgzNmViZi1z/Y2FsZWQuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/ui-component-library-checklist-essential-elements/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-09-25 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://designerup.co/blog/copy-and-paste-ui-component-libraries/",
+      "title": "7 Hottest Animated UI Component Libraries of 2025 - Copy and Paste",
+      "content": "Here are a few tips: Project Size: For small projects, libraries like Float UI and Aceternity are ideal. For larger projects, consider robust systems like Next UI. Design Requirements: If you need animations, go with Aceternity or Magic UI.",
+      "publishedDate": "2025-11-25T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/d4tUEbjvE65NMmY4a-5EV6XK8OWcG8EVS08AqaBJ4SY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kZXNp/Z25lcnVwLmNvL2Js/b2cvY29udGVudC9p/bWFnZXMvMjAyNS8w/MS9Zb3VUdWJlLVRo/dW1ibmFpbHMuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "designerup.co",
+        "/blog/copy-and-paste-ui-component-libraries/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-11-25 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://magicui.design/blog/component-library-examples",
+      "title": "27 Component Library Examples Every Designer Must Know | Magic UI",
+      "content": "Most popular UI component libraries have built-in accessibility features or even fully adhere to WCAG or other standards and best practices. Thanks to this, you won’t have to worry about self-coding semantic tags or keyboard navigation. UI component libraries often have their communities centered around GitHub. This means users can raise issues, request features, and also easily become contributors to the libraries. MagicUI is a free and open-source UI library that we designed specifically for design engineers.",
+      "publishedDate": "2024-06-09T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/BE3838VA7kSuPef769CAYo6gILkDGt3ZixsXsHR3fvg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/bWFnaWN1aS5kZXNp/Z24vYXNzZXRzL2lk/NmJ6MTE0MWwuanBn",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "magicui.design",
+        "/blog/component-library-examples",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        11
+      ],
+      "score": 0.09090909090909091,
+      "category": "general",
+      "pubdate": "2024-06-09 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.emergeagency.com/insights/detail/how-to-ux-ui-design-system-component-library/",
+      "title": "Component Library: How to Build a Library for a UX UI Design System",
+      "content": "ny component libraries prioritize accessibility by providing pre-built components that follow best practices for accessibility. This means that the quality assurance team can be more confident in the application’s accessibility and spend less time testing these aspects. Component Libraries borrow some concepts from atomic design, so it’s important to understand some of its basics.",
+      "publishedDate": "2023-05-05T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/NpDF4i06XV5nAIlD4eZFA3_NGay9tN1MmaUfRiOj_4E/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZW1lcmdlYWdlbmN5/LmNvbS93cC1jb250/ZW50L3VwbG9hZHMv/MjAxOS8wNS9Mb29r/aW5nLWF0LVlvdXIt/UHJvZHVjdC1WaXNp/b24tVGhyb3VnaC1h/LU5ldy1MZW5zX0Rl/dGFpbC5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.emergeagency.com",
+        "/insights/detail/how-to-ux-ui-design-system-component-library/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general",
+      "pubdate": "2023-05-05 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.uxpin.com/studio/blog/ui-component-library/",
+      "title": "What is a Component Library, and Why Should You Use One for UI Development?",
+      "content": "A component library is a set of pre-made, tested, and well-documented UI components that can be easily reused across the user interface of a product. It ensures that the product has a consistent look and feel and promotes efficiency and scalability. With component libraries, designers and developers can quickly add new features and pages while preserving the overall design consistency.",
+      "publishedDate": "2023-11-24T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/wpM2aUlFHFq-0nWRKRLtTSN7Krs9yPCN8QyZuW6rG3I/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXhwaW4uY29tL3N0/dWRpby93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMS8wNi9XaGF0/LWlzLWEtY29tcG9u/ZW50LWxpYnJhcnku/cG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/ui-component-library/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general",
+      "pubdate": "2023-11-24 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://github.com/anubhavsrivastava/awesome-ui-component-library",
+      "title": "GitHub - anubhavsrivastava/awesome-ui-component-library: Curated list of framework component libraries for UI styles/toolkit · GitHub",
+      "content": "Vue Carbon - Material design style mobile UI library, design resource reference FrameWork7 · Vue Material - library implementing Googles material design. The library also provides a webpack boilerplate, SSR template for Nuxt.js and a single HTML file to start with the framework · Vue Native - Vue Native is a framework to build cross platform native mobile apps using JavaScript · Vue MDC Adapter - Integration of Material Components for Vue.js which follows the best practices recommended by Google",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/eokBJ2HIjo55bB68hLbDXx66HEaAyYCjhyqcqi979DM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9vcGVu/Z3JhcGguZ2l0aHVi/YXNzZXRzLmNvbS85/M2IxYzRlNjliZjBj/MGNlMWJlNGYyMmIx/MDJmNzVlZDdkMTZm/NDJlNmMwMDQwNjBl/NzRjMGRlNzBiNmVh/MzhhL2FudWJoYXZz/cml2YXN0YXZhL2F3/ZXNvbWUtdWktY29t/cG9uZW50LWxpYnJh/cnk",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/anubhavsrivastava/awesome-ui-component-library",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.builder.io/blog/react-component-libraries-2026",
+      "title": "15 Best React UI Libraries for 2026",
+      "content": "To make the right call, you need to know when to use styled components versus headless primitives and how to match a library to your stack and design constraints. This guide breaks down 15 battle-tested libraries across different use cases, from comprehensive design systems like Material UI to unstyled primitives like Radix, so you can pick the one that fits your team's needs and constraints.",
+      "publishedDate": "2025-12-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/nK0-_FmCVfYc1yc78aDwbAhu4rOFvHYTH8hlltngpIQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnVpbGRlci5pby9h/cGkvdjEvaW1hZ2Uv/YXNzZXRzJTJGWUpJ/R2I0aTAxanZ3MFNS/ZEw1QnQlMkYxZWU0/ZGJiZjBiMmI0YTk4/YmU3MDQ0NGFmMTZl/MjNkNA",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.builder.io",
+        "/blog/react-component-libraries-2026",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        16
+      ],
+      "score": 0.0625,
+      "category": "general",
+      "pubdate": "2025-12-16 00:00:00"
+    },
+    {
+      "url": "https://figr.design/blog/7-design-system-best-practices-for-consistent-ui-development",
+      "title": "7 Design System Best Practices for Consistent UI Development - Figr",
+      "content": "Use Component Libraries: Centralize UI elements like buttons, forms, and layouts for faster development. Maintain Visual Consistency: ...",
+      "publishedDate": "2025-02-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "figr.design",
+        "/blog/7-design-system-best-practices-for-consistent-ui-development",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-02-26 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/19567997",
+      "title": "UI 设计和 UX 设计的区别是什么？ - 知乎",
+      "content": "什么是UI？ 上面你看到的所有东西都是UI。 UI可以被轻松的分成多个部分。 下面是Icons8的UI，但是你可以把他们分成多个子部分，例如类别UI、图标集UI和搜索栏UI等。 那什么是UX呢？ “用户体验”包 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19567997",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://suryashakti1999.medium.com/building-your-own-component-library-and-why-i-did-it-2ecc06db9330",
+      "title": "Building Your Own Component Library (And Why I Did It) | Medium",
+      "content": "Final Thoughts ... You don't need to be a big team or startup to build your own UI library. Even a small, well-maintained set of reusable ...",
+      "publishedDate": "2025-07-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "suryashakti1999.medium.com",
+        "/building-your-own-component-library-and-why-i-did-it-2ecc06db9330",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-07-18 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/29976417?sort=created",
+      "title": "一个规范的UI设计流程是怎样的？ - 知乎",
+      "content": "一个规范的 UI 设计流程，每一个环节都会有不同的产出物。所以，我们就可以从产出物的角度，来看 UI 设计都有哪些流程。 一共有 7 个产出物，对应着设计流程的 7 个环节，按照顺序，分别是： 用户故 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/29976417",
+        "",
+        "sort=created",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/best-practices/components-styles-and-shared-libraries/",
+      "title": "Components, styles, and shared library best practices - Figma",
+      "content": "Shared components and style libraries are the cornerstone to producing consistent designs with ease—this guide will help get you up and running with a ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/best-practices/components-styles-and-shared-libraries/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/27928975",
+      "title": "UI、UE和UX三者之间的区别？ - 知乎",
+      "content": "UI：User Interface 用户界面 用户界面其实是一个比较广泛的概念，指人和机器互动过程中的界面，以车为例子，方向盘、仪表盘、换档器等都属于用户界面。 现在一般把屏幕上显示的图形用户界面（GUI …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/27928975",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/webdevlapani/the-journey-of-choosing-the-best-ui-component-library-with-reactjs-251k",
+      "title": "The Journey of Choosing the Best UI Component Library with ReactJS",
+      "content": "Selecting the right UI component library is more than a technical decision; it's a journey that shapes the development process, ...",
+      "publishedDate": "2024-06-13T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/webdevlapani/the-journey-of-choosing-the-best-ui-component-library-with-reactjs-251k",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-06-13 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/518114200",
+      "title": "UI、UE、UX、IXD、GUI、HCI、ID、Service Design超全概念区分 ...",
+      "content": "定义： UI英文全称是user interface，翻译过来是用户界面，对应的职位就是UI设计师。 很多人建议将“界面”应该解释为“介面”，指的是人机交互过程中的中介，更能表达它的含义，它的实际应用是很广泛的。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/518114200",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://component.gallery/",
+      "title": "The Component Gallery",
+      "content": "An up-to-date repository of interface components based on examples from the world of design systems, designed to be a reference for anyone building user interfaces.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "component.gallery",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/614058773",
+      "title": "国产UI在线设计工具有什么推荐吗？ - 知乎",
+      "content": "おすすめの国産UIデザインツールについての質問です。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/614058773",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://mui.com/",
+      "title": "MUI: The React component library you always wanted",
+      "content": "Component library that implements MUI's own in-house design principles. ... Unstyled components for building accessible UIs.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "mui.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://news.ycombinator.com/item?id=41579014",
+      "title": "Ask HN: How to roll out an internal UI component library",
+      "content": "19 Sept 2024 ... Share your goals with consuming teams and ask how you can help them. They might ask for specific components or might ask you to help them ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "news.ycombinator.com",
+        "/item",
+        "",
+        "id=41579014",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://flowbite.com/docs/components/toast/",
+      "title": "Tailwind CSS Toast - Flowbite",
+      "content": "This component can be used to show notifications for an action from another user such as posting a comment, receiving a like, being tagged. You can show an avatar, icon, message, and the time of the notification.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "flowbite.com",
+        "/docs/components/toast/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        10,
+        1
+      ],
+      "score": 2.2,
+      "category": "general"
+    },
+    {
+      "url": "https://dribbble.com/tags/toast-notification",
+      "title": "Toast Notification designs, themes, templates and downloadable graphic elements on Dribbble",
+      "content": "Toast notifications component data table design design system inline notification notification system design sergushkin success toast ... toast messages toast.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dribbble.com",
+        "/tags/toast-notification",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        11
+      ],
+      "score": 2.1818181818181817,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/28672269",
+      "title": "cheers和toast的区别。是不是都是喝酒时候干杯意思？ - 知乎",
+      "content": "引用自 Cheers 和 Toast 都是「乾杯」，哪裡不一樣？ Cheers! / Make a toast! / Bottoms up! 这三句英文都有“干杯”的意思，有什么不同？何时说？ 情境对话： A, “I would like to make a toast to the newly …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/28672269",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/22481572",
+      "title": "土司和面包的区别是什么？ - 知乎",
+      "content": "面包切成片，经过烤的之后，才能被叫做吐司 所以严格来说，吐司是面包再加工后的产物 国内说的 土司面包 在美国就叫 bread, 所谓的 土司面包 (toast) 指的是在面包上涂上一层蒜泥或是奶油下去烤的面 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/22481572",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dribbble.com/search/toast-notification",
+      "title": "toast notification - Dribbble",
+      "content": "... Toast notification component library components design design kit design system enterprise figma flowbite notification notifications toast. View ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dribbble.com",
+        "/search/toast-notification",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://fluent2.microsoft.design/components/web/react/core/toast/usage",
+      "title": "Toast - Fluent 2 Design System",
+      "content": "Toasts should always appear in a consistent location within your app, where they are least likely to block the main content. This is usually the top-right or bottom-right. Choose a location that works best for your product. For example, if you can toggle a notifications drawer from the top-right, place toasts there as well so that people will become used to looking for information in that part of the layout.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "fluent2.microsoft.design",
+        "/components/web/react/core/toast/usage",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        8,
+        18
+      ],
+      "score": 0.3611111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/2211960214964646588.html",
+      "title": "「干杯」英文怎么说？ 秒懂Cheers/ toast/ bottoms up 中文意思差 …",
+      "content": "2.toast 干杯、举杯祝酒 toast的意思是指「an expression of good wishes or respect for someone that involves holding up and then drinking from a glass of alcohol, especially wine, after a short speech …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/2211960214964646588.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.reddit.com/r/UXDesign/comments/13k7u9y/toast_notification_for_errors_in_a_payment_flow/",
+      "title": "Toast notification for errors in a payment flow",
+      "content": "I think this is a good resource: https://marvelapp.com/blog/choosing-right-ui-component-user-communication/ Hope it helps! More on reddit.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/UXDesign/comments/13k7u9y/toast_notification_for_errors_in_a_payment_flow/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://nicelydone.club/components/notification-element",
+      "title": "SaaS Notification Toast Design Inspiration Examples - Nicelydone",
+      "content": "Explore 341 Notification Toast UI components examples from the best SaaS web apps. Toolbox · Table · Timeline & history ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "nicelydone.club",
+        "/components/notification-element",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        9,
+        20
+      ],
+      "score": 0.3222222222222222,
+      "category": "general"
+    },
+    {
+      "url": "https://mobbin.com/glossary/toast",
+      "title": "Toast UI Design: Best practices, Design variants & Examples | Mobbin — UI & UX design inspiration for mobile & web apps",
+      "content": "Toasts are commonly seen in design patterns such as: Acknowledgement or Error handling. Examples of what toasts look like in mobile apps. ... We studied over 2,500+ toast ui components on Mobbin, from real-world examples and found the following variants.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "mobbin.com",
+        "/glossary/toast",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/rWDhUU13jNripp-yXe58nU1laUGlEZNFpoEyJyagFkA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tb2Ji/aW4uY29tL29nX2lt/YWdlLnBuZz92PTQu/MA",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        4,
+        2
+      ],
+      "score": 1.5,
+      "category": "general"
+    },
+    {
+      "url": "https://component.gallery/components/toast/",
+      "title": "🍞 Toast | The Component Gallery",
+      "content": "A type of alert which appears in a layer above other content, visually similar to a mobile or desktop push notification.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "component.gallery",
+        "/components/toast/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/TxG5_8G_rae1rGUPJ-OjVOTrRn5Uxf328E_fXEPqnWY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jb21w/b25lbnQuZ2FsbGVy/eS9vcGVuLWdyYXBo/L3RvYXN0LnBuZw",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        3,
+        4
+      ],
+      "score": 1.1666666666666665,
+      "category": "general"
+    },
+    {
+      "url": "https://carbondesignsystem.com/components/notification/usage/",
+      "title": "Inline notifications - Carbon Design System",
+      "content": "Callouts, inline, and toast notifications can use different styles, but you should never mix styles within each notification variant. When in doubt, use low-contrast notifications. High contrast notification (top); low contrast notification (bottom) ... Help us improve this component by providing feedback, asking questions, and leaving any other comments on GitHub.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "carbondesignsystem.com",
+        "/components/notification/usage/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/QCpkJdNQhaWt4BZCpqaUyzhep5YWizl9qTV8aaMNmos/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9vZ2lt/YWdlLnBuZw",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        7,
+        5
+      ],
+      "score": 0.6857142857142857,
+      "category": "general"
+    },
+    {
+      "url": "https://www.figma.com/community/file/1251798836137777155/toast-messages-notifications-component",
+      "title": "Toast Messages Notifications Component - Figma",
+      "content": "Hello again, I have created the Toast Messages Notifications Component With auto-layout so it can resize easily. Toast Notifications notify the user of a system occurrence. The notifications should have a consistent location in each application. You ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1251798836137777155/toast-messages-notifications-component",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/96gV28y2ieC2jZJxclH3FiCjYyUZV2r4KnYvydHuzCg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZmlnbWEuY29tL2Nv/bW11bml0eS9maWxl/LzEyNTE3OTg4MzYx/Mzc3NzcxNTUvJiM0/NzsmIzQ3O3MzLWFs/cGhhLmZpZ21hLmNv/bSYjNDc7aHViJiM0/NztmaWxlJiM0Nzsz/NzI4Mjk1NzM5JiM0/NzswNmQ1ZTI4Mi0x/ZmQ3LTRmYWItODlm/Yy0zNTg0ZGRjNTAy/YTgtY292ZXIucG5n",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        5,
+        14
+      ],
+      "score": 0.5428571428571429,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://blog.logrocket.com/ux-design/toast-notifications/",
+      "title": "What is a toast notification? Best practices for UX - LogRocket Blog",
+      "content": "That said, the web is evolving quickly and new features that developers might not be aware of yet are doing a great job of delivering accessibility right out of the box, so why not mention them during the design handoff process? One of these is Popover, which enables developers to create non-modal dialogs, which is exactly what’s needed to create toast notifications.",
+      "publishedDate": "2025-06-09T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/XAoCpqZDjX9YlKuAObw2zkssWAI3PYgRuIXosj08fJw/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9ibG9n/LmxvZ3JvY2tldC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjMvMTEvdG9hc3Qt/bm90aWZpY2F0aW9u/LXV4LnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "blog.logrocket.com",
+        "/ux-design/toast-notifications/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-06-09 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://spectrum.adobe.com/page/toast/",
+      "title": "Toast - Spectrum, Adobe's design system",
+      "content": "Toasts display brief, temporary notifications. They're meant to be noticed without disrupting a user's experience or requiring an action to be taken.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/w0ZjcPj3v1iU43HP5jZjOPsvRGWRmEw3ayz5kC0t01g/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9zcGVj/dHJ1bS5hZG9iZS5j/b20vc3RhdGljL2lt/YWdlczF4L3RvYXN0/X2hlcm9AMnhfMTY1/MTA5MTA3MzYxNy5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "spectrum.adobe.com",
+        "/page/toast/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://getbootstrap.com/docs/5.0/components/toasts/",
+      "title": "Toasts · Bootstrap v5.0",
+      "content": "They’re built with flexbox, so they’re easy to align and position. ... Toasts are opt-in for performance reasons, so you must initialize them yourself. Toasts will automatically hide if you do not specify autohide: false.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/q9SsBqt1suXr7wP226XQMyh8PAFg8NrG1NEnHnqU5O8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9nZXRi/b290c3RyYXAuY29t/L2RvY3MvNS4wL2Fz/c2V0cy9icmFuZC9i/b290c3RyYXAtc29j/aWFsLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "getbootstrap.com",
+        "/docs/5.0/components/toasts/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://medium.com/@ksathyareddy7/creating-a-toast-notification-system-in-react-a-step-by-step-guide-9b76b182d336",
+      "title": "Creating a Toast Notification System in React: A Step-by-Step Guide | by Sathya Reddy | Medium",
+      "content": "In the main component ToastNotificationAppContainer we wrap the app with the ToastNotificationProvider so that the notification state is accessible throughout the app, the customComponent prop is optional you can skip passing this if you skipped the above step.",
+      "publishedDate": "2025-04-05T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/854FXShjQhx_rXkBwpxJLwwz6jlUCD_ThS4w-5S_JOQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSo3V1c4Smp0SzM1/Y3ZJSXRneHU4X19n/LnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@ksathyareddy7/creating-a-toast-notification-system-in-react-a-step-by-step-guide-9b76b182d336",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-04-05 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.heroui.com/docs/components/toast",
+      "title": "Toast | HeroUI (Previously NextUI) - Beautiful, fast and modern React UI Library",
+      "content": "Toast comes with 6 color variants to convey different meanings. ... You can customize the alert by passing custom Tailwind CSS classes to the component slots.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/8W1CQoQnFCP2TYADafPLtHtwpecR6L-kL8uV22SuoJg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9oZXJv/dWkuY29tL2hlcm91/aS5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.heroui.com",
+        "/docs/components/toast",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/423986185.html",
+      "title": "android里Toast是什么意思 - 百度知道",
+      "content": "android里Toast是什么意思toast是Android系统中一种消息框类型拓展资料Android中的Toast是一种简易的消息提示框。当视图显示给用户，在应用程序中显示为浮动。和Dialog不一样的是，它永远不会获 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/423986185.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/1901675308421195547",
+      "title": "计算机软件的UI设计中，弹出提示（Pop-up）为什么又被称为Toast？",
+      "content": "May 2, 2025 · 用Toast代指弹出提示的用法有什么样的历史，是否在其他设计领域中也有Toast这个借代？",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1901675308421195547",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/35725657.html",
+      "title": "bake ,roast, toast之差异_百度知道",
+      "content": "bake ,roast, toast之差异一、方式不同1、bake：通常指在密封的容器中或在锅上间接烘烤，食物不直接接触火。2、roast：既可指直接放在火上烤，也可指放在火炉中烤，还可指放在热炭中烤或把已烤的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/35725657.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.pinterest.com/ideas/toast-notification-ui-design/937765949546/",
+      "title": "Toast Notification Ui Design - Pinterest",
+      "content": "Elevate UI design with eye-catching toast notifications for seamless user engagement. 772 people searched this. ·. Last updated 2d.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.pinterest.com",
+        "/ideas/toast-notification-ui-design/937765949546/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/13644951904",
+      "title": "windows11的电脑，使用PC版微信，如何设置才能让来消息的时候，在 …",
+      "content": "Feb 28, 2025 · 你说的弹窗叫做 toast通知，是windows上的一个非常重要的现代特性 即使是未经打包的传统 win32应用程序，也可使用toast通知，微软文档里有详细的介绍",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/13644951904",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1900307555006535620.html",
+      "title": "roast，toast，grill，bake 这几个词有什么区别？_百度知道",
+      "content": "下面是关于cooking的一些用词，包括了 roast, toast, grill, bake。这些解释摘自于 Longman 字典，没有翻译，我觉得看英文解释更容易理解。 WAYS OF COOKING SOMETHING bake to cook things such …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1900307555006535620.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://open-ui.org/components/toast.research/",
+      "title": "Toast | Open UI",
+      "content": "A toast is an element that displays a brief, non-critical message in a way that attracts the user’s attention without interrupting the user’s task. Toasts are often displayed in the corner of app UI, and often disappear on a timeout. Notification - Ant Design, Lightning Design System",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "open-ui.org",
+        "/components/toast.research/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1682415454944432867.html",
+      "title": "snore toast 是什么软件_百度知道",
+      "content": "Nov 22, 2025 · “Snore Toast”并非一款独立存在的软件。根据现有信息分析，其名称可能源于对跨平台通知框架 Snorenotify 中 Toast通知功能 的混淆表述。以下是具体说明： 1. Snorenotify的核心功能与定 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1682415454944432867.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/51099935",
+      "title": "Android中，在子线程使用Toast会报错？ - 知乎",
+      "content": "在子线程中使用Toast抛出异常，提示错误显示:Can&#39;t create handler inside thread that has not call…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/51099935",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://developer.salesforce.com/docs/platform/lwc/guide/use-toast.html",
+      "title": "Toast Notifications | Use Components in Salesforce Targets | Lightning Web Components Developer Guide | Salesforce Developers",
+      "content": "lightning/platformShowToastEvent uses an event-based mechanism to display a toast, and it's not supported in environments like LWR sites for Experience Cloud or standalone apps. We recommend that you use lightning/toast instead. The lwc-recipes repo has a miscToastNotification component that lets you customize and send a toast so that you can try out the variations.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "developer.salesforce.com",
+        "/docs/platform/lwc/guide/use-toast.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        13
+      ],
+      "score": 0.07692307692307693,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://ionicframework.com/docs/api/toast",
+      "title": "ion-toast: A Dismissible App Notification Alert Component",
+      "content": "It can be used to provide feedback about an operation or to display a system message. The toast appears on top of the app's content, and can be dismissed by the app to resume user interaction with the app. ion-toast can be used by writing the component directly in your template.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "ionicframework.com",
+        "/docs/api/toast",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        17
+      ],
+      "score": 0.058823529411764705,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.syncfusion.com/react-components/react-toast",
+      "title": "React Toast Notification | Pop-up Component | Syncfusion",
+      "content": "A normal toast notification can be designed with a plain text, and optional images, icons, inputs, and buttons. Users can load HTML content and change the content dynamically inside the toaster with templates.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.syncfusion.com",
+        "/react-components/react-toast",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        19
+      ],
+      "score": 0.05263157894736842,
+      "category": "general"
+    },
+    {
+      "url": "https://stackoverflow.com/questions/31926039/state-pattern-for-form-validation",
+      "title": "State pattern for form validation - Stack Overflow",
+      "content": "If yes to the last question, what is a good general solution? forms · validation · design-patterns · user-input · state-pattern.",
+      "publishedDate": "2015-08-10T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/31926039/state-pattern-for-form-validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        2,
+        2
+      ],
+      "score": 2.0,
+      "category": "general",
+      "pubdate": "2015-08-10 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/a/users/answer/9303071?hl=en",
+      "title": "Create your first form in Google Forms",
+      "content": "On this page Create a form Add questions Customize your design Control and monitor access Review your form Report abusive content in a form Create a form Go to forms.google.com. Click Blank form . …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/a/users/answer/9303071",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dribbble.com/tags/form-validation",
+      "title": "Form Validation - Dribbble",
+      "content": "... form form design form validation hidden input input ... Web Scraping Tool — Online Order Form buy now checkout form checkout page design error state.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dribbble.com",
+        "/tags/form-validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://getbootstrap.com/docs/5.0/forms/validation/",
+      "title": "Validation · Bootstrap v5.0",
+      "content": "Maps of $form-validation-states can contain three optional parameters to override tooltips and focus styles. Used to iterate over $form-validation-states map values to generate our validation styles.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "getbootstrap.com",
+        "/docs/5.0/forms/validation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://stackoverflow.com/questions/66019130/using-state-machine-to-validate-a-form-field",
+      "title": "html - Using state machine to validate a form field - Stack Overflow",
+      "content": "This is my first take on a state machine and got a bit confused about the possible states that i can define while implementing the subject matter. P.s. (this question is about how to infer states f... More on stackoverflow.com",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "stackoverflow.com",
+        "/questions/66019130/using-state-machine-to-validate-a-form-field",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        3,
+        13
+      ],
+      "score": 0.8205128205128205,
+      "category": "general"
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+      "title": "Client-side form validation - Learn web development | MDN",
+      "content": "Validating input · How to Report Errors in Forms: 10 Design Guidelines. An example that doesn't use the constraint validation API. In order to ...",
+      "publishedDate": "2025-12-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "developer.mozilla.org",
+        "/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        7,
+        5
+      ],
+      "score": 0.6857142857142857,
+      "category": "general",
+      "pubdate": "2025-12-05 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/6281888?hl=en&co=GENIE.Platform%3DDesktop",
+      "title": "How to use Google Forms - Computer - Google Docs Editors Help",
+      "content": "You can use Google Forms to create online surveys, quizzes, and forms, send them to others to fill out and then analyze their responses in real time. To edit forms and analyze responses with others, you …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/docs/answer/6281888",
+        "",
+        "hl=en&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://support.google.com/a/users/answer/9991170?hl=en",
+      "title": "Google Forms training and help",
+      "content": "Forms quick start guides Quickly learn how to create and send a form or quiz. Get started with Forms Get started with quizzes",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/a/users/answer/9991170",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.nngroup.com/articles/errors-forms-design-guidelines/",
+      "title": "10 Design Guidelines for Reporting Errors in Forms - NN/G",
+      "content": "Use Color to Differentiate Errors from Normal Field States. Red is ... A validation summary is shown at the top of a form and lets users ...",
+      "publishedDate": "2019-02-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nngroup.com",
+        "/articles/errors-forms-design-guidelines/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2019-02-03 00:00:00"
+    },
+    {
+      "url": "https://support.google.com/a/users/answer/9303071?hl=es",
+      "title": "Crear tu primer formulario en Formularios de Google",
+      "content": "Más información en el Centro de Ayuda de editores de Documentos de Google Personalizar el diseño Usar un tema con el branding de tu organización In Google Forms, open a form. Click Customize …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/a/users/answer/9303071",
+        "",
+        "hl=es",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@amanrags/design-a-form-validation-library-3cf9d2b6bb85",
+      "title": "Design A Form Validation Library. Basic Requirements - Medium",
+      "content": "Handling form submission behavior based on validation results; Handling disabled state and dynamic rule updates. Should be: Well-organized and ...",
+      "publishedDate": "2024-02-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@amanrags/design-a-form-validation-library-3cf9d2b6bb85",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-02-18 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://docs.flutter.dev/cookbook/forms/validation",
+      "title": "Build a form with validation",
+      "content": "class MyCustomForm extends StatefulWidget { const MyCustomForm({super.key}); ​ @override MyCustomFormState createState() { return MyCustomFormState(); } } ​ // Define a corresponding State class. // This class holds data related to the form. class MyCustomFormState extends State<MyCustomForm> { // Create a global key that uniquely identifies the Form widget // and allows validation of the form.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "docs.flutter.dev",
+        "/cookbook/forms/validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/a/users/answer/9302965?hl=en",
+      "title": "What you can do with Forms - Google Workspace Learning Center",
+      "content": "Manage event registrations, create a quick opinion poll, create quizzes, and much more. With Google Forms, you can create surveys or quizzes right in your mobile or web browser—no special software …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/a/users/answer/9302965",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://hds.hel.fi/patterns/forms/form-validation/",
+      "title": "Form validation - Helsinki Design System",
+      "content": "If an error is found during the validation, the form control is set to an error state. Dynamic form validation is recommended way to do input validation in the ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "hds.hel.fi",
+        "/patterns/forms/form-validation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/6281888?hl=es&co=GENIE.Platform%3DDesktop",
+      "title": "Usar Formularios de Google",
+      "content": "Puedes usar Formularios de Google para crear encuestas, cuestionarios y formularios online, enviárselos a otras personas para que los rellenen y, después, analizar sus respuestas en tiempo …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/docs/answer/6281888",
+        "",
+        "hl=es&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.inkline.io/docs/forms/validation/state",
+      "title": "Form Validation Validation State - Inkline",
+      "content": "The form validation schema defines state of the form fields, groups, validation rules, and how they work together.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.inkline.io",
+        "/docs/forms/validation/state",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://docs.tabler.io/ui/forms/form-validation",
+      "title": "Validation states | Tabler UI Documentation",
+      "content": "<div> <label class=\"form-label required\">City</label> <input type=\"text\" class=\"form-control is-valid\" value=\"Warsaw\" /> <div class=\"valid-feedback\">Looks good!</div> </div> If you prefer a more subtle manner of informing users of the input control validation state, you can use tick and cross symbols and refrain from using colored control frames and the validation feedback.",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "docs.tabler.io",
+        "/ui/forms/form-validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/?hl=en",
+      "title": "Google Help",
+      "content": "If you're having trouble accessing a Google product, there's a chance we're currently experiencing a temporary problem. You can check for outages and downtime on the Google Workspace Status …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/",
+        "",
+        "hl=en",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "template": "default.html",
+      "url": "https://getbootstrap.com/docs/5.3/forms/validation/",
+      "title": "Validation · Bootstrap v5.3",
+      "content": "Maps of $form-validation-states can contain three optional parameters to override tooltips and focus styles. Used to iterate over $form-validation-states map values to generate our validation styles.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/uQDPQ0TqHO7cVT72IDzeXVP03tk78FEaBORJeqDcw5w/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9nZXRi/b290c3RyYXAuY29t/L2RvY3MvNS4zL2Fz/c2V0cy9icmFuZC9i/b290c3RyYXAtc29j/aWFsLnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "getbootstrap.com",
+        "/docs/5.3/forms/validation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.hennepincounty.gov/design-system/components/components-library/validation",
+      "title": "Validation | Design System",
+      "content": "It alerts a user to a mistake they made while giving input on a screen. It lets users know if the information they entered has an error, what went wrong, and how to fix it. Validation should take place on the front and back end.",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/tXZv-WPt3E_uOgMmcofqn3c_MRLx6ITiPkLEm9tmUPU/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/aGVubmVwaW5jb3Vu/dHkuZ292L2Rlc2ln/bi1zeXN0ZW0tYXNz/ZXRzL2ltYWdlcy8",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.hennepincounty.gov",
+        "/design-system/components/components-library/validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://tanstack.com/form/v1/docs/framework/react/guides/validation",
+      "title": "Form and Field Validation | TanStack Form React Docs",
+      "content": "<form.Field name=\"age\" validators={{ onChange: ({ value }) => value < 13 ? 'You must be 13 to make an account' : undefined, }} > {(field) => ( <> <label htmlFor={field.name}>Age:</label> <input id={field.name} name={field.name} value={field.state.value} type=\"number\" onChange={(e) => field.handleChange(e.target.valueAsNumber)} /> {!field.state.meta.isValid && ( <em role=\"alert\">{field.state.meta.errors.join(', ')}</em> )} </> )} </form.Field>",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/8BtzqQJ3MPo4EYF_eRG8GSnYTDBZWSY0q3QkMgiqECk/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9naXRo/dWIuY29tL3RhbnN0/YWNrL2Zvcm0vcmF3/L21haW4vbWVkaWEv/cmVwby1oZWFkZXIu/cG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "tanstack.com",
+        "/form/v1/docs/framework/react/guides/validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.telerik.com/blogs/up-and-running-with-react-form-validation",
+      "title": "How to Add React Form Validation",
+      "content": "Our next order of business is to handle a form submission and provide a function that, upon form submission, can check to see if we have any error messages present to show the user. Considering our handleChange() function is already updating our local component state with errors, we should already be able to check for validity upon form submission with handleSubmit().",
+      "publishedDate": "2025-05-30T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/iHydsVkjpB3ujQYsCnW3CiD2Hdhvv-7HJetnkAB3WpY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9kNTg1/dGxkcHVjeWJ3LmNs/b3VkZnJvbnQubmV0/Ly9zZmltYWdlcy9k/ZWZhdWx0LXNvdXJj/ZS9kZWZhdWx0LWFs/YnVtL21lZGl1bWlt/YWdlZmVkYTkxZWVj/NTNhNDE0MGI1YWJh/ZmEwNGNjZTlhNTQu/anBnP3NmdnJzbj0x/YWQwODQ3Nl8x",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.telerik.com",
+        "/blogs/up-and-running-with-react-form-validation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general",
+      "pubdate": "2025-05-30 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://blog.logrocket.com/react-form-validation-sollutions-ultimate-roundup/",
+      "title": "React form validation solutions: An ultimate roundup - LogRocket Blog",
+      "content": "To use it, it only requires you to pass in the initialValues which is an object containing the default values of each of your form fields. And the onSubmit handler that gets called when the form validation passes. When useFormik is called, it returns the event handlers and form state which we could use to specify when to trigger form validation.",
+      "publishedDate": "2024-06-04T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/1uVXOHfUWMdi7cw1rlmoja7FupcItSwtxYLohFr6hzQ/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9ibG9n/LmxvZ3JvY2tldC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjAvMDUvcmVhY3Qt/Zm9ybS12YWxpZGF0/aW9uLXNvbHV0aW9u/cy11bHRpbWF0ZS1n/dWlkZS1ub2Nkbi5w/bmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "blog.logrocket.com",
+        "/react-form-validation-sollutions-ultimate-roundup/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        17
+      ],
+      "score": 0.058823529411764705,
+      "category": "general",
+      "pubdate": "2024-06-04 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://mdbootstrap.com/docs/standard/forms/validation/",
+      "title": "Bootstrap Validation - free examples & tutorial",
+      "content": "Override this and recompile your Sass to generate different states: ... $form-validation-states: ( 'valid': ( 'color': $form-feedback-valid-color, 'icon': $form-feedback-icon-valid, 'tooltip-color': #fff, 'tooltip-bg-color': var(--#{$prefix}success), 'focus-box-shadow': 0 0 $input-btn-focus-blur $input-focus-width rgba(var(--#{$prefix}success-rgb), $input-btn-focus-color-opacity), 'border-color': var(--#{$prefix}form-valid-border-color), ), 'invalid': ( 'color': $form-feedback-invalid-color, 'icon': $form-feedback-icon-invalid, 'tooltip-color': #fff, 'tooltip-bg-color': var(--#{$prefix}danger), 'focus-box-shadow': 0 0 $input-btn-focus-blur $input-focus-width rgba(var(--#{$prefix}danger-rgb), $input-btn-focus-color-opacity), 'border-color': var(--#{$prefix}form-invalid-border-color), ), );",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/VzwKWKgM7sduS0Zi-qOtr7hbRwta5gsvpvufjlBpCdg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZGJj/ZG4uYi1jZG4ubmV0/L3dwLWNvbnRlbnQv/dGhlbWVzL21kYm9v/dHN0cmFwNC9jb250/ZW50LWdoL2VuL19t/ZGI1L3N0YW5kYXJk/L3dlYi9kb2NzL2Zv/cm1zL3ZhbGlkYXRp/b24vdmFsaWRhdGlv/bi5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "mdbootstrap.com",
+        "/docs/standard/forms/validation/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        18
+      ],
+      "score": 0.05555555555555555,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://github.com/brophdawg11/remix-validity-state",
+      "title": "GitHub - brophdawg11/remix-validity-state: Enhanced HTML Inputs for Remix",
+      "content": "However, any form library worth it's weight has to offer low level access to allow for true custom forms, and the ability to built custom abstractions for your application use-case. Therefore, any wrapper components will be little more than syntactic sugar on top of the lower level APIs. > npm install remix-validity-state # or > yarn add remix-validity-state",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/oNsoW5d8hSB9JvAnxs6GV0NQRIJphNxZBVnecxBtGbc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9vcGVu/Z3JhcGguZ2l0aHVi/YXNzZXRzLmNvbS82/N2Q0M2YwYjVhZTY2/ODhiMTUyMTVlZjcy/ZjIyMzRlMjY1MmI0/YTVhNjU0NWZmOGNl/OWExNTRiM2JhNzI0/NjMxL2Jyb3BoZGF3/ZzExL3JlbWl4LXZh/bGlkaXR5LXN0YXRl",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/brophdawg11/remix-validity-state",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        19
+      ],
+      "score": 0.05263157894736842,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.smashingmagazine.com/2016/09/how-to-design-error-states-for-mobile-apps/",
+      "title": "How To Design Error States For Mobile Apps — Smashing Magazine",
+      "content": "Google Forms states the email isn’t valid when you’re not done typing it. (Image credit: Medium) (Large preview) On the other hand, forms that perform validation after the data entry are not informing the user soon enough that they fixed the error. Validation in Apple Store is performed after the data entry. (Image credit: Medium) (Large preview) Mihael Konjević in his article “Inline validation in forms — designing the experience” examined different validation strategies and propose a hybrid validation strategy: reward early, punish late.",
+      "publishedDate": "2016-09-21T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/s9PLpy0DTVqDaj9DLSkCqk-FZyQmHZRPeasr3JM1OrM/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hcmNo/aXZlLnNtYXNoaW5n/Lm1lZGlhL2Fzc2V0/cy8zNDRkYmY4OC1m/ZGY5LTQyYmItYWRi/NC00NmYwMWVlZGQ2/MjkvODkzNDM0YzQt/ZDZhOC00ZmMwLWFi/MzItNjRjMWUwZDI2/NjhkL2Vycm9yLXN0/YXRlLWltYWdlMjEt/b3B0LTEucG5n",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.smashingmagazine.com",
+        "/2016/09/how-to-design-error-states-for-mobile-apps/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        20
+      ],
+      "score": 0.05,
+      "category": "general",
+      "pubdate": "2016-09-21 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://symfonycasts.com/screencast/reactjs/validation-state",
+      "title": "Form Validation State > React with Symfony",
+      "content": "When the user tries to submit a negative quantity, we need to show an error! On a React level, this means that we'll need new state to store that message. And, like we just discussed, because this state is *really* tied to our form and is meant to power the UI, the best place for it is inside \"RepLo...",
+      "publishedDate": null,
+      "thumbnail": "https://imgs.search.brave.com/aMM9ZRxPcQhs7AbrXqpL1L5xzrP1EUatJIBq4bBAqJ8/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9pLnZp/bWVvY2RuLmNvbS92/aWRlby83MTQxMDEy/NzItM2NjYzNhMWRh/ZDg0YzZiNWNhNjRl/OGVkMDA1NWM0ZDA3/YzM2ZjU2MDUyMzkw/NmE4NGZkMTI0YThh/MmVjOTIzNC1kXzEx/MDh4NjI0P3I9cGFk",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "symfonycasts.com",
+        "/screencast/reactjs/validation-state",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        21
+      ],
+      "score": 0.047619047619047616,
+      "category": "general"
+    },
+    {
+      "url": "https://support.google.com/docs/answer/6281888?hl=fr&co=GENIE.Platform%3DDesktop",
+      "title": "Utiliser Google Forms - Ordinateur - Aide Éditeurs Google Docs",
+      "content": "Vous pouvez utiliser Google Forms pour créer des enquêtes, des questionnaires et des formulaires en ligne, les envoyer à d'autres personnes pour qu'ils les remplissent, puis analyser leurs réponses en …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "support.google.com",
+        "/docs/answer/6281888",
+        "",
+        "hl=fr&co=GENIE.Platform%3DDesktop",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://semantic-ui.com/behaviors/form.html",
+      "title": "Form Validation | Semantic UI",
+      "content": "Graphic Design. Plumbing. Mechanical Engineering. Kitchen Repair. I agree to the ... Class names used to attach style to state. Debug Settings. Debug ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "semantic-ui.com",
+        "/behaviors/form.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://vee-validate.logaretm.com/v3/guide/state.html",
+      "title": "Validation State | VeeValidate",
+      "content": "ValidationProvider provides a reactive classes object that you can use to bind to your input, the classes themselves are mapped from the validation flag state which isn't very useful but you can configure how flags map to class names using the global configure function:",
+      "publishedDate": null,
+      "thumbnail": "",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "vee-validate.logaretm.com",
+        "/v3/guide/state.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/button-states-communicate-interaction/",
+      "title": "Button States: Communicate Interaction - NN/G",
+      "content": "Summary: Minor visual changes help users distinguish between 5 different button states: enabled, disabled, hovered, focused, pressed. ... user-interface elements that, when clicked or tapped, execute an action.",
+      "publishedDate": "2025-04-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nngroup.com",
+        "/articles/button-states-communicate-interaction/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/Zu4ZeUtpTRYL0l70WopXZibPygGwAx7cdObvN9acRRo/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5ubmdyb3VwLmNv/bS9tZWRpYS9hcnRp/Y2xlcy9vcGVuZ3Jh/cGhfaW1hZ2VzL1Nv/Y2lhbC1DYXJkLUJ1/dHRvbi1TdGF0ZXMt/b3BlbmdyYXBoLmpw/Zw",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        1,
+        4
+      ],
+      "score": 2.5,
+      "category": "general",
+      "pubdate": "2025-04-25 00:00:00"
+    },
+    {
+      "url": "https://www.uxpin.com/studio/blog/button-states/",
+      "title": "Button States Explained – How to Design them - UXPin",
+      "content": "Button states must be prominent and highly visible, and focus states are more of a priority than web and mobile design. UXPin is a code-based design tool with more features and functionality to create fully interactive prototypes. UXPin’s States lets you create simple component states and complex UI patterns like dropdown menus, tab menus, navigational drawers, and more.",
+      "publishedDate": "2025-07-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/button-states/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/fXmD8RPEy6b4g2E-9Mbv0EIzvCzv9f256g0rzkqfAo0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/dXhwaW4uY29tL3N0/dWRpby93cC1jb250/ZW50L3VwbG9hZHMv/MjAyMy8xMS9pbWFn/ZTEucG5n",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        4,
+        2
+      ],
+      "score": 1.5,
+      "category": "general",
+      "pubdate": "2025-07-17 00:00:00"
+    },
+    {
+      "url": "https://blog.logrocket.com/ux-design/designing-button-states/",
+      "title": "Designing button states: Tutorial and best practices - LogRocket Blog",
+      "content": "For example, if your app uses skeuomorphic UI design, you can show the button pressed with a 3D effect: The selected state is a unique case for a button group component (also known as a toggle button) and is normally used only for that component.",
+      "publishedDate": "2025-04-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.logrocket.com",
+        "/ux-design/designing-button-states/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/Vd3cvq5cdfypU345KF6ee0feN5gLV9Nb--vm3olG6zA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9ibG9n/LmxvZ3JvY2tldC5j/b20vd3AtY29udGVu/dC91cGxvYWRzLzIw/MjMvMTEvZGVzaWdu/aW5nLWJ1dHRvbi1z/dGF0ZXMtdHV0b3Jp/YWwtYmVzdC1wcmFj/dGljZXMucG5n",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        6,
+        5
+      ],
+      "score": 0.7333333333333334,
+      "category": "general",
+      "pubdate": "2025-04-16 00:00:00"
+    },
+    {
+      "url": "https://www.figma.com/community/file/1442764224300267226/button-states-variants-and-component-properties-boolean-instance-swap-text",
+      "title": "Button States-Variants and Component Properties: Boolean, Instance swap, text | Figma",
+      "content": "Figma Button Components with States & Variants Button States: DefaultHoverActiveFocusDisabled Button Types: Fill/Primary: For primary actions that need to stand out.Outline/Secondary: A subtler alternative for secondary actions.Ghost/Tertiary: ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1442764224300267226/button-states-variants-and-component-properties-boolean-instance-swap-text",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/dWRZt3oA1wybCm1br_s_jE8-GUwg4CXxo1r3fSfS63s/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/ZmlnbWEuY29tL2Nv/bW11bml0eS9maWxl/LzE0NDI3NjQyMjQz/MDAyNjcyMjYvJiM0/NzsmIzQ3O3MzLWFs/cGhhLmZpZ21hLmNv/bSYjNDc7aHViJiM0/NztmaWxlJiM0Nzsy/MTU0Nzk2ODEwMTgy/MjgxMzE4JiM0Nzsw/ODA5OTRlNC02YWU5/LTQyMWItODhiYi1k/MjllNzMzN2Y5ZTYt/Y292ZXIucG5n",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        7,
+        13
+      ],
+      "score": 0.43956043956043955,
+      "category": "general"
+    },
+    {
+      "url": "https://carbondesignsystem.com/components/button/usage/",
+      "title": "Button - Carbon Design System",
+      "content": "Primary button takes default focus when there’s no other actionable component in a dialog. The default and interactive states of buttons should follow the button Style tab guidelines.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "carbondesignsystem.com",
+        "/components/button/usage/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "https://imgs.search.brave.com/kqu9FlTT_kAbMrSBF2mZFwlWbaaZAQ5twFc8AuqW8h0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jYXJi/b25kZXNpZ25zeXN0/ZW0uY29tL29naW1h/Z2UucG5n",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        8,
+        11
+      ],
+      "score": 0.4318181818181818,
+      "category": "general"
+    },
+    {
+      "template": "default.html",
+      "url": "https://cloudfour.com/thinks/designing-button-states/",
+      "title": "Designing Button States – Cloud Four",
+      "content": "In truth, mouse effects are probably the least important state to design for. By accounting for more functional states early, you can lower the need for costly redesigns as your pattern library matures. Here are the fundamental states you should address early on, in approximate order of importance. Permalink to 1. Default · Perhaps unsurprisingly, the standard button appearance is really important.",
+      "publishedDate": "2023-06-22T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/VE2A89K5BjgfBJY11CEv0K7r4rBnFtDBfd6JOBbRoi0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9jbG91/ZGZvdXIuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE4LzAz/L2J1dHRvbi1zdGF0/ZXMtZGlzYWJsZWQt/MTIwMHgwLWMtZGVm/YXVsdC5wbmc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "cloudfour.com",
+        "/thinks/designing-button-states/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2023-06-22 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://www.designrush.com/best-designs/websites/trends/button-states",
+      "title": "Button States Explained (2026) | DesignRush",
+      "content": "Button states act as a dynamic bridge between users and the interface. These states communicate the button’s current condition, such as whether it is interactive or inactive. For instance, a button with hover effects signals that it is clickable, ...",
+      "publishedDate": "2025-12-11T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/Qbr2wh8bsnXtGyJ5cKqNHyhQlY-vlpp8Rv_IQc2SPf0/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5kZXNpZ25ydXNo/LmNvbS9hcnRpY2xl/cy83NTQ5NjYvY29u/dmVyc2lvbnMvQnV0/dG9uLXN0YXRlcy10/aHVtYi5qcGc",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "www.designrush.com",
+        "/best-designs/websites/trends/button-states",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-12-11 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://medium.com/@saoliveri95/basic-design-system-button-states-4774853048f2",
+      "title": "Basic Design System Button States | by Scott Oliveri | Medium",
+      "content": "An outlined and contained variation of the focused button state, placed on a gray background for increased contrast and emphasis. The focused state communicates when a user has highlighted an element using a keyboard or voice. Focused states are crucial when designing for accessibility, as screen readers and keyboard navigation relies on focus states for visually impaired or limited mobility users. Focus states apply to all interactive components...",
+      "publishedDate": "2020-07-16T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/zY8ymXscKVl6ahVixW5cJohMUN8DNQEpQlydmeQt830/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSpnVENwanIweUs4/QXFPMFNISkRaalNR/LnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@saoliveri95/basic-design-system-button-states-4774853048f2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        12
+      ],
+      "score": 0.08333333333333333,
+      "category": "general",
+      "pubdate": "2020-07-16 00:00:00"
+    },
+    {
+      "template": "default.html",
+      "url": "https://abhisekhbehera.medium.com/ux-notes-states-of-button-33e358dfa700",
+      "title": "UX Notes: States of Button. While Designing an App, Website, or any… | by Abhisekh Behera | Medium",
+      "content": "Action States: These are the states which visually show the interactions with the buttons like Default, Hover, etc. Result States: These are the states which visually show the results of the interaction like Success, Error, etc.",
+      "publishedDate": "2022-12-30T00:00:00",
+      "thumbnail": "https://imgs.search.brave.com/vUPVgtfwX0z8ekAdxef3HCh4_RmIPQ70F6HcJjgIPYs/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9taXJv/Lm1lZGl1bS5jb20v/MSowbjhIN2d1UVVf/eWlseG9xTUZabmtn/LnBuZw",
+      "engine": "brave",
+      "parsed_url": [
+        "https",
+        "abhisekhbehera.medium.com",
+        "/ux-notes-states-of-button-33e358dfa700",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "priority": "",
+      "engines": [
+        "brave"
+      ],
+      "positions": [
+        14
+      ],
+      "score": 0.07142857142857142,
+      "category": "general",
+      "pubdate": "2022-12-30 00:00:00"
+    },
+    {
+      "url": "https://www.mockplus.com/blog/post/button-state-design",
+      "title": "Button State Design: 20 Best Examples for UI Designers in 2025",
+      "content": "Interaction Panel → add delay (e.g. 3 seconds) → action: switch back to “Default” or “Error” state. ... If no further response occurs (e.g. API times out), the button resets automatically or provides feedback. ... Prevents stuck buttons or broken flows, helping maintain a seamless experience. ... Right-click the button → “Convert to Component” → use across pages or import into Design Systems.",
+      "publishedDate": "2025-08-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.mockplus.com",
+        "/blog/post/button-state-design",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "brave",
+        "startpage"
+      ],
+      "positions": [
+        5,
+        1
+      ],
+      "score": 2.4,
+      "category": "general",
+      "pubdate": "2025-08-15 00:00:00"
+    }
+  ],
+  "total_articles": 100,
+  "saved_at": "2026-03-19T15:00:12.350346"
+}

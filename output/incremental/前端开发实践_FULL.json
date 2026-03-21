@@ -1,0 +1,1786 @@
+{
+  "topic": "前端开发实践",
+  "topic_id": "frontend-dev-01",
+  "is_full": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/362611561",
+      "title": "React 该如何学习？ - 知乎",
+      "content": "要学习 React，首先必须具备基础的 HTML、CSS 和 JavaScript 的知识。这三个被称为 Web 开发的三大支柱，其实不管学习前端的哪个方向，这三个都是基础。 HTML 为网页提供了基本结构，CSS用于 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/362611561",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vercel.com/blog/introducing-react-best-practices",
+      "title": "Introducing: React Best Practices - Vercel",
+      "content": "We've encapsulated 10+ years of React and Next.js optimization knowledge into react-best-practices , a structured repository optimized for AI ...",
+      "publishedDate": "2026-01-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vercel.com",
+        "/blog/introducing-react-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2026-01-14 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/472143922",
+      "title": "写半个月react了，感觉还是vue好用。有没有大佬能说一下react好在哪 …",
+      "content": "至于水平么，怎么讲呢~这么说吧，在需求明确的前提下，无论是 React 还是 Vue 我都可以流畅开发，不存在什么不适应或者不能解决的问题（求助他人也是自身能力嘛~）。 先说结论吧—— 我更喜欢自己 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/472143922",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+      "title": "vercel-labs/react-best-practices - GitHub",
+      "content": "",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/vercel-labs/agent-skills/tree/main/skills/react-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/422953536",
+      "title": "国内 vue 这么火，为什么大厂都是用 react 居多? - 知乎",
+      "content": "我是看不明白，为啥有人拿“vue需要记很多api，学习成本高，react的api少学习成本低”来作为react更好用的依据？ 是的，react官方对自己的定位就是个view层的库，使用的时候记个setState方法和几个生 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/422953536",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://react.dev/learn/thinking-in-react",
+      "title": "Thinking in React",
+      "content": "The most important principle for structuring state is to keep it DRY (Don't Repeat Yourself). Figure out the absolute minimal representation of the state your ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "react.dev",
+        "/learn/thinking-in-react",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/486002628",
+      "title": "有哪些开源 React 前端项目推荐？ - 知乎",
+      "content": "react-bilibili 和 pilipala 这两个开源项目，可以说高度还原了 BiliBili 客户端，实现了大部分 B 站客户端的功能。 如果对其中的源码感兴趣，快去下载安装体验吧~ 大家的点赞、收藏和评论都是对作者的支 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/486002628",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/reactjs/comments/11k19tf/what_would_you_guys_say_are_some_of_the_best/",
+      "title": "What would you guys say are some of the best practices for React ...",
+      "content": "Try to create simple layouts and components. it will help you to refactor and maintain your project in the future a much easier task.",
+      "publishedDate": "2023-03-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/reactjs/comments/11k19tf/what_would_you_guys_say_are_some_of_the_best/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2023-03-06 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/313924308",
+      "title": "为什么很多大厂优先考虑使用 React 而不采用 Vue？ - 知乎",
+      "content": "通过查询的结果看，在北京，React 岗位的薪资是 Vue 岗位薪资的2倍，大家可以通过自己搜索来查询其他的城市情况。 基本的情况是差不多的，这和 React 人才市场缺乏有很大的关系。 没有一分钱的工 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/313924308",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.uxpin.com/studio/blog/react-best-practices/",
+      "title": "React Best Practices – A 10-Point Guide - UXPin",
+      "content": "5 Sept 2024 ... In this guide, we'll delve into ten essential React best practices to help you create efficient, maintainable, and error-free code.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/react-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/27852694",
+      "title": "如何评价 React Native？ - 知乎",
+      "content": "图2 - facebook/react-native · GitHub React Native项目成员Tom Occhino发表的React Native: Bringing modern web techniques to mobile（ 墙外地址 ）详细描述了React Native的设计理念。Occhino认为尽 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/27852694",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.freecodecamp.org/news/best-practices-for-react/",
+      "title": "React Best Practices – Tips for Writing Better React Code",
+      "content": "✓ Follow common naming conventions · Use PascalCase in components, interfaces, or type aliases · Use camelCase for JavaScript data types like ...",
+      "publishedDate": "2022-02-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.freecodecamp.org",
+        "/news/best-practices-for-react/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2022-02-03 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/621508865?write",
+      "title": "react脚手架的对比选择? - 知乎",
+      "content": "Sep 11, 2023 · react生态中有着众多的react脚手架，如服务端渲染比较有名的next.js,remix。静态渲染的Gatsby。客户端渲…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/621508865",
+        "",
+        "write",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/front-end-weekly/top-react-best-practices-in-2025-a06cb92def81",
+      "title": "Top React Best Practices In 2026 - Medium",
+      "content": "Read this article to learn about the top React best practices for folder structure, components, and code to develop a high-performing and scalable app.",
+      "publishedDate": "2025-01-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/front-end-weekly/top-react-best-practices-in-2025-a06cb92def81",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-01-07 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/topic/20013159",
+      "title": "React - 知乎",
+      "content": "React.js（React）是 Facebook 推出的一个用来构建用户界面的 JavaScript 库。 Facebook开源了React，这是该公司用于构建反应式图形界面的JavaScript库，已经应用于构建Instagram网站及 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/topic/20013159",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.infoq.com/news/2026/02/vercel-react-best-practices/",
+      "title": "Vercel Releases React Best Practices Skill with 40+ Performance ...",
+      "content": "Vercel has launched \"react-best-practices,\" an open-source repository featuring 40+ performance optimization rules for React and Next.js ...",
+      "publishedDate": "2026-02-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.infoq.com",
+        "/news/2026/02/vercel-react-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2026-02-27 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/307298908",
+      "title": "开发跨平台 App 推荐 React Native 还是 Flutter？ - 知乎",
+      "content": "不论是 React Native 还是 Flutter 都可以用于开发跨平台应用，选哪个看你自身需求，但首先得了解清楚两者都是什么。 React Native 能够跨平台是因为它允许你使用 React/JavaScript/JSX 的写法写原生 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/307298908",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.telerik.com/blogs/react-design-patterns-best-practices",
+      "title": "React Design Patterns and Best Practices for 2025 - Telerik.com",
+      "content": "In this article, we'll explore React design patterns and best practices for 2025. We'll examine how modern component patterns, state management approaches, ...",
+      "publishedDate": "2025-06-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.telerik.com",
+        "/blogs/react-design-patterns-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-06-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/501745074",
+      "title": "为什么尤雨溪说react的性能不如vue？ - 知乎",
+      "content": "先讲结论，React Forget救不了React，React再不转向以subscription（订阅式响应）为主的reactivity响应，还固守comparison（比较式响应），迟早会被Solidjs、Svelte甚至是Vue干掉。 React之殇 React …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/501745074",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://technostacks.com/blog/react-best-practices/",
+      "title": "33 React JS Best Practices For 2026 - Technostacks",
+      "content": "List of React Js Best Practices to Follow in the Year 2026 · 1. Create a new base react application structure · 2. CSS in JS · 3. Children Props.",
+      "publishedDate": "2025-01-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "technostacks.com",
+        "/blog/react-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-01-08 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/615554058",
+      "title": "为什么要学习Vue.js，Vue和js是什么？ - 知乎",
+      "content": "Vue.js就是Vue，Vue.js（也称为 Vue）是一种用于构建用户界面的流行 JavaScript 框架。 其核心库仅专注于视图层，因此可以轻松与其他库或现有项目集成。 一、为什么要学习Vue 1.前端必备技能 2.岗位 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/615554058",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@davisaac8/design-patterns-and-best-practices-with-the-composition-api-in-vue-3-77ba95cb4d63",
+      "title": "Design Patterns and best practices with the Composition API in Vue 3",
+      "content": "Vue 3 and Composition API. Vue.js has long been one of the most popular JavaScript frameworks for UI development. Since its initial release in ...",
+      "publishedDate": "2024-12-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@davisaac8/design-patterns-and-best-practices-with-the-composition-api-in-vue-3-77ba95cb4d63",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2024-12-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/518610240",
+      "title": "为什么有人说 Vue 不适合构建大型项目？ - 知乎",
+      "content": "主要是 vue 官方的 @vue/composition-api ， antfu 写的 unplugin-vue2-script-setup，还有 Johnson 给 volar 也做了对应的 vue 2 适配工作。 总结一下，我目前所关心的两个小领域，ts 静态类型检查和逻辑 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/518610240",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vuejs.org/guide/extras/composition-api-faq",
+      "title": "Composition API FAQ - Vue.js",
+      "content": "Composition API is a set of APIs that allows us to author Vue components using imported functions instead of declaring options.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vuejs.org",
+        "/guide/extras/composition-api-faq",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/zm/art/384800901",
+      "title": "精选9个实战Vue开发项目，新手进阶必看",
+      "content": "地址: lanqiao.cn/courses/1411 study: 720 Web, Vue.js项目 这个项目中，可以学习到用Vue.js和Element UI开发管理后台。 详细介绍了如何使用 vue-cli 脚手架工具创建Vue 3项目，并介绍Element UI来完 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/zm/art/384800901",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/jacobandrewsky/understanding-the-vue-3-composition-api-fa2",
+      "title": "Understanding the Vue 3 Composition API - DEV Community",
+      "content": "The Composition API is a feature introduced in Vue 3 that enables developers to organize code by logical concerns rather than by component options.",
+      "publishedDate": "2025-01-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/jacobandrewsky/understanding-the-vue-3-composition-api-fa2",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-01-19 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/583463171",
+      "title": "前端 vue 开发用 vue 框架有哪些好处有哪些？ - 知乎",
+      "content": "前端框架采用vue的好处有哪些？ 1、Vue是组件化开发，减少代码的书写，使代码易于理解。 2、最突出的优势在于可以对数据进行双向绑定。 3、相比较传统的用超链接进行页面的切换与跳转，Vue使用 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/583463171",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.uxpin.com/studio/blog/advanced-prototyping-techniques-with-vue-3-composition-api/",
+      "title": "Advanced Prototyping Techniques with Vue 3 Composition API",
+      "content": "Vue 3's Composition API offers tools that make managing reactive state straightforward and efficient. It automatically updates your UI when data ...",
+      "publishedDate": "2025-07-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.uxpin.com",
+        "/studio/blog/advanced-prototyping-techniques-with-vue-3-composition-api/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-07-16 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/642141649",
+      "title": "家人们，我应该学react还是vue？ - 知乎",
+      "content": "都学，新版本 vue 和 react 思想上只有两点差异： react 认为数据一经修改就是新的数据（不变性）,Vue 认为只需要在固定的对象上修改即可 react 最小渲染单位是 JSXElement，Vue 是组件 除此之外，直 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/642141649",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://yeasirarafat.com/posts/vue-composition-api-advanced-patterns",
+      "title": "Vue 3 Composition API: Advanced Patterns for Enterprise Applications",
+      "content": "Vue 3 Composition API: Advanced Patterns for Enterprise Applications · 1. Crafting Production-Grade Composables · 2. Advanced State Management ...",
+      "publishedDate": "2025-11-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "yeasirarafat.com",
+        "/posts/vue-composition-api-advanced-patterns",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-11-19 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/376994298",
+      "title": "10本前端框架 VUE 学习书籍推荐",
+      "content": "本书从源码层面分析了Vue.js。本书适合前端开发人员阅读。 作者： 刘博文，从事Web前端工作5年，推动Vue.js成为部门内广泛使用的核心技术栈，独立研发相关开发工具与技术解决方案并使之成功落地。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/376994298",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://vuejs.org/guide/reusability/composables.html",
+      "title": "Composables - Vue.js",
+      "content": "In fact, this is why we decided to call the collection of APIs that make this pattern possible Composition API. For example, we can extract the logic of ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "vuejs.org",
+        "/guide/reusability/composables.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/408457693",
+      "title": "只会html，css，js可以直接学vue吗，js也还可以，学会vue ...",
+      "content": "建议先不要急着去学习Vue的单页面开发（使用.vue文件）。 可以先使用<script>引入的方式，在html文件里使用vue，从而去学习一些数据绑定，条件渲染，列表渲染等特性。 如果学习能力强一点可以直 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/408457693",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://lirantal.com/blog/vuejs-patterns-using-vuejs-3-composition-api-for-reactive-parent-to-child-communication",
+      "title": "Vue.js Patterns: Using Vue.js 3 Composition API for Reactive Parent ...",
+      "content": "13 Sept 2023 ... Vue.js Patterns: Using Vue.js 3 Composition API for Reactive Parent to Child Communication · A prop is designed to be immutable. The child ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "lirantal.com",
+        "/blog/vuejs-patterns-using-vuejs-3-composition-api-for-reactive-parent-to-child-communication",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/1933969813643989014",
+      "title": "为什么 Vue 3 设计了那么多重复功能的 API？",
+      "content": "Semantic versioning 意味着除非出 Vue 4，不然不能删任何旧 API。 要是出 Vue 4，肯定会出来一批骂娘的，说又更新，学不动了，旧 API 好好的非要给他们增加工作量；要是 minor 里面删，你看看那些 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/1933969813643989014",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/tianyaschool/vue-3-composition-api-and-hooks-pattern-51ln",
+      "title": "Vue 3 Composition API and Hooks Pattern - DEV Community",
+      "content": "Vue 3 Composition API and Hooks Pattern ... The Composition API in Vue 3 introduces the concept of Hook functions, offering a more modular and ...",
+      "publishedDate": "2025-07-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/tianyaschool/vue-3-composition-api-and-hooks-pattern-51ln",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-07-29 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/455534245",
+      "title": "请问大家当初在新手期都是怎么学习vue的，为什么 ...",
+      "content": "请问大家当初在新手期都是怎么学习vue的，为什么很多人都说vue简单，我到底差在哪？ 我现在要崩溃了，看视频学到webpack那里的时候各种报错，还需要自己添加很多的loader功能，整个人都麻了， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/455534245",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/vuejs/comments/18ysrst/do_you_think_code_organization_with_composition/",
+      "title": "Do you think code organization with Composition API is more messy ...",
+      "content": "Options enforces certain patterns, which is both good and bad DEPENDING ON WHAT YOU WANT. ... trying to understand Vue 3 reactivity in the ...",
+      "publishedDate": "2024-01-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/vuejs/comments/18ysrst/do_you_think_code_organization_with_composition/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-01-05 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/481180901",
+      "title": "vscode的vue代码格式化插件哪个好？ - 知乎",
+      "content": "volar (Vue Language Features) 说起vue的插件就不得不提及 vetur, vetur 是对Vue2支持很友好的插件，用于为.vue 单文件组件提供代码高亮以及语法支持。 但是它对于ts的支持，并不友好，而且Vue3 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/481180901",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.vuemastery.com/courses/vue-3-essentials/why-the-composition-api/",
+      "title": "Vue 3 Composition API",
+      "content": "As your components get larger readability gets difficult. The current code reuse patterns all come with drawbacks. Vue 2 has limited TypeScript ...",
+      "publishedDate": "2019-10-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.vuemastery.com",
+        "/courses/vue-3-essentials/why-the-composition-api/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2019-10-08 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/pin/1974981100280492200",
+      "title": "如何使用CC快速优化前端设计？ | 最简单的方法：使用 ...",
+      "content": "如何使用CC快速优化前端设计？ | 最简单的方法：使用官方本周提供的前端设计插件【frontend-design】。 1. frontend-design 是什么？ 是个 Agent Skill，能够生成独特的、生产级前端界面，避免通用的 AI …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/pin/1974981100280492200",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.freecodecamp.org/news/the-front-end-performance-optimization-handbook/",
+      "title": "The Front-End Performance Optimization Handbook - freeCodeCamp",
+      "content": "In it, I'll lay out a bunch of ways you can optimize your website's performance, and share insights to help you chose which of these techniques to use.",
+      "publishedDate": "2025-05-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.freecodecamp.org",
+        "/news/the-front-end-performance-optimization-handbook/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-05-07 00:00:00"
+    },
+    {
+      "title": "javascript - Front-end performance optimization - 大前端技术栈 - Segment...",
+      "url": "https://segmentfault.com/a/1190000039930076/en",
+      "content": "2021年4月29日 - Performance optimization is a double-edged sword, with both good and bad sides. The good side is that it can improve the performance of the ...",
+      "engine": "360search",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "segmentfault.com",
+        "/a/1190000039930076/en",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "360search"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://academy.hsoub.com/programming/general/%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9-frontend-web-development/",
+      "title": "تطوير الواجهة الأمامية لمواقع الويب ...",
+      "content": "Sep 17, 2023 · تطوير الواجهة الأمامية لمواقع الويب Frontend Web Development واجهة أمامية frontend تطوير الويب تعلم البرمجة بواسطة Ola Saleh 17 سبتمبر 2023 مشاركة متابعون 1",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/programming/general/%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9-frontend-web-development/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://roadmap.sh/frontend-performance-best-practices",
+      "title": "Frontend Performance Best Practices - Developer Roadmaps",
+      "content": "Frontend Performance · High Priority · Keep your page weight < 1500 KB (ideally < 500 kb) · Keep your page load time < 3 seconds · GZIP / Brotli compression is ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "roadmap.sh",
+        "/frontend-performance-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "title": "Frontend Performance Testing and Optimization - 极简博客",
+      "url": "https://www.jjblogs.com/post/1211571",
+      "content": "2023年10月2日 - frontend performance testing and optimization have become crucial for delivering an excellent user experience. This blog post will explore t...",
+      "engine": "360search",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.jjblogs.com",
+        "/post/1211571",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "360search"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/23725-%D9%83%D9%8A%D9%81-%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84-frontend-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D8%9F/",
+      "title": "كيف أتعلم ال frontend من الصفر - أكاديمية حسوب",
+      "content": "Mar 26, 2023 · هناك العديد من المواقع والمصادر التي تقدم دورات تعليمية مجانية لتعلم الـ Frontend بمهارة وإحترافية، ومن أهم هذه المواقع: اليوتيوب : يوجد في اليوتيوب العديد من القنوات العربية التي تشرح مسار الـ Frontend بالكامل مثل قناة \"Elzero ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/23725-%D9%83%D9%8A%D9%81-%D8%A3%D8%AA%D8%B9%D9%84%D9%85-%D8%A7%D9%84-frontend-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D8%9F/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.greatfrontend.com/blog/front-end-performance-techniques",
+      "title": "Front End Performance Techniques | Blog - GreatFrontEnd",
+      "content": "Front End Performance Techniques ; List virtualization · Reduce memory usage · Install a virtualization library like react-virtualized . ; Bundle/ ...",
+      "publishedDate": "2024-03-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.greatfrontend.com",
+        "/blog/front-end-performance-techniques",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2024-03-26 00:00:00"
+    },
+    {
+      "title": "前端性能优化:从代码到部署的全面策略-阿里云开发者社区",
+      "url": "https://developer.aliyun.com/article/1639741",
+      "content": "2024年11月21日 - 在用户体验至上的今天,前端性能优化(Frontend Performance Optimization, FPO)已成为Web开发不可忽视的一环。无论是加载速度、响应时间还是资源利用率...",
+      "engine": "360search",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "developer.aliyun.com",
+        "/article/1639741",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "360search"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/494648754",
+      "title": "python中的frontend模块该怎样去安装？ - 知乎",
+      "content": "python中的frontend模块该怎样去安装？ 一直报这个错，ModuleNotFoundError: No module named 'frontend'，用了网上很多方法都不行（pip inst… 显示全部 关注者 5 被浏览",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/494648754",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://bytebytego.com/guides/how-to-load-your-websites-at-lightning-speed/",
+      "title": "Frontend Performance Optimization - ByteByteGo",
+      "content": "Check out these 8 tips to boost frontend performance: Compression Compress files and minimize data size before transmission to reduce network load.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "bytebytego.com",
+        "/guides/how-to-load-your-websites-at-lightning-speed/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "title": "Performance optimization of agricultural products website front-end based ...",
+      "url": "https://iopscience.iop.org/article/10.1088/1742-6596/1453/1/012045",
+      "content": "we analyze the website front-end performance optimization in CSS optimization, page rendering, HTTP request reduction, Ajax caching and web caching, and offer t...",
+      "engine": "360search",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "iopscience.iop.org",
+        "/article/10.1088/1742-6596/1453/1/012045",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "360search"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/27201-%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-backend-%D9%88-frontend/",
+      "title": "الفرق بين backend و frontend - تطوير الواجهات ...",
+      "content": "Feb 3, 2024 · ما هو الفرق بين Frontend & Backend؟ السلام عليكم هل كورس تطوير واجهات المستخدم هو خاص فقط ب Frontend صحيح؟ و frontend هي فقط المنظر الأمامي فقط صحيح؟",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/27201-%D8%A7%D9%84%D9%81%D8%B1%D9%82-%D8%A8%D9%8A%D9%86-backend-%D9%88-frontend/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://strapi.io/blog/front-end-performance-optimization-tips",
+      "title": "22 Front-End Performance Optimization Tips - Strapi",
+      "content": "Front-end performance optimization is the practice of improving the speed and efficiency of a website's user interface by optimizing ...",
+      "publishedDate": "2025-05-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "strapi.io",
+        "/blog/front-end-performance-optimization-tips",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-05-29 00:00:00"
+    },
+    {
+      "title": "前端性能优化需要掌握哪些底层原理?如何系统学习? - HTML前端知识网",
+      "url": "https://www.html4.cn/82.html",
+      "content": "在当今互联网高速发展的时代,用户对网页加载速度和交互流畅度的要求日益提升,前端性能优化(Front-End Performance Optimization, FEPO)已成...",
+      "engine": "360search",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.html4.cn",
+        "/82.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "360search"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.zhihu.com/question/402257257",
+      "title": "LemuHyperv Headless Frontend这个程序是啥，占了我40%的CPU ...",
+      "content": "LemuHyperv Headless Frontend这个程序是啥，占了我40%的CPU？",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/402257257",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@ndmangrule/frontend-performance-optimization-a-guide-for-senior-frontend-developers-part-ii-aeef3f1d9224",
+      "title": "Frontend Performance Optimization: A Guide for Senior ... - Medium",
+      "content": "In this second part, we'll dive deeper into real-time performance monitoring, service worker caching, backend optimizations, and performance governance.",
+      "publishedDate": "2025-02-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@ndmangrule/frontend-performance-optimization-a-guide-for-senior-frontend-developers-part-ii-aeef3f1d9224",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-02-26 00:00:00"
+    },
+    {
+      "url": "https://academy.hsoub.com/questions/5412-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D9%83%D9%84%D9%85%D8%A9-front-end-%D9%81%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D9%8A%D8%A8%D8%9F/",
+      "title": "ماذا تعني كلمة Front-end في تطوير الويب؟",
+      "content": "Feb 5, 2016 · تعني كلمة Front-end أو الواجهة الأماميّة في مجال تطوير الويب مجموع العمليات التي تتم في جهة المُتصفح، إذ تتم العمليات في تطبيقات الويب على مرحلتين، مرحلة الخادوم التي تقوم بالتعامل مع قواعد البيانات بلغات برمجة مثل ...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/questions/5412-%D9%85%D8%A7%D8%B0%D8%A7-%D8%AA%D8%B9%D9%86%D9%8A-%D9%83%D9%84%D9%85%D8%A9-front-end-%D9%81%D9%8A-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%88%D9%8A%D8%A8%D8%9F/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://crystallize.com/blog/frontend-performance-checklist",
+      "title": "Frontend Performance Checklist For 2025 - Crystallize.com",
+      "content": "Our Frontend Performance Checklist is a comprehensive, platform-agnostic guide that enumerates key front-end best practices and optimizations for maximizing ...",
+      "publishedDate": "2025-08-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "crystallize.com",
+        "/blog/frontend-performance-checklist",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-08-26 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/590708259",
+      "title": "如何解决 Could not get lock /var/lib/dpkg/lock 问题？ - 知乎",
+      "content": "删除 lock-frontend 文件可能会再次导致“Could not get lock /var/lib/dpkg/lock”错误，因此，您将不得不继续删除相关锁定文件。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/590708259",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://oneuptime.com/blog/post/2026-01-24-frontend-performance-optimization/view",
+      "title": "How to Handle Frontend Performance Optimization - OneUptime",
+      "content": "Frontend performance directly impacts user experience, conversion rates, and SEO rankings. Slow websites frustrate users and cost businesses ...",
+      "publishedDate": "2026-01-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "oneuptime.com",
+        "/blog/post/2026-01-24-frontend-performance-optimization/view",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2026-01-24 00:00:00"
+    },
+    {
+      "url": "https://academy.hsoub.com/learn/front-end-web-development/",
+      "title": "دورة تطوير واجهات المستخدم - أكاديمية ...",
+      "content": "ابدأ رحلتك في تعلم تطوير واجهات المستخدم Front end من الصفر وحتى الاحتراف، وابدأ عملك الحر بتطوير واجهات المواقع والمتاجر الإلكترونية فور انتهائك من الدورة",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "academy.hsoub.com",
+        "/learn/front-end-web-development/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dzone.com/articles/frontend-performance-optimization",
+      "title": "Optimizing Front-End Performance - DZone",
+      "content": "Learn how lazy loading, image optimization, and code minification improve front-end performance, boosting load times and user experience.",
+      "publishedDate": "2025-02-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dzone.com",
+        "/articles/frontend-performance-optimization",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-02-05 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/654185926",
+      "title": "一个dockerfile如何同时部署前后端应用？ - 知乎",
+      "content": "Dockerを使用してフロントエンドとバックエンドのアプリケーションを同時にデプロイする方法について解説します。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/654185926",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.keitaro.com/insights/2024/07/23/optimizing-performance-with-front-end-optimization-techniques/",
+      "title": "Optimizing Performance with Front-End Optimization Techniques",
+      "content": "Optimizing Performance with Front-End Optimization Techniques · 1. Minimize HTTP Requests · 2. Optimize Images · 3. Minify CSS, JavaScript, and ...",
+      "publishedDate": "2024-07-23T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.keitaro.com",
+        "/insights/2024/07/23/optimizing-performance-with-front-end-optimization-techniques/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-07-23 00:00:00"
+    }
+  ],
+  "total_articles": 65,
+  "saved_at": "2026-03-18T21:36:12.289287"
+}

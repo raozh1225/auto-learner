@@ -1,0 +1,1648 @@
+{
+  "topic": "B2B SaaS 需求分析",
+  "topic_id": "req-analysis-02",
+  "is_full": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/586430043",
+      "title": "B2B模式、B2C模式、C2C模式分别是什么含义? - 知乎",
+      "content": "1、B2B (也有写成 BTB，是Business-to-Business的缩写)是指企业与企业之间通过专用网络或Internet，进行数据信息的交换、传递，开展交易活动的商业模式。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/586430043",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://prismatic.io/guides/integration-requirements-guide/",
+      "title": "The Integration Requirements Guide for B2B SaaS - Prismatic",
+      "content": "That's why gathering well-defined requirements to build integrations can speed time-to-market for your product's integrations, reduce development, deployment, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "prismatic.io",
+        "/guides/integration-requirements-guide/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/291008383",
+      "title": "B2B什么意思？ - 知乎",
+      "content": "Aug 19, 2018 · B2B电子商务 Forrester在2018年底表示，B2B 电子商务市场突破了1.134万亿美元，高于2017年发布的预测中所预测的2018年的9,540亿美元。 约占美国B2B全年总销售额9万亿美元的12％ …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/291008383",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.forumvc.com/thought-pieces/how-to-validate-your-b2b-saas-idea-for-vc-investment-a-comprehensive-guide-for-founders",
+      "title": "B2B SaaS Startup Validation and Launch: A Guide For Founders",
+      "content": "This guide will walk you through the six key steps of validating your B2B SaaS idea: start with a problem worth solving, define revenue streams, understand ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.forumvc.com",
+        "/thought-pieces/how-to-validate-your-b2b-saas-idea-for-vc-investment-a-comprehensive-guide-for-founders",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/631429035",
+      "title": "B2B,B2C,B2B2C,O2O,C2B都是什么意思？有什么区别？",
+      "content": "B2B、B2C、B2B2C、O2O、C2B都是电子商务领域中的不同商业模式，以下是它们的意思和区别： 1.B2B（Business-to-Business） B2B是企业和企业之间的电子商务模式，主要是通过企业之间的交易 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/631429035",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://nmgtechnologies.com/blog/requirement-gathering-solve-biggest-problems-consulting",
+      "title": "Requirements Gathering: A Complete Step-by-Step Guide (2022)",
+      "content": "Requirement Gathering or commonly known as the Discovery Phase is basically a process in which we understand and identify a business's project technical ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "nmgtechnologies.com",
+        "/blog/requirement-gathering-solve-biggest-problems-consulting",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/1058964144706550299.html",
+      "title": "b2b， btb， btc分别是什么意思？_百度知道",
+      "content": "Jun 20, 2024 · 大家经常听说B2B、B2C、C2C等，那么到底B2B、B2C、C2C市场是什么意思啊?可能很多朋友并不是很了解，下面我们就分别介绍一下。 1、B2B (也有写成 BTB，是Business-to-Business …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/1058964144706550299.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.salesfocusinc.com/b2b-saas-sales-process/",
+      "title": "A Complete Guide to B2B SaaS Sales Process",
+      "content": "Negotiation may occur as prospects seek to align the proposed solution with their budget, requirements, and expectations. Effective negotiation ...",
+      "publishedDate": "2025-03-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.salesfocusinc.com",
+        "/b2b-saas-sales-process/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-03-19 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/627847077",
+      "title": "B2B的好处在哪？B2B是什么意思？ - 知乎",
+      "content": "Oct 25, 2023 · B2B（Business To Business）是一个市场领域的一种，是企业对企业之间的营销关系。电子商务是现代B2B marketing的一种具体主要的表现形式。它将企业内部网，通过B2B网站与客户 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/627847077",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://twjoin.com/en/article/b2b-saas",
+      "title": "B2B SaaS Development:A Comprehensive Guide to Crafting ...",
+      "content": "Successful SaaS development is not a one-off project, but rather an ongoing process of product management and growth. 4.1. Requirements ...",
+      "publishedDate": "2025-11-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "twjoin.com",
+        "/en/article/b2b-saas",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-11-14 00:00:00"
+    },
+    {
+      "url": "https://zhidao.baidu.com/question/147617492.html",
+      "title": "B2B和B2C分别是什么意思? - 百度知道",
+      "content": "B2B和B2C分别是什么意思?大家经常听说B2B、B2C、C2C等，那么到底B2B、B2C、C2C市场是什么意思啊?可能很多朋友并不是很了解，下面我们就分别介绍一下。1、B2B (也有写成 BTB，是Business …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "zhidao.baidu.com",
+        "/question/147617492.html",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.descope.com/blog/post/b2b-saas-enterprise-readiness",
+      "title": "The B2B SaaS Guide to Enterprise Readiness - Descope",
+      "content": "... enterprise readiness guide covering developer & user experience, security, and architecture requirements ... meeting enterprise demands.",
+      "publishedDate": "2025-04-11T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.descope.com",
+        "/blog/post/b2b-saas-enterprise-readiness",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-04-11 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/317111535",
+      "title": "何为B2B？ - 知乎",
+      "content": "B2B是Business-to-Business的缩写，是指企业与企业之间通过专用网络或Internet，进行数据信息的交换、传递，开展交易活动的 商业模式。例如阿里巴巴、网商之窗...就是以批发、采购、代理、加盟等， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/317111535",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://churnassassin.com/blog/mastering-saas-project-management-roles-and-responsibilities-of-a-successful-project-manager",
+      "title": "B2B SaaS Project Manager: Key Roles and Responsibilities for ...",
+      "content": "Mastering SaaS project management involves efficient communication, agile methodologies, and measuring success through key metrics.",
+      "publishedDate": "2024-06-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "churnassassin.com",
+        "/blog/mastering-saas-project-management-roles-and-responsibilities-of-a-successful-project-manager",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-06-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/631808606",
+      "title": "国内的哪些 b2b 平台口碑很好？ - 知乎",
+      "content": "二、进口跨境电商 1)B2B类： 行云集团、海弘集团、集采、海带、笨土豆； 2）B2C类： 天猫国际、京东国际、洋葱集团、宝贝格子、55海淘、亚马逊海外购、海拍客、KK集团、你好世界、淘淘羊、熊 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/631808606",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ai-bees.io/post/b2b-saas-lead-generation",
+      "title": "Top 10 B2B SaaS Lead Generation Strategies - AI bees",
+      "content": "The Top 10 SaaS B2B Lead Generation Strategies · Webinars · Free Trial · Case Studies · Referral Programs · Content Marketing · Targeted Landing Pages.",
+      "publishedDate": "2025-12-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ai-bees.io",
+        "/post/b2b-saas-lead-generation",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-12-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/319103149",
+      "title": "目前国内的B2B平台有哪些？ - 知乎",
+      "content": "Apr 7, 2019 · 国内B2B平台有很多，但今时不同往日，已经不是随便入驻就可以赚钱的风口了，所以在选择的时候一定要慎重，前期工作准备好了，才能方便后期的转化，当然也要根据你的行业与产品特性 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/319103149",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://onramp.us/blog/saas-customer-onboarding",
+      "title": "Everything You Need to Know About B2B SaaS Onboarding Software",
+      "content": "Gathering Customer Requirements: Collect detailed information about customer goals and use cases. Providing Documentation: Share technical ...",
+      "publishedDate": "2024-05-02T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "onramp.us",
+        "/blog/saas-customer-onboarding",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-05-02 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/352858418",
+      "title": "一张图看懂O2O、C2C、B2B、B2C的区别",
+      "content": "Feb 25, 2021 · 也有企业会建立自己的B2B网站进行分销，例如海尔。 企业间采购的特点是订单量一般较大。 2.企业卖家—个人买家（Business to Consumer ，B2C）。 例如亚马逊、天猫，就是企业店铺 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/352858418",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.diva-portal.org/smash/get/diva2:2001495/FULLTEXT01.pdf",
+      "title": "Product Expectations Alignment in Customization of B2B SaaS",
+      "content": "26 Sept 2025 ... , requirements gathering ... translation of business needs into feasible technical requirements and often slow down the customization process.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.diva-portal.org",
+        "/smash/get/diva2:2001495/FULLTEXT01.pdf",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/24837502",
+      "title": "Company，Corporation，Incorporation，Enterprise，Firm ... - 知乎",
+      "content": "Company，Corporation，Incorporation，Enterprise，Firm 对应中文及其在中美法律层面的区别如下： 对应中文 Company：公司、企业。一般来说，company是一个广义的词汇，可以指代各种规模和类 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/24837502",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.hustlebadger.com/what-do-product-teams-do/prd-template-examples/",
+      "title": "12x PRD Examples & Real PRD Templates - Hustle Badger",
+      "content": "It's a great example for when you're working on a business critical project where delivery has to be successful, as it helps pull together commercial and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.hustlebadger.com",
+        "/what-do-product-teams-do/prd-template-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/600313078",
+      "title": "图中三种版本的Win11有什么区别呢？ - 知乎",
+      "content": "Win 11企业版（Windows 11 Enterprise）：供中大型企业使用，在专业版基础上增加了 DirectAccess，AppLocker 等高级企业功能； Win 11教育版（Windows 11 Education）：供学校使用 ( …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/600313078",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.notion.com/templates/category/product-requirements-doc",
+      "title": "PRD: Product Requirements Doc templates - Notion",
+      "content": "Craft the foundation of your product's success with Notion's PRD templates. Seamlessly blend Requirements Template, Product Specs, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.notion.com",
+        "/templates/category/product-requirements-doc",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/266137662",
+      "title": "历史上有多少艘名叫进取号（Enterprise）的军舰？ - 知乎",
+      "content": "注：“Enterprise”被重新命名的1775年，那会儿“United States”作为名词尚不为人知，“United States”更没有建立，按理说“Enterprise”前面是不能加“USS/United States Ship”这一前缀的。",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/266137662",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.atlassian.com/software/confluence/templates/product-requirements",
+      "title": "Product requirements template | Confluence - Atlassian",
+      "content": "Software & IT. Recommended. Page Template. KEY FEATURES. Project Management ... Enterprise services · See all resources. Copyright © 2026 Atlassian. Privacy ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.atlassian.com",
+        "/software/confluence/templates/product-requirements",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/319578615",
+      "title": "UCL的creative & collaborative enterprise（CCE）是什么样的？",
+      "content": "想要在文化创意领域创业的同学，一定要关注UCL的Creative and Collaborative Enterprise (CCE) 专业！这个“王炸”专业专为想要在艺术和文化产业中创业的学生量身打造。这里有几个超吸引人的特点： …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/319578615",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://productschool.com/blog/product-strategy/product-template-requirements-document-prd",
+      "title": "The Only PRD Template You Need (with Example) - Product School",
+      "content": "It also serves as a guide for business and technical teams to help develop, launch, and market the product. Many organizations that follow a ...",
+      "publishedDate": "2025-11-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "productschool.com",
+        "/blog/product-strategy/product-template-requirements-document-prd",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-11-25 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/647335397?write",
+      "title": "Windows 10 IoT LTSC21 和 Enterprise LTSC21 这两个有什么区别？",
+      "content": "Mar 6, 2024 · Windows 10 IoT LTSC21 和 Enterprise LTSC21 这两个有什么区别？ 注意：对比的不是专业版和LTSC版本，而是IoT版本和非IoT版本的LTSC 显示全部 关注者 4",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/647335397",
+        "",
+        "write",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.inflectra.com/Ideas/Topic/PRD-Template.aspx",
+      "title": "Free PRD Template & Example for 2026 Software - Inflectra",
+      "content": "PRD: Product Requirements Document. BRD: Business Requirements Document · Tactical document that covers specific features, behavior, acceptance ...",
+      "publishedDate": "2025-10-05T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.inflectra.com",
+        "/Ideas/Topic/PRD-Template.aspx",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-10-05 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/407371989?write",
+      "title": "Microsoft 365 APPs for enterprise 属于什么版本 永久还是有期限？",
+      "content": "",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/407371989",
+        "",
+        "write",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://chisellabs.com/blog/product-requirement-document-prd-templates/",
+      "title": "9 Best Product Requirement Document (PRD) Templates 2025",
+      "content": "Enterprise Software PRD Template. Introduction: Product Overview: High-level summary of the software, its purpose, and its key features.",
+      "publishedDate": "2024-07-30T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "chisellabs.com",
+        "/blog/product-requirement-document-prd-templates/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2024-07-30 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/452628302",
+      "title": "Microsoft 365 Apps for enterprise 是什么版本？ - 知乎",
+      "content": "我的office365重新安装后就变成Microsoft 365 Apps for enterprise 版本了，请问这是什么版本？我以前好…",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/452628302",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://chatprd.ai/templates",
+      "title": "Product Management Templates — Free Library - ChatPRD",
+      "content": "Ultimately, it helps improve user satisfaction and business results. View template · PRD (Product Requirement Document) Template template preview. PRD (Product ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "chatprd.ai",
+        "/templates",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/332901315?d=123",
+      "title": "office365各版本有何区别？ - 知乎",
+      "content": "Office 365的版本从使用人群上来分很简单，无非就是个人使用和商业使用，另外还有教育、非盈利机构等特殊版本； 如果从Office 365的商业功能上来区分，那版本就多了去了。 众所周知，Office 365包 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/332901315",
+        "",
+        "d=123",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/templates/prd-template/",
+      "title": "PRD Template | Product Requirements Document | FigJam - Figma",
+      "content": "See all solutions. Roles. Design · Engineering · Product managers. Organizations. Enterprise · Education · Government. Community. Events. Learn best practices ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/templates/prd-template/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/13108084329",
+      "title": "ESP32如何在ESP-IDF开发模式下链接到校园网或者企业网络（WPA2 …",
+      "content": "Feb 23, 2025 · ESP32如何在ESP-IDF开发模式下链接到校园网或者企业网络（WPA2 ENTERPRISE）？",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/13108084329",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://monday.com/blog/rnd/prd-template-product-requirement-document/",
+      "title": "Free PRD Template: Guide to Product Requirements Documents",
+      "content": "2 Sept 2025 ... A former global support and service delivery manager for enterprise software, he uses his subject-matter expertise to create authoritative ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "monday.com",
+        "/blog/rnd/prd-template-product-requirement-document/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/35958283",
+      "title": "大家知道什么是社会企业（social enterprise）吗？ - 知乎",
+      "content": "知乎，中文互联网高质量的问答社区和创作者聚集的原创内容平台，于 2011 年 1 月正式上线，以「让人们更好的分享知识、经验和见解，找到自己的解答」为品牌使命。知乎凭借认真、专业、友善的社区 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/35958283",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.altexsoft.com/blog/product-requirements-document/",
+      "title": "Product Requirements Document: PRD Templates and Examples",
+      "content": "Notion PRD templates. Notion is robust note taking software for creating complex documents both for personal and enterprise goals. One of its ...",
+      "publishedDate": "2024-11-14T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.altexsoft.com",
+        "/blog/product-requirements-document/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-11-14 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/404464278",
+      "title": "SaaS是什么，目前主流的国内SAAS平台提供商有哪些 ...",
+      "content": "谢邀。 SaaS是什么，目前主流的国内SAAS平台提供商有哪些？ SaaS这个概念近两年可谓说是十分火热，尤其是后疫情时代。 但还是有很多人对SaaS这个名词云里雾里，被碎片化的信息裹挟，并没有真 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/404464278",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://clerk.com/blog/how-to-design-multitenant-saas-architecture",
+      "title": "How to Design a Multi-Tenant SaaS Architecture - Clerk",
+      "content": "Multi-tenancy is the process of supporting multiple organizations or customers in a single application. It requires deliberate architectural ...",
+      "publishedDate": "2025-06-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "clerk.com",
+        "/blog/how-to-design-multitenant-saas-architecture",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-06-18 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/356478148",
+      "title": "什么是SaaS系统？ - 知乎",
+      "content": "谢邀。 什么是SaaS系统？疫情让全民开始了远程办公，可以这样说， 在远程办公期间，支撑你办公事务、防疫事务的联网软件，大部分都属于SaaS： 但还是有很多人对SaaS这个名词云里雾里，被碎片化 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/356478148",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/architecture/guide/saas-multitenant-solution-architecture/",
+      "title": "SaaS and Multitenant Solution Architecture - Azure - Microsoft Learn",
+      "content": "Although multitenancy is typically associated with SaaS solutions, it is also possible to use multitenant architectures in non-SaaS scenarios.",
+      "publishedDate": "2025-12-16T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/azure/architecture/guide/saas-multitenant-solution-architecture/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-12-16 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/604354500",
+      "title": "SAAS系统是什么？ - 知乎",
+      "content": "什么是SaaS？为什么到今天你还不懂什么是SaaS？ 我之前写过很多关于SaaS解读的文章，基本上已经把SaaS讲透了，但还是有很多伙伴不了解什么是SaaS，所以这篇专门来开一个专题，从SaaS的概 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/604354500",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://workos.com/blog/developers-guide-saas-multi-tenant-architecture",
+      "title": "The developer's guide to SaaS multi-tenant architecture - WorkOS",
+      "content": "Multi-tenancy is the default architecture for most modern B2B SaaS. It's what lets you run one product for thousands of organizations ...",
+      "publishedDate": "2025-12-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "workos.com",
+        "/blog/developers-guide-saas-multi-tenant-architecture",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2025-12-03 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/633324968",
+      "title": "saas模式到底是什么？ - 知乎",
+      "content": "Dec 4, 2023 · SaaS是为客户提供标准化产品的模式。 从需求上来说，客户有一些IT信息系统的需求，解决自己的问题，同时，客户对自己的这些需求，又没有特别明确的个性化需求，甚至有些客户自己知 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/633324968",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://frontegg.com/blog/saas-multitenancy",
+      "title": "SaaS Multitenancy: Components, Pros and Cons and 5 Best Practices",
+      "content": "Multi-tenant SaaS architecture is a model of software which serves multiple customers, or tenants. Each customer has a separate environment within the same ...",
+      "publishedDate": "2025-02-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "frontegg.com",
+        "/blog/saas-multitenancy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-02-25 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/35087138",
+      "title": "如何向小白解释什么是 SaaS？ - 知乎",
+      "content": "在SaaS之家看来，它包含了2层意义： ①软件包含着服务。 SaaS软件是用一套服务同时对大量用户提供服务，这意味着SaaS软件要能兼容不同用户的业务形态和管理需求，比如SaaS产品的很多功能模块 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/35087138",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@seetharamugn/complete-guide-to-multi-tenant-architecture-d69b24b518d6",
+      "title": "Complete Guide to Multi-Tenant Architecture | by Seetharamugn",
+      "content": "Multi-tenancy is a software architecture that allows a single application to serve multiple customers, known as tenants. Each tenant's data and ...",
+      "publishedDate": "2024-10-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@seetharamugn/complete-guide-to-multi-tenant-architecture-d69b24b518d6",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-10-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/638994169",
+      "title": "saas到底是什么？saas平台又有哪些？ - 知乎",
+      "content": "什么是SaaS？saas到底是什么？为什么到今天你还不懂什么是SaaS？ 我之前写过很多关于SaaS解读的文章，基本上已经把SaaS讲透了，但还是有很多伙伴不了解什么是SaaS，所以这篇专门来开一个专 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/638994169",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://brights.io/blog/multi-tenant-saas-architecture",
+      "title": "Multi-Tenant Architecture for SaaS Development - Brights",
+      "content": "Multi-tenant SaaS application development · Requirements elicitation and analysis · Architecture design · Development and customization · Quality ...",
+      "publishedDate": "2026-02-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "brights.io",
+        "/blog/multi-tenant-saas-architecture",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2026-02-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/264351955",
+      "title": "SaaS是什么意思？ - 知乎",
+      "content": "SaaS是一种模式，全称为Software as a Service（软件即服务）。以往软件交付都是会有具体的安装包、代码，但互联网时代，本地电脑不需要安装软件，也能享受到相应的服务，这就是SaaS模式。 既然 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/264351955",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://blog.logto.io/build-multi-tenant-saas-application",
+      "title": "Build a multi-tenant SaaS application: A complete guide from design ...",
+      "content": "In a multi-tenant architecture, users need roles with specific permissions to access their tenant resources. Permissions are detailed access ...",
+      "publishedDate": "2025-01-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "blog.logto.io",
+        "/build-multi-tenant-saas-application",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-01-22 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/274332587",
+      "title": "目前中国国内做得好的SaaS平台有哪些？ - 知乎",
+      "content": "随着国内SaaS市场的不断火热，现在很多软件系统基本都会使用SAAS模式。 特别是近几年，涌现了很多优秀的企业级SAAS产品，也算是群雄逐鹿了。 因此，企业在挑选SaaS平台的时候，最好是根据 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/274332587",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://aws.amazon.com/solutions/guidance/multi-tenant-architectures-on-aws/",
+      "title": "Guidance for Multi-Tenant Architectures on AWS",
+      "content": "In a multi-tenant architecture, multiple instances of an application operate in a shared environment to achieve cost and operational efficiency. An application ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "aws.amazon.com",
+        "/solutions/guidance/multi-tenant-architectures-on-aws/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/441246607",
+      "title": "如何通俗地理解「软件即服务（SaaS）」的概念，它的 ...",
+      "content": "3. SaaS = 图4中的 基础设施层， 平台软件层 和 应用软件层 所在的资源均由云厂商管理，用户拿来即用（浏览器打开即可）非常便利，大家对于SaaS非常熟悉了，这样的厂商国内一抓一大把，发展众 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/441246607",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/tak089/multi-tenant-architecture-a-complete-guide-basic-to-advanced-119o",
+      "title": "Multi-Tenant Architecture: A Complete Guide (Basic to Advanced)",
+      "content": "Multi-tenant architecture allows multiple tenants (users, teams, or organizations) to share the same application infrastructure while maintaining data ...",
+      "publishedDate": "2025-04-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/tak089/multi-tenant-architecture-a-complete-guide-basic-to-advanced-119o",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-04-06 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/topic/19557685/hot",
+      "title": "saas - 知乎",
+      "content": "SaaS是Software-as-a-Service（软件即服务）的简称，随着互联网技术的发展和应用软件的成熟， 在21世纪开始兴起的一种完全创新的软件应用模式。它与“on-demand software”，the application …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/topic/19557685/hot",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://relevant.software/blog/multi-tenant-architecture/",
+      "title": "Multi-Tenant Architecture - SaaS App Design Best Practices",
+      "content": "Step 1. Establishing tenant isolation prerequisites: We initiate the process by identifying the necessary isolation level between tenants, ...",
+      "publishedDate": "2025-07-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "relevant.software",
+        "/blog/multi-tenant-architecture/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2025-07-17 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:35:05.395778"
+}

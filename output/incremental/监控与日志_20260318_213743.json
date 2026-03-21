@@ -1,0 +1,1648 @@
+{
+  "topic": "监控与日志",
+  "topic_id": "monitoring-01",
+  "is_incremental": true,
+  "articles": [
+    {
+      "url": "https://www.filmweb.pl/film/Prometeusz-2012-523230",
+      "title": "Prometeusz (2012) - Filmweb",
+      "content": "Apr 11, 2012 · Prometeusz (2012) Prometheus - Grupa odkrywców organizuje wyprawę do odległych zakątków wszechświata. Wkrótce poszukiwania początków ludzkości zamienią się w walkę o...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.filmweb.pl",
+        "/film/Prometeusz-2012-523230",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@rubsan/prometheus-monitoring-complete-setup-best-practices-beginner-friendly-9f58dc54191b",
+      "title": "Prometheus Monitoring: Complete Setup & Best Practices (Beginner ...",
+      "content": "Start with basic metrics collection, gradually add exporters for your specific services, and refine your alerting rules based on real-world ...",
+      "publishedDate": "2025-11-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@rubsan/prometheus-monitoring-complete-setup-best-practices-beginner-friendly-9f58dc54191b",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-11-24 00:00:00"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/faqs-dia-de-prometheus-noviembre-2025.149175/",
+      "title": "FAQ's Día de Prometheus | Noviembre 2025 | DarkOrbit ES",
+      "content": "Nov 29, 2025 · Información general Para conmemorar la firma del \"Tratado del Día de Prometheus\" en este mismo día después de la Guerra de los Tres Días, la MMO, la...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/faqs-dia-de-prometheus-noviembre-2025.149175/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cloudraft.io/blog/prometheus-best-practices",
+      "title": "Prometheus Best Practices - AI & Cloud Native Solutions",
+      "content": "Prometheus Best Practices · Multidimensional Data Model · Node Exporter · Keep Label Cardinality Low · Use a Prefix for Metric Names · Set ...",
+      "publishedDate": "2024-10-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cloudraft.io",
+        "/blog/prometheus-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2024-10-21 00:00:00"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/misiones-laser-prometheus.143818/",
+      "title": "¿misiones laser Prometheus? - DarkOrbit ES",
+      "content": "May 13, 2020 · hola quise aser las misiones de los 10 laser Prometeus y no puedo aseptar las misiones ya no estan activas o que tengo que hacer...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/misiones-laser-prometheus.143818/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://prometheus.io/docs/practices/naming/",
+      "title": "Metric and label naming - Prometheus",
+      "content": "... best practices. Individual organizations may want to approach some of these ... It's critical, especially during monitoring/SRE incident practices to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "prometheus.io",
+        "/docs/practices/naming/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/lf5-o-prometheus.149135/",
+      "title": "LF5 o Prometheus | DarkOrbit ES",
+      "content": "Oct 30, 2025 · Hola, me pueden ayudar a decidir que laser es mejor si no soy full mega hiper elite como lo de hoy, que laser elegir ,tener 18 Prometheus a nivel 16 o...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/lf5-o-prometheus.149135/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://betterstack.com/community/guides/monitoring/prometheus-best-practices/",
+      "title": "Prometheus Best Practices: 8 Dos and Don'ts - Better Stack",
+      "content": "Prometheus Best Practices: 8 Dos and Don'ts · 1. Follow metric and label naming conventions · 2. Don't use high cardinality labels · 3. Track ...",
+      "publishedDate": "2025-01-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "betterstack.com",
+        "/community/guides/monitoring/prometheus-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-01-15 00:00:00"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/prometheus-o-lf4.142708/",
+      "title": "Sugerencia - prometheus o lf4 | DarkOrbit ES",
+      "content": "Dec 30, 2019 · Sugerencia prometheus o lf4 Tema en ' Archivo de temas restantes ' iniciado por ««BlacK†HaWK»»╟C R╢, 30 Diciembre 2019.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/prometheus-o-lf4.142708/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.dash0.com/guides/prometheus-monitoring",
+      "title": "Prometheus Monitoring: From Zero to Hero, The Right Way - Dash0",
+      "content": "As a core best practice, always use labels for values with a low and finite number of possibilities. There are four metric types you can use to ...",
+      "publishedDate": "2025-07-12T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.dash0.com",
+        "/guides/prometheus-monitoring",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2025-07-12 00:00:00"
+    },
+    {
+      "url": "https://www.filmweb.pl/film/Prometeusz-2012-523230/cast/actors",
+      "title": "Prometeusz (2012) pełna obsada - Filmweb",
+      "content": "Pełna obsada filmu Prometeusz (2012) Prometheus - Grupa odkrywców organizuje wyprawę do odległych zakątków wszechświata. Wkrótce poszukiwania początków ludzkości zamienią...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.filmweb.pl",
+        "/film/Prometeusz-2012-523230/cast/actors",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+      "title": "Getting started - Prometheus",
+      "content": "Configuring Prometheus to monitor itself · global · scrape_interval · # Attach these labels to any time series or alerts when communicating with · # external ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "prometheus.io",
+        "/docs/prometheus/latest/getting_started/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.filmweb.pl/film/Prometeusz-2012-523230/vod",
+      "title": "Prometeusz (2012) film online - Gdzie obejrzeć: Netflix | HBO | Prime ...",
+      "content": "Prometeusz (2012) Prometheus - Grupa odkrywców organizuje wyprawę do odległych zakątków wszechświata. Wkrótce poszukiwania początków ludzkości zamienią się w walkę o...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.filmweb.pl",
+        "/film/Prometeusz-2012-523230/vod",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.tigera.io/learn/guides/prometheus-monitoring/",
+      "title": "Prometheus Monitoring: The Complete Guide - Tigera.io",
+      "content": "Best Practices for Prometheus Monitoring · Choose the Best Exporter · Label Carefully · Set Actionable Alerts.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.tigera.io",
+        "/learn/guides/prometheus-monitoring/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/laser-prometheus.144249/",
+      "title": "Laser prometheus? - DarkOrbit ES",
+      "content": "Jun 27, 2020 · Cuanto de daño hace el laser prometheus y vale la pena mejorar los lf4 hyperpmasloid, magmadrill o los prometheus?",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/laser-prometheus.144249/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.cncf.io/blog/2025/07/22/prometheus-labels-understanding-and-best-practices/",
+      "title": "Prometheus Labels: Understanding and Best Practices | CNCF",
+      "content": "Since Prometheus integrates well with external monitoring tools like Middleware, you can use any monitoring tool of your choice to visualise ...",
+      "publishedDate": "2025-07-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.cncf.io",
+        "/blog/2025/07/22/prometheus-labels-understanding-and-best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-07-22 00:00:00"
+    },
+    {
+      "url": "https://board-es.darkorbit.com/threads/faqs-lf-5.149058/",
+      "title": "FAQ's LF-5 | DarkOrbit ES",
+      "content": "Aug 1, 2025 · LF-5 Daño base: 245 Causa hasta 245 puntos de daño por disparo. El láser LF-5 puede equiparse en nave, P.E.T. o vants. Es ligeramente más débil que el láser Prometheus con la …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "board-es.darkorbit.com",
+        "/threads/faqs-lf-5.149058/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/PrometheusMonitoring/comments/iy7ss9/what_are_your_best_practices_for_prometheus/",
+      "title": "What are your best practices for Prometheus monitoring? - Reddit",
+      "content": "23 Sept 2020 ... 1) Look for tools with access controls, so each person can access only to the data they need. 2) PromQL has a steep learning curve, so prepare an alternative ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/PrometheusMonitoring/comments/iy7ss9/what_are_your_best_practices_for_prometheus/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.filmweb.pl/film/Prometeusz-2012-523230/descs",
+      "title": "Prometeusz (2012) film opis - Filmweb",
+      "content": "Opisy filmu Prometeusz (2012) Prometheus - Grupa odkrywców organizuje wyprawę do odległych zakątków wszechświata. Wkrótce poszukiwania początków ludzkości zamienią się w...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.filmweb.pl",
+        "/film/Prometeusz-2012-523230/descs",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.sysdig.com/blog/prometheus-exporters-best-practices",
+      "title": "Five Prometheus exporters best practices to increase your productivity",
+      "content": "22 Sept 2020 ... 1. Find the right Prometheus exporter · 2. Understand your exporter metrics · 3. Set alerts that matter and are actionable · 4. Enable your team to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.sysdig.com",
+        "/blog/prometheus-exporters-best-practices",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/dictionary/english/centralized",
+      "title": "CENTRALIZED | English meaning - Cambridge Dictionary",
+      "content": "CENTRALIZED definition: controlled by one main system or authority: . Learn more.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dictionary.cambridge.org",
+        "/dictionary/english/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@maheshd7878/elk-for-centralise-logging-d72aeaf8480",
+      "title": "ELK for centralise Logging - Medium",
+      "content": "The ELK Stack is a collection of three open-source products — Elasticsearch, Logstash, and Kibana. They are all developed, managed ,and ...",
+      "publishedDate": "2020-05-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@maheshd7878/elk-for-centralise-logging-d72aeaf8480",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2020-05-15 00:00:00"
+    },
+    {
+      "url": "https://www.merriam-webster.com/dictionary/centralize",
+      "title": "CENTRALIZE Definition & Meaning - Merriam-Webster",
+      "content": "All shipping operations have been centralized at the Miami office. The controversial reforms could be used to further centralize power in the hands of one party.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.merriam-webster.com",
+        "/dictionary/centralize",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dev.to/caffinecoder54/setting-up-a-centralized-logging-server-with-elk-stack-30pj",
+      "title": "Setting Up a Centralized Logging Server with ELK Stack",
+      "content": "Managing logs across multiple servers and applications can quickly become unwieldy. Enter the ELK Stack—a powerful trio of open-source tools ...",
+      "publishedDate": "2025-05-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dev.to",
+        "/caffinecoder54/setting-up-a-centralized-logging-server-with-elk-stack-30pj",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-05-19 00:00:00"
+    },
+    {
+      "url": "https://www.dictionary.com/browse/centralized",
+      "title": "CENTRALIZED Definition & Meaning | Dictionary.com",
+      "content": "CENTRALIZED definition: controlled from one place. See examples of centralized used in a sentence.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.dictionary.com",
+        "/browse/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://oneuptime.com/blog/post/2026-01-25-centralized-logging-elk-stack/view",
+      "title": "How to Set Up Centralized Logging with ELK Stack - OneUptime",
+      "content": "Centralized logging transforms scattered application logs into a unified, searchable data store. The ELK Stack remains one of the most ...",
+      "publishedDate": "2026-01-25T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "oneuptime.com",
+        "/blog/post/2026-01-25-centralized-logging-elk-stack/view",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2026-01-25 00:00:00"
+    },
+    {
+      "url": "https://www.britannica.com/dictionary/centralize",
+      "title": "Centralize Definition & Meaning | Britannica Dictionary",
+      "content": "The city's hospitals hope to centralize [= consolidate] medical records in a single database. All shipping operations have been centralized at the Miami office.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.britannica.com",
+        "/dictionary/centralize",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://logz.io/learn/complete-guide-elk-stack/",
+      "title": "The Complete Guide to the ELK Stack | Logz.io",
+      "content": "This is where centralized log management and analytics solutions such as the ELK Stack come into the picture, allowing engineers, whether DevOps, IT Operations ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "logz.io",
+        "/learn/complete-guide-elk-stack/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.collinsdictionary.com/dictionary/english/centralize",
+      "title": "CENTRALIZE definition and meaning | Collins English Dictionary",
+      "content": "centralize in American English (ˈsɛntrəlˌaɪz ) verb transitive Word forms: centralized, centralizing",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.collinsdictionary.com",
+        "/dictionary/english/centralize",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://github.com/colinbut/centralized-logging-with-elastic-stack",
+      "title": "Centralized Logging with Elastic Stack - GitHub",
+      "content": "With Kibana you can use it as a centralized logging tool where you can see all your logs for all your applications in one place. You can also create various ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "github.com",
+        "/colinbut/centralized-logging-with-elastic-stack",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.thefreedictionary.com/centralized",
+      "title": "Centralized - definition of centralized by The Free Dictionary",
+      "content": "Define centralized. centralized synonyms, centralized pronunciation, centralized translation, English dictionary definition of centralized. v. cen·tral·ized , cen·tral·iz·ing , cen·tral·iz·es v. tr. 1. To draw into …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.thefreedictionary.com",
+        "/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.iodigital.com/en/history/foreach/centralized-logging-using-the-elk-stack",
+      "title": "Centralized Logging Using the ELK Stack - iodigital.com",
+      "content": "ELK is an acronym that stands for Elasticsearch, Logstash and Kibana. Elasticsearch is a distributed, RESTful, JSON-based search engine.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.iodigital.com",
+        "/en/history/foreach/centralized-logging-using-the-elk-stack",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://en.wiktionary.org/wiki/centralized",
+      "title": "centralized - Wiktionary, the free dictionary",
+      "content": "Jan 14, 2026 · Adjective centralized (comparative more centralized, superlative most centralized) Having things physically towards the center; consolidated or concentrated Having power concentrated in a …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wiktionary.org",
+        "/wiki/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.geeksforgeeks.org/advance-java/set-up-elk-stack-with-spring-boot-for-centralized-logging-purposes/",
+      "title": "How to Set Up ELK Stack with Spring Boot for Centralized Logging ...",
+      "content": "In this article, we'll explore the initial steps to set up the ELK stack with Spring Boot for centralized logging on a local system.",
+      "publishedDate": "2024-08-20T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.geeksforgeeks.org",
+        "/advance-java/set-up-elk-stack-with-spring-boot-for-centralized-logging-purposes/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-08-20 00:00:00"
+    },
+    {
+      "url": "https://www.definitions.net/definition/centralized",
+      "title": "What does centralized mean? - Definitions.net",
+      "content": "Centralized refers to the concentration of control or authority in a single central point or location, whether in a system, organization, network, or any other entity.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.definitions.net",
+        "/definition/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://dzone.com/articles/open-source-logging-with-elk-stack",
+      "title": "Building a Cost-Effective ELK Stack for Centralized Logging - DZone",
+      "content": "The ELK stack consists of various nodes, each serving a specific function to enhance scalability and failover: Master nodes – Manage cluster ...",
+      "publishedDate": "2025-04-04T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dzone.com",
+        "/articles/open-source-logging-with-elk-stack",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-04-04 00:00:00"
+    },
+    {
+      "url": "https://www.vocabulary.com/dictionary/centralized",
+      "title": "Centralized - Definition, Meaning & Synonyms | Vocabulary.com",
+      "content": "Anything that's centralized is under the control of one unified authority or located in a single place, like a centralized government. If a business is centralized, it operates from a central location, rather than …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.vocabulary.com",
+        "/dictionary/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@dineshmurali/centralized-logging-with-elastic-search-logstash-kibana-elk-stack-81e7ff2b0d34",
+      "title": "Centralized Logging with Elastic Search, Logstash & Kibana - Medium",
+      "content": "The ELK Stack, consisting of Elasticsearch, Logstash, and Kibana, is a powerful suite of tools for managing, analyzing, and visualizing log data.",
+      "publishedDate": "2025-01-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@dineshmurali/centralized-logging-with-elastic-search-logstash-kibana-elk-stack-81e7ff2b0d34",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-01-21 00:00:00"
+    },
+    {
+      "url": "https://dictionary.cambridge.org/vi/dictionary/english/centralized",
+      "title": "CENTRALIZED | Định nghĩa trong Từ điển tiếng Anh Cambridge",
+      "content": "Dec 1, 2018 · centralized power/government/state Republicans criticized the proposal, saying it would expand the power of a centralized government or raise costs imposed on business.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "dictionary.cambridge.org",
+        "/vi/dictionary/english/centralized",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.elastic.co/elastic-stack",
+      "title": "Elastic Stack: (ELK) Elasticsearch, Kibana & Logstash",
+      "content": "Built on an open source foundation, Elasticsearch and Kibana pave the way for diverse use cases that start with logging and span as far as your imagination ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.elastic.co",
+        "/elastic-stack",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azureinfrastructureblog/implementing-baseline-alerts-with-azure-monitor-for-mission-critical-application/4398382",
+      "title": "Implementing Baseline Alerts with Azure Monitor for Mission-Critical ...",
+      "content": "Apr 3, 2025 · Cloud-native architectures leveraging distributed Azure workloads such as Azure App Services, Azure SQL Database, and Azure Kubernetes Service (AKS) must ensure proactive …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/azureinfrastructureblog/implementing-baseline-alerts-with-azure-monitor-for-mission-critical-application/4398382",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://devopsgroup.eu/blog/effective-monitoring-and-alerting-strategies-in-devops/",
+      "title": "Effective monitoring and alerting strategies in DevOps",
+      "content": "A successful monitoring and alerting strategy combines appropriate tools, metrics, processes, and automation, aligning with the DevOps objective.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "devopsgroup.eu",
+        "/blog/effective-monitoring-and-alerting-strategies-in-devops/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/from-healthy-to-unhealthy-alerting-on-defender-for-cloud-recommendations-with-lo/4440520",
+      "title": "From Healthy to Unhealthy: Alerting on Defender for Cloud ...",
+      "content": "Aug 6, 2025 · This blog guides you through building an automated solution using Azure Logic Apps and KQL to monitor Microsoft Defender for Cloud recommendations. You'll learn how to detect when …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/coreinfrastructureandsecurityblog/from-healthy-to-unhealthy-alerting-on-defender-for-cloud-recommendations-with-lo/4440520",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://hyperping.com/blog/devops-alert-management",
+      "title": "Stop drowning in alerts: 12 DevOps alert management strategies ...",
+      "content": "Definition: DevOps alert management is the systematic approach to monitoring, organizing, prioritizing, and responding to system notifications ...",
+      "publishedDate": "2025-08-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "hyperping.com",
+        "/blog/devops-alert-management",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2025-08-26 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/advanced-alerting-strategies-for-azure-monitoring/4268698",
+      "title": "Microsoft Community Hub",
+      "content": "",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/startupsatmicrosoftblog/advanced-alerting-strategies-for-azure-monitoring/4268698",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.logicmonitor.com/blog/level-up-your-devops-strategy-with-intelligent-alerting",
+      "title": "Level Up Your DevOps Strategy with Intelligent Alerting - LogicMonitor",
+      "content": "Intelligent alerting is critical for enabling observability and continuous effective monitoring for DevOps. Learn how to step your alerting game ...",
+      "publishedDate": "2022-08-26T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.logicmonitor.com",
+        "/blog/level-up-your-devops-strategy-with-intelligent-alerting",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "pubdate": "2022-08-26 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/coreinfrastructureandsecurityblog/detecting-and-alerting-on-mde-sensor-health-transitions-using-kql-and-logic-apps/4459258",
+      "title": "Detecting and Alerting on MDE Sensor Health Transitions Using KQL …",
+      "content": "Maintaining the health of Microsoft Defender for Endpoint (MDE) sensors is essential to ensure continuous visibility across your virtual machines. When a sensor goes from Active to Inactive, it can …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/coreinfrastructureandsecurityblog/detecting-and-alerting-on-mde-sensor-health-transitions-using-kql-and-logic-apps/4459258",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.site24x7.com/blog/12-alert-management-best-practices-for-devops",
+      "title": "12 best practices for DevOps and IT teams to handle monitoring alerts",
+      "content": "Adopt a culture of continuous improvement and review your alert mechanisms, thresholds (including time-based profiles), and dependencies ...",
+      "publishedDate": "2024-03-27T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.site24x7.com",
+        "/blog/12-alert-management-best-practices-for-devops",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2024-03-27 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/the-importance-of-setting-up-service-and-resource-health-monitoring-in-azure/4372478",
+      "title": "The importance of setting up Service and Resource Health monitoring …",
+      "content": "Jan 30, 2025 · Reduce the risk of unexpected downtime by setting up robust alerting and logging mechanisms. Establish centralized dashboards to correlate insights across services. Enhance …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/startupsatmicrosoftblog/the-importance-of-setting-up-service-and-resource-health-monitoring-in-azure/4372478",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.ilert.com/blog/mastering-it-alerting-a-short-guide-for-devops-engineers",
+      "title": "Mastering IT Alerting: A Short Guide for DevOps Engineers - ilert",
+      "content": "In essence, IT alerting forms the backbone of any effective incident management strategy. An alert can be considered the first line of response ...",
+      "publishedDate": "2024-01-15T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.ilert.com",
+        "/blog/mastering-it-alerting-a-short-guide-for-devops-engineers",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2024-01-15 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/discussions/microsoftteams/how-do-i-add-events-to-a-team-calendar-without-notifying-or-alerting-team-member/2107550",
+      "title": "How do I add events to a team calendar without notifying or alerting ...",
+      "content": "Jan 28, 2021 · How do I add events to a team calendar without notifying or alerting team members? I recently added a calendar to a team and was loading dates of interest for the year, such as Black …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/discussions/microsoftteams/how-do-i-add-events-to-a-team-calendar-without-notifying-or-alerting-team-member/2107550",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.devopstraininginstitute.com/blog/10-monitoring-alerts-every-devops-should-configure",
+      "title": "10 Monitoring Alerts Every DevOps Should Configure",
+      "content": "The transition from a reactive monitoring strategy to a proactive one is the hallmark of a mature DevOps organization. Reactive monitoring only ...",
+      "publishedDate": "2025-12-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.devopstraininginstitute.com",
+        "/blog/10-monitoring-alerts-every-devops-should-configure",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-12-18 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azureobservabilityblog/public-preview-simple-log-alerts-in-azure-monitor/4411857",
+      "title": "Public Preview: Simple Log Alerts in Azure Monitor | Microsoft ...",
+      "content": "May 19, 2025 · This new feature is designed to provide a simplified and more intuitive experience for monitoring and alerting, enhancing your ability to detect and respond to issues in near real-time. …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/azureobservabilityblog/public-preview-simple-log-alerts-in-azure-monitor/4411857",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/azure/well-architected/reliability/monitoring-alerting-strategy",
+      "title": "Architecture strategies for designing a reliable monitoring and ...",
+      "content": "25 Sept 2025 ... Learn how to design a reliable monitoring and alerting strategy to ensure that your workload operates reliably and operations teams are ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "learn.microsoft.com",
+        "/en-us/azure/well-architected/reliability/monitoring-alerting-strategy",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/itopstalkblog/azure-backup-monitoring-and-alerting/3284049",
+      "title": "Azure Backup Monitoring and Alerting",
+      "content": "Apr 13, 2022 · Hello Folks, If you’ve had to manage the backup\\restore processes for your environment, you know how important keeping up with the status of said process. No one wants to end up having …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/itopstalkblog/azure-backup-monitoring-and-alerting/3284049",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@devopsdojoblog/incident-management-in-devops-setting-up-alerts-and-automated-responses-82a5be7f6c9a",
+      "title": "Incident Management in DevOps: Setting Up Alerts and Automated ...",
+      "content": "Prometheus + Alert manager — Custom metric-based alerting. · Datadog — Comprehensive monitoring and anomaly detection. · PagerDuty — Incident ...",
+      "publishedDate": "2025-02-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@devopsdojoblog/incident-management-in-devops-setting-up-alerts-and-automated-responses-82a5be7f6c9a",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2025-02-28 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/startupsatmicrosoftblog/azure-monitor-101-the-missing-guide-to-understanding-monitoring-on-azure/4462799",
+      "title": "Azure Monitor 101: The missing guide to understanding monitoring on ...",
+      "content": "Oct 20, 2025 · Service and Resource Health Monitoring in Azure Advanced Alerting Strategies for Azure Monitoring Azure Workbooks Advanced Customization Azure Monitor & MELT Together these form a …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/startupsatmicrosoftblog/azure-monitor-101-the-missing-guide-to-understanding-monitoring-on-azure/4462799",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://incident.io/blog/alert-fatigue-solutions-for-dev-ops-teams-in-2025",
+      "title": "Alert fatigue solutions for DevOps teams in 2025: What works | Blog",
+      "content": "Alert fatigue is a critical challenge for DevOps teams, with thousands of alerts received weekly, most being noise that slows responses and ...",
+      "publishedDate": "2025-10-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "incident.io",
+        "/blog/alert-fatigue-solutions-for-dev-ops-teams-in-2025",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-10-01 00:00:00"
+    },
+    {
+      "url": "https://techcommunity.microsoft.com/blog/azureobservabilityblog/azure-monitor-alert-alerts-log-search-alerts-with-dynamic-thresholds-private-pre/4216484",
+      "title": "Azure Monitor Alert Alerts: Log Search Alerts with Dynamic Thresholds ...",
+      "content": "Aug 12, 2024 · Azure Monitor introduces Dynamic Thresholds also for Log Search Rules, revolutionizing how you set up log and monitor search alerts. Say goodbye to manual...",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "techcommunity.microsoft.com",
+        "/blog/azureobservabilityblog/azure-monitor-alert-alerts-log-search-alerts-with-dynamic-thresholds-private-pre/4216484",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.reddit.com/r/devops/comments/1divjvh/monitoring_and_alerting/",
+      "title": "Monitoring and Alerting : r/devops - Reddit",
+      "content": "If an alert comes in, there's no instructions on what to do. Like who to notify or what to check. I believe we need to have a process in place ...",
+      "publishedDate": "2024-06-18T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.reddit.com",
+        "/r/devops/comments/1divjvh/monitoring_and_alerting/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "pubdate": "2024-06-18 00:00:00"
+    }
+  ],
+  "total_articles": 60,
+  "saved_at": "2026-03-18T21:37:43.751680"
+}

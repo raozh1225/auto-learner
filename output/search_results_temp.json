@@ -1,0 +1,26 @@
+{
+  "results": [],
+  "topic": {
+    "id": "req-analysis-03",
+    "name": "AI/LLM 产品需求分析",
+    "keywords": [
+      "AI product requirements",
+      "LLM application",
+      "prompt engineering",
+      "AI feature specification"
+    ],
+    "description": "AI/LLM 应用的需求分析方法",
+    "priority": "high",
+    "depth": "expert",
+    "target_skill": "requirements-designer",
+    "learned_count": 64,
+    "last_learned": "2026-03-19T08:14:29.727387",
+    "search_queries": [
+      "AI product requirements document",
+      "LLM application architecture design",
+      "generative AI feature specification"
+    ],
+    "quality_score": 0.5,
+    "avg_quality_score": 0.5
+  }
+}

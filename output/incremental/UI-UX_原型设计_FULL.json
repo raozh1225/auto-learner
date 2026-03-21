@@ -1,0 +1,1562 @@
+{
+  "topic": "UI/UX 原型设计",
+  "topic_id": "ui-design-01",
+  "is_full": true,
+  "articles": [
+    {
+      "url": "https://www.zhihu.com/question/21168599",
+      "title": "UI 设计是什么？ - 知乎",
+      "content": "谢邀！ 1.什么是UI设计？ 《百度百科》中对UI设计作了这样的定义：“UI即User Interface (用户界面)的简称，UI设计是指对软件的人机交互、操作逻辑、界面美观的整体设计。” 用户界面（User interface） …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/21168599",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@sophibrown/best-practices-for-wireframing-and-prototyping-in-ui-ux-design-projects-0aec14fef8be",
+      "title": "Best Practices for Wireframing and Prototyping in UI/UX Design ...",
+      "content": "Annotations are critical for clarifying the purpose of each element. They provide context for developers and stakeholders who may not be present ...",
+      "publishedDate": "2025-02-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@sophibrown/best-practices-for-wireframing-and-prototyping-in-ui-ux-design-projects-0aec14fef8be",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2025-02-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/65231806",
+      "title": "什么是UI设计？UI设计需要学习哪些软件？ - 知乎",
+      "content": "二、UI设计师的工作内容有哪些？ 说了这么多，你是不是想了解下UI设计师的真实工作内容？ 我们可以先来了解一下一款线上产品诞生需要经历的过程： 需求分析（产品经理） 交互原型设计（交互设计 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/65231806",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://sevencollab.com/6-best-practices-for-ui-ux-prototyping/",
+      "title": "6 Best Practices For UI/UX Prototyping - Blog - Seven",
+      "content": "6 Best Practices For UI/UX Prototyping · UX first, UI later · Simple interfaces win every time · Cover as many resolutions as you can · Know your ...",
+      "publishedDate": "2023-07-07T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "sevencollab.com",
+        "/6-best-practices-for-ui-ux-prototyping/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "pubdate": "2023-07-07 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/327327095",
+      "title": "通俗简单解释一下，UI设计到底是啥？ - 知乎",
+      "content": "3.用户及市场研究 好的UI设计师不能仅仅懂设计，而不懂用户和市场，现在互联网产品对UI设计师的要求也越来越高了，设计师需要了解用户需求和喜好，才能做出更加符合预期的产品界面。 4. 原型设计 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/327327095",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.uxdt.nic.in/guidelines/the-ux-design-process/prototyping-and-visual-design/",
+      "title": "Prototyping and Visual Design - UI/UX Guidelines - UxDT",
+      "content": "Best Practices for Prototyping and Visual Design · Start Simple: Begin with low-fidelity prototypes to focus on functionality before refining visuals. · Test with ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.uxdt.nic.in",
+        "/guidelines/the-ux-design-process/prototyping-and-visual-design/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/68753459",
+      "title": "什么是ui，你们对ui是怎么理解的？ - 知乎",
+      "content": "Nov 28, 2017 · UI设计按行业一般分为4种行业 分别是移动端UI设计，PC端UI设计，游戏端UI设计，以及其它端UI设计。 第一种：移动端UI设计 那么什么叫移动端UI设计呢，移动端UI设计就是手机平板上 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/68753459",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.mockplus.com/blog/post/guide-to-offline-prototyping",
+      "title": "The Complete Guide to Offline Prototyping: Steps, Best Practices ...",
+      "content": "Design Prototypes Offline with Mockplus 3 Offline Step By Step · Step 1.Create a new project and choose the right mode · Step 2.Add screens and ...",
+      "publishedDate": "2025-10-03T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.mockplus.com",
+        "/blog/post/guide-to-offline-prototyping",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-10-03 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/19567997",
+      "title": "UI 设计和 UX 设计的区别是什么？ - 知乎",
+      "content": "什么是UI？ 上面你看到的所有东西都是UI。 UI可以被轻松的分成多个部分。 下面是Icons8的UI，但是你可以把他们分成多个子部分，例如类别UI、图标集UI和搜索栏UI等。 那什么是UX呢？ “用户体验”包 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19567997",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://uxplanet.org/how-to-master-ui-prototyping-and-spend-less-time-working-84cceb6e5800",
+      "title": "How to master UI prototyping and spend less time working. - UX Planet",
+      "content": "Adding more fidelity to prototype should only be done if you've got the basic concept already covered by at least some kind of validation. After ...",
+      "publishedDate": "2017-11-24T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "uxplanet.org",
+        "/how-to-master-ui-prototyping-and-spend-less-time-working-84cceb6e5800",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "pubdate": "2017-11-24 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/29976417?sort=created",
+      "title": "一个规范的UI设计流程是怎样的？ - 知乎",
+      "content": "一个规范的 UI 设计流程，每一个环节都会有不同的产出物。所以，我们就可以从产出物的角度，来看 UI 设计都有哪些流程。 一共有 7 个产出物，对应着设计流程的 7 个环节，按照顺序，分别是： 用户故 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/29976417",
+        "",
+        "sort=created",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.avidclan.com/blog/the-ultimate-guide-to-ux-ui-design-best-tools-and-practices-for-building-wireframes-and-prototypes/",
+      "title": "The Ultimate Guide to UX/UI Design: Best Tools and Practices for ...",
+      "content": "Best Practices of UX/UI Wireframing and Prototyping ... Sketch out definite flows of users prior to the beginning of your wireframes so that the ...",
+      "publishedDate": "2025-07-01T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.avidclan.com",
+        "/blog/the-ultimate-guide-to-ux-ui-design-best-tools-and-practices-for-building-wireframes-and-prototypes/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-07-01 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/27928975",
+      "title": "UI、UE和UX三者之间的区别？ - 知乎",
+      "content": "UI：User Interface 用户界面 用户界面其实是一个比较广泛的概念，指人和机器互动过程中的界面，以车为例子，方向盘、仪表盘、换档器等都属于用户界面。 现在一般把屏幕上显示的图形用户界面（GUI …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/27928975",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://prakashinfotech.com/essential-ui-prototyping-strategies-for-mobile-app-development",
+      "title": "Essential UI Prototyping Strategies for Mobile App Development",
+      "content": "A good prototyping tool should be simple to use, have interactive controls, support templates, and a wealth of design capabilities. Additionally ...",
+      "publishedDate": "2025-01-06T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "prakashinfotech.com",
+        "/essential-ui-prototyping-strategies-for-mobile-app-development",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2025-01-06 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/tardis/bd/art/518114200",
+      "title": "UI、UE、UX、IXD、GUI、HCI、ID、Service Design超全概念区分，解 …",
+      "content": "从事设计行业十余年，设计教育行业近十年，先后从三家 互联网上市大厂 工作过，逐渐对这个行业有了比较深入的理解，今天写一篇汇总文章，把一些经常会遇到的互联网名词整理一下，分享给初入行的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/tardis/bd/art/518114200",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/best-practices/",
+      "title": "Figma Best Practices",
+      "content": "UI design · UX design · Wireframing · Diagramming · Prototyping · Brainstorming · Presentation Maker · Online whiteboard · Strategic planning · Mind mapping ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/best-practices/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/267693370",
+      "title": "什么是UI设计？UI设计包含哪些方面？ - 知乎",
+      "content": "UI的本意是用户界面，是英文User和 interface的缩写。从字面上看是用户与界面2个组成部分，但实际上还包括用户与界面之间的交互关系，所以这样可分为3个方向，他们分别是：用户研究、交互设计、 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/267693370",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://medium.com/@qamarjafari1717/prototyping-in-ux-ui-the-complete-2026-guide-deep-practical-real-world-211474a2fdf0",
+      "title": "Prototyping in UX/UI:- The Complete 2026 Guide (Deep, Practical ...",
+      "content": "Prototyping is the heartbeat of modern UX/UI design. It's where ideas turn into experiences, assumptions become clarity, and concepts become ...",
+      "publishedDate": "2025-12-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "medium.com",
+        "/@qamarjafari1717/prototyping-in-ux-ui-the-complete-2026-guide-deep-practical-real-world-211474a2fdf0",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2025-12-08 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/357738377",
+      "title": "交互设计师、UI设计师、UX设计师之间的关系和区别是什么？",
+      "content": "UI 是指图形用户界面设计，从广义上来讲产品的功能架构、页面布局、内容信息都属于 UI 的范畴，但是实际上前面那些工作都会去交给交互设计师来完成，自己主要负责视觉部分，包括：产品视觉风格的 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/357738377",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://fullclarity.co.uk/insights/prototyping-in-ux/",
+      "title": "Prototyping in ux: techniques for prototype design - Full Clarity",
+      "content": "It helps you see how people interact with the user interface and experience the flow of the product. This stage is crucial for experimentation—discovering what ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "fullclarity.co.uk",
+        "/insights/prototyping-in-ux/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.figma.com/",
+      "title": "Figma: The Collaborative Interface Design Tool",
+      "content": "Figma is the leading collaborative design platform for building meaningful products. Design, prototype, and build products faster—while gathering feedback all in one place.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/community/file/1267195373409722424/design-system",
+      "title": "Design System - Figma",
+      "content": "Welcome to a simple and versatile design system. With a focus on essential styles and components, this design system is a solid foundation for crafting ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1267195373409722424/design-system",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Figma",
+      "title": "Figma - Wikipedia",
+      "content": "After the Adobe acquisition of Figma at a $20 billion valuation fell through in December 2023, CB Insights noted that based on earning metrics, Figma would be worth between $8.3-9 billion.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "en.wikipedia.org",
+        "/wiki/Figma",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/resource-library/design-system-examples/",
+      "title": "12 Design System Examples - Figma",
+      "content": "It includes foundational elements like color palettes, typography styles, spacing guidelines, and a core set of UI components, often set up with Auto Layout and ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/resource-library/design-system-examples/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://figma.com.vn/",
+      "title": "Figma - Figma Việt Nam",
+      "content": "Gần như mọi thứ mà các nhà thiết kế và nhà phát triển cần đều có trong Figma. Diana Mounter Người đứng đầu thiết kế Thiết kế lại cách bạn thiết kế. Khám phá ý tưởng của bạn một cách tự do và lặp lại …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "figma.com.vn",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/community/file/1171644115304961408/design-system-ui-kit-6000-components",
+      "title": "Design System | UI kit | +6000 Components - Figma",
+      "content": "A small free design system for those companies that don't have the budget to pay an in-house designer.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1171644115304961408/design-system-ui-kit-6000-components",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.figma.com/login",
+      "title": "Login - Figma",
+      "content": "Sign in to Figma to access your design projects and collaborate with your team.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/login",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=L-tpK7Eeuow",
+      "title": "Design System & Figma Variable Set Up - Full Tutorial - YouTube",
+      "content": "What you'll learn: ➡️ How to structure color, type, spacing, and mapped tokens with Figma Variables ➡️ Mapping variables to components ...",
+      "publishedDate": "2025-07-28T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/watch",
+        "",
+        "v=L-tpK7Eeuow",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "pubdate": "2025-07-28 00:00:00"
+    },
+    {
+      "url": "https://www.youtube.com/playlist?list=PLBP6ugTnChZDXzYWUwu1lZSiYOU6oyQR3",
+      "title": "All Figma Tutorials - YouTube",
+      "content": "Every tutorial video from the official Figma YouTube Channel collected and curated in a single playlist. You only need these to get from beginner to power user.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.youtube.com",
+        "/playlist",
+        "",
+        "list=PLBP6ugTnChZDXzYWUwu1lZSiYOU6oyQR3",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figcomponents.com/",
+      "title": "Free Figma Component Library | Figcomponents",
+      "content": "We've curated the best Figma components in one place. Discover, copy and paste UI components in Figma with the most efficient way to build designs.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figcomponents.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://apps.apple.com/us/app/figma/id1152747299",
+      "title": "‎Figma App - App Store",
+      "content": "Download Figma by Figma Inc. on the App Store. See screenshots, ratings and reviews, user tips, and more apps like Figma.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "apps.apple.com",
+        "/us/app/figma/id1152747299",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/community/file/1302255479472879511/components",
+      "title": "Components - Figma",
+      "content": "Components are reusable, interactive, and customisable design elements or groups of elements that can be used multiple times within your Figma project.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1302255479472879511/components",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general"
+    },
+    {
+      "url": "https://www.guvi.in/blog/figma-make-tutorial-build-engaging-apps-with-ai/",
+      "title": "Figma Make Tutorial: Build Interactive Apps with AI in 2026",
+      "content": "13 hours ago · Figma Make simplifies the process of turning app concepts into interactive prototypes quickly using prompts and designs in Figma.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.guvi.in",
+        "/blog/figma-make-tutorial-build-engaging-apps-with-ai/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.builder.io/blog/understanding-figma-components",
+      "title": "Figma Components: Supercharge Your Design System - Builder.io",
+      "content": "Figma components can streamline your design process, maintain consistency, & save time. Learn tips for creating, organizing, ...",
+      "publishedDate": "2024-12-08T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.builder.io",
+        "/blog/understanding-figma-components",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2024-12-08 00:00:00"
+    },
+    {
+      "url": "https://www.figma.com/downloads/",
+      "title": "Figma Downloads | Web Design App for Desktops & Mobile",
+      "content": "Download the Figma web design app on desktop for macOS or Windows, plus the font installer and device preview apps.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/downloads/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/community/file/1380235722331273046/simple-design-system",
+      "title": "Simple Design System - Figma",
+      "content": "Introducing the Simple Design System: A UI kit built by Figma to help you get started faster using pre-built examples and components.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1380235722331273046/simple-design-system",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general"
+    },
+    {
+      "url": "https://www.figma.com/ui-design-tool/",
+      "title": "Free Online UI Design Tool & Software for Teams | Figma",
+      "content": "UI Design Tool The modern interface design tool Figma is a free, online UI tool to create, collaborate, prototype, and handoff.",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/ui-design-tool/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.antforfigma.com/",
+      "title": "Ant Design System for Figma - UI Kit",
+      "content": "Variables, Auto Layout, Variants, Component Properties · Convert your designs into React code with our AI Dev Figma plugin · Copy style settings from Figma to ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.antforfigma.com",
+        "/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general"
+    },
+    {
+      "url": "https://www.figma.com/community/file/1484124008652319636/component-structure-for-a-design-system",
+      "title": "Component Structure for a Design System - Figma",
+      "content": "This file provides a structured approach to organizing components in a design system. It includes best practices for naming conventions, structuring variants, ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/community/file/1484124008652319636/component-structure-for-a-design-system",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    },
+    {
+      "url": "https://www.nngroup.com/articles/which-ux-research-methods/",
+      "title": "When to Use Which User-Experience Research Methods - NN/G",
+      "content": "The field of user experience has a wide range of research methods available, ranging from tried-and-true methods such as lab-based usability ...",
+      "publishedDate": "2022-07-17T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nngroup.com",
+        "/articles/which-ux-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        1
+      ],
+      "score": 1.0,
+      "category": "general",
+      "pubdate": "2022-07-17 00:00:00"
+    },
+    {
+      "url": "https://maze.co/guides/ux-research/methods/",
+      "title": "11 UX Research Methods and When to Use Them - Maze",
+      "content": "11 Best UX research methods and when to use them · 1. User interviews · 2. Field studies · 3. Focus groups · 4. Diary studies · 5. Surveys · 6. Card sorting · 7 ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "maze.co",
+        "/guides/ux-research/methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        2
+      ],
+      "score": 0.5,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/47353588",
+      "title": "用户体验（UX）到底是做什么呢，薪资前景怎么样呢？ - 知乎",
+      "content": "UX设计师 的职位可谓是炙手可热。据观察，UX设计师 岗位的需求仍处于持续增长中，以至于UX设计现如今成为交互领域中最热门而且高薪的岗位。去年， UX设计师 的平均薪资水准首次超越程序员。为 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/47353588",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.userinterviews.com/ux-research-field-guide-module/user-research-methods",
+      "title": "UX Research Methodologies: The Complete Guide - User Interviews",
+      "content": "Explore the many types of user research methods available and learn how to choose a user research method for your study.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.userinterviews.com",
+        "/ux-research-field-guide-module/user-research-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        3
+      ],
+      "score": 0.3333333333333333,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/19557472",
+      "title": "好的人机交互设计 (UX) 有哪些主要评判标准？ - 知乎",
+      "content": "这篇回答的原文诞生于知乎刚刚上线不久，将近10年前的内容，即使今天读起来，仍然会有一些指导意义。 ——原文—— 这是一个巨大的问题，谢谢张亮同学邀请我回答，但是那个问题已经和这个重复， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/19557472",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.figma.com/resource-library/ux-design-research-methods/",
+      "title": "UX design research methods | Figma",
+      "content": "Figma's research and design templates help you conduct research with user interviews, user personas, card sorting, and Sprig study integration.",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.figma.com",
+        "/resource-library/ux-design-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        4
+      ],
+      "score": 0.25,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/660257816",
+      "title": "用户体验（UX）不是交互，更不是美工，那它到底是什么呢？",
+      "content": "UX设计师的工作职责包括但不限于:用户研究、用户调研、用户场景分析、交互设计、信息架构设计、界面设计、可用性测试、产品策略等。 体验设计师 (UX)是以交互设计的基本技能和工作内容为基础， …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/660257816",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.toptal.com/designers/ux-research/guide-to-ux-research-methods",
+      "title": "The Complete Guide to UX Research Methods | Toptal®",
+      "content": "UX research includes two main types: quantitative (statistical data) and qualitative (insights that can be observed but not computed), done through observation ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.toptal.com",
+        "/designers/ux-research/guide-to-ux-research-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        5
+      ],
+      "score": 0.2,
+      "category": "general"
+    },
+    {
+      "url": "https://www.zhihu.com/question/443297235",
+      "title": "当一名用户体验设计师（UX）是一种什么样的体验？ - 知乎",
+      "content": "当一名用户体验设计师（UX）是一种什么样的体验？ 目前知乎上看到的都是介绍UX的工作内容和如何成为UX，想知道在实际的国内职场中，当一名UX是什么样的体验，有什么优点和缺点 显示全部 关注 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/443297235",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://contentsquare.com/guides/ux-research/methods/",
+      "title": "13 UX research methods to better understand your users",
+      "content": "13 UX research methods for an up-close understanding of your users · 1. Focus groups · 2. User interviews · 3. Surveys and questionnaires · 4.",
+      "publishedDate": "2025-01-29T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "contentsquare.com",
+        "/guides/ux-research/methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        6
+      ],
+      "score": 0.16666666666666666,
+      "category": "general",
+      "pubdate": "2025-01-29 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/35968101",
+      "title": "怎样自学并且达到职业 UI/UX 设计师水平？ - 知乎",
+      "content": "1 了解UX，下定决心 学UX的小伙伴一般都是转行的，选择自己要从事的事业是一件大事，所以要格外谨慎。 所以第一步就是要了解这个行业，确定是否适合自己。 如果适合，则下定决心尽快行动；如果 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/35968101",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.nngroup.com/articles/guide-ux-research-methods/",
+      "title": "A Guide to Using User-Experience Research Methods - NN/G",
+      "content": "Summary: Modern day UX research methods answer a wide range of questions. To help you know when to use which user research method, each of ...",
+      "publishedDate": "2022-08-21T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.nngroup.com",
+        "/articles/guide-ux-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        7
+      ],
+      "score": 0.14285714285714285,
+      "category": "general",
+      "pubdate": "2022-08-21 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/pin/1998445435216480117",
+      "title": "小树闲聊室 的想法: 怎么在 TRAE 中安装 UI/UX Pro Max Skill | 为什么要 …",
+      "content": "怎么在 TRAE 中安装 UI/UX Pro Max Skill | 为什么要安装这个Skill 呢？安装后，TRAE 将获得以下设计智能：- 67 种 UI 风格 - Glassmorphism, Claymorphism, Minimalism, Brutalism, Neumorphism 等- 96 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/pin/1998445435216480117",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.konrad.com/research/ux-research-methods",
+      "title": "UX Research Methods and Techniques [2025 Guide] | Konrad®",
+      "content": "UX research methods are the family of experimental protocols design teams use to study users and test prototypes.",
+      "publishedDate": "2021-04-22T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.konrad.com",
+        "/research/ux-research-methods",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        8
+      ],
+      "score": 0.125,
+      "category": "general",
+      "pubdate": "2021-04-22 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/429601129",
+      "title": "交互设计和ux设计的区别是什么？ - 知乎",
+      "content": "现在越来越多的公司在提倡 UX 体验设计，那么到底什么是 UX 体验设计，和 UI 又有哪些区别呢？ 在讲述UI UX之间的区别是什么之前，我们先看下UI和UX的官方解释。 UI（User Interface） 翻译成中文 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/429601129",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.optimalworkshop.com/blog/ux-research-methods-for-each-product-phase",
+      "title": "Best UX Research Methods for Every Phase of Product Development",
+      "content": "A rundown of the key UX research methods - what they are, how they work and how to apply them when designing and developing products.",
+      "publishedDate": "2024-11-19T00:00:00",
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.optimalworkshop.com",
+        "/blog/ux-research-methods-for-each-product-phase",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        9
+      ],
+      "score": 0.1111111111111111,
+      "category": "general",
+      "pubdate": "2024-11-19 00:00:00"
+    },
+    {
+      "url": "https://www.zhihu.com/question/431975310",
+      "title": "UI设计和UX设计的区别是什么？前景如何？ - 知乎",
+      "content": "UI和UX两者的区别 1. UI 设计师 UI，指的是用户界面，也就是人与机器互动的界面。同时又有GUI和WUI之分，不过一般的话统称是UI设计师。 在PC端从事网页设计，我们称呼WUI设计师或者网页设 …",
+      "engine": "bing",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.zhihu.com",
+        "/question/431975310",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "bing"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general",
+      "publishedDate": null
+    },
+    {
+      "url": "https://www.lyssna.com/guides/ux-research/ux-research-methods/",
+      "title": "UX research methods | Lyssna",
+      "content": "We'll walk you through the most essential techniques – including user interviews, usability testing, A/B testing, surveys, card sorting, tree testing, diary ...",
+      "publishedDate": null,
+      "engine": "startpage",
+      "template": "default.html",
+      "parsed_url": [
+        "https",
+        "www.lyssna.com",
+        "/guides/ux-research/ux-research-methods/",
+        "",
+        "",
+        ""
+      ],
+      "img_src": "",
+      "thumbnail": "",
+      "priority": "",
+      "engines": [
+        "startpage"
+      ],
+      "positions": [
+        10
+      ],
+      "score": 0.1,
+      "category": "general"
+    }
+  ],
+  "total_articles": 57,
+  "saved_at": "2026-03-18T21:35:28.893254"
+}
