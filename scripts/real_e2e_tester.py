@@ -126,8 +126,32 @@ class RealArtifactGenerator:
         return content
     
     def _validate_content(self, content: str, content_type: str) -> bool:
-        """验证内容有效性"""
-        if not content or len(content) < 100:
+        """验证内容有效性（增强版）"""
+        if not content:
+            return False
+        
+        min_lengths = {
+            'md': 500,
+            'yaml': 300,
+            'sql': 200,
+            'py': 300,
+            'tsx': 300,
+        }
+        
+        ext = content_type.split('.')[-1] if '.' in content_type else content_type
+        min_length = min_lengths.get(ext, 200)
+        
+        if len(content) < min_length:
+            return False
+        
+        template_patterns = [
+            '产品需求文档 (PRD)',
+            '创建一个免费的影视网站，包含用户系统、影视管理、播放器、社交功能...',
+            '提供用户认证和基础功能服务',
+        ]
+        
+        template_match_count = sum(1 for p in template_patterns if p in content)
+        if template_match_count >= 2:
             return False
         
         import re
@@ -166,24 +190,35 @@ class RealArtifactGenerator:
             'md': lambda c: self._validate_markdown(c),
         }
         
-        ext = content_type.split('.')[-1] if '.' in content_type else content_type
-        validator = validators.get(ext, lambda c: len(c) > 100)
+        validator = validators.get(ext, lambda c: len(c) > min_length)
         
         return validator(content)
     
     def _validate_markdown(self, content: str) -> bool:
-        """验证Markdown内容有效性"""
+        """验证Markdown内容有效性（增强版）"""
         import re
         
-        if not content or len(content) < 100:
+        if not content or len(content) < 500:
             return False
         
-        md_indicators = ['产品', '需求', '用户', '功能', '背景', '目标', '市场', '竞品', '概述', '分析']
-        has_indicator = any(ind in content for ind in md_indicators)
+        template_indicators = [
+            '产品需求文档 (PRD)',
+            '创建一个免费的影视网站，包含用户系统、影视管理、播放器、社交功能...',
+            '提供用户认证和基础功能服务',
+        ]
         
-        has_structure = '#' in content and ('##' in content or '**' in content)
+        template_count = sum(1 for ind in template_indicators if ind in content)
+        if template_count >= 2:
+            return False
         
-        return has_indicator and has_structure
+        md_indicators = ['产品', '需求', '用户', '功能', '背景', '目标', '市场', '竞品', '概述', '分析', '建议', '结论']
+        indicator_count = sum(1 for ind in md_indicators if ind in content)
+        
+        has_structure = '#' in content and '##' in content
+        
+        has_tables = '|' in content and '-|-' in content
+        
+        return (indicator_count >= 3) and has_structure
     
     # ============== PRD 生成 ==============
     

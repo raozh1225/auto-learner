@@ -1,0 +1,76 @@
+openapi: 3.0.0
+info:
+  title: FreeStream Media Platform API
+  description: API specification for a free movie and TV streaming platform including user management, content delivery, and social features.
+  version: 1.0.0
+  contact:
+    name: API Support
+    email: support@freestream.example.com
+servers:
+  - url: https://api.freestream.example.com/v1
+    description: Production server
+  - url: https://staging-api.freestream.example.com/v1
+    description: Staging server
+
+tags:
+  - name: Authentication
+    description: Operations related to user authentication and authorization
+  - name: Movies
+    description: Operations related to movie and TV show management
+  - name: Player
+    description: Operations related to video playback and history
+  - name: Social
+    description: Operations related to user interactions and community features
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+  schemas:
+    User:
+      type: object
+      required:
+        - id
+        - username
+        - email
+        - avatar
+        - createdAt
+      properties:
+        id:
+          type: string
+          format: uuid
+          description: Unique user identifier
+        username:
+          type: string
+          minLength: 3
+          maxLength: 50
+          description: User display name
+        email:
+          type: string
+          format: email
+          description: User email address
+        avatar:
+          type: string
+          format: uri
+          description: URL to user avatar image
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+    Movie:
+      type: object
+      required:
+        - id
+        - title
+        - coverUrl
+        - description
+        - rating
+        - releaseYear
+        - genres
+      properties:
+        id:
+          type
