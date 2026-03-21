@@ -132,6 +132,28 @@ class RealArtifactGenerator:
         
         import re
         
+        reasoning_indicators = [
+            'User Persona',
+            'Competitor Analysis',
+            'Business Model Canvas',
+            'These are mentioned',
+            'not necessarily need to be',
+            'Best Practices:',
+            'implied)',
+            'Output: Must',
+            'Let me',
+            'I need to',
+            'Thinking Process',
+            '**Analyze',
+            '**Determine',
+            '**Draft Options',
+        ]
+        
+        content_start = content[:500]
+        for indicator in reasoning_indicators:
+            if indicator in content_start:
+                return False
+        
         code_blocks = re.findall(r'```[\w]*\n([\s\S]*?)```', content)
         if code_blocks:
             content = '\n'.join(code_blocks)
@@ -140,14 +162,28 @@ class RealArtifactGenerator:
             'yaml': lambda c: 'openapi:' in c.lower() or 'paths:' in c.lower() or 'info:' in c.lower() or 'version:' in c.lower(),
             'sql': lambda c: 'create table' in c.lower() or 'insert' in c.lower() or 'alter table' in c.lower() or 'serial' in c.lower(),
             'py': lambda c: 'def ' in c or 'class ' in c or 'import ' in c or 'from ' in c or '@app' in c or 'fastapi' in c.lower(),
-            'tsx': lambda c: 'export' in c or 'function' in c or 'const' in c or 'return' in c or 'react' in c.lower(),
-            'md': lambda c: '#' in c or '|' in c or '*' in c,
+            'tsx': lambda c: 'export' in c or 'function' in c or 'const ' in c or 'return' in c or 'react' in c.lower(),
+            'md': lambda c: self._validate_markdown(c),
         }
         
         ext = content_type.split('.')[-1] if '.' in content_type else content_type
         validator = validators.get(ext, lambda c: len(c) > 100)
         
         return validator(content)
+    
+    def _validate_markdown(self, content: str) -> bool:
+        """验证Markdown内容有效性"""
+        import re
+        
+        if not content or len(content) < 100:
+            return False
+        
+        md_indicators = ['产品', '需求', '用户', '功能', '背景', '目标', '市场', '竞品', '概述', '分析']
+        has_indicator = any(ind in content for ind in md_indicators)
+        
+        has_structure = '#' in content and ('##' in content or '**' in content)
+        
+        return has_indicator and has_structure
     
     # ============== PRD 生成 ==============
     
@@ -270,12 +306,12 @@ class RealArtifactGenerator:
         prompt = doc_prompts.get(doc_type, doc_prompts['prd'])
         
         max_tokens_by_type = {
-            'market_analysis': 2000,
-            'competitor_analysis': 2000,
-            'prd': 2500,
-            'user_stories': 1500,
+            'market_analysis': 4000,
+            'competitor_analysis': 4000,
+            'prd': 5000,
+            'user_stories': 3000,
         }
-        max_tokens = max_tokens_by_type.get(doc_type, 2000)
+        max_tokens = max_tokens_by_type.get(doc_type, 4000)
         
         content = self._call_llm(prompt, max_tokens=max_tokens)
         return content if content else self._mock_document(requirement, doc_type)
@@ -431,7 +467,7 @@ paths:
 请直接输出完整的 YAML 内容，包含所有 API 路径定义和数据模型。
 """
         
-        content = self._call_llm(prompt, max_tokens=2000)
+        content = self._call_llm(prompt, max_tokens=3000)
         return content if content else self._mock_api_spec(requirement)
     
     # ============== 数据库结构生成 ==============
@@ -470,7 +506,7 @@ CREATE TABLE IF NOT EXISTS users (
 请输出所有必要的表定义，包含主键、外键、索引。
 """
         
-        content = self._call_llm(prompt, max_tokens=2000)
+        content = self._call_llm(prompt, max_tokens=3000)
         return content if content else self._mock_db_schema(requirement)
     
     # ============== 后端代码生成 ==============
@@ -512,7 +548,7 @@ def root():
 请生成完整的后端代码，包含路由、模型、数据验证。
 """
         
-        content = self._call_llm(prompt, max_tokens=2500)
+        content = self._call_llm(prompt, max_tokens=4000)
         return content if content else self._mock_backend(requirement)
     
     # ============== 前端代码生成 ==============
@@ -556,7 +592,7 @@ export default App;
 请生成完整的前端组件代码。
 """
         
-        content = self._call_llm(prompt, max_tokens=2500)
+        content = self._call_llm(prompt, max_tokens=4000)
         return content if content else self._mock_frontend(requirement)
     
     # ============== 部署配置生成 ==============
@@ -596,7 +632,7 @@ services:
 请生成完整的 docker-compose.yaml 配置文件。
 """
         
-        content = self._call_llm(prompt, max_tokens=2500)
+        content = self._call_llm(prompt, max_tokens=3000)
         return content if content else self._mock_deployment(requirement)
     
     # ============== 模拟生成 ==============

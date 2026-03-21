@@ -521,6 +521,14 @@ class LLMClient:
             '(Self-Correction',
             '*Revised Plan',
             '*Final check',
+            'User Persona',
+            'Competitor Analysis',
+            'Business Model Canvas',
+            'These are mentioned',
+            'not necessarily need to be',
+            'Best Practices:',
+            'implied)',
+            'Output: Must',
         ]
         
         text_start = text[:500]
@@ -576,6 +584,9 @@ class LLMClient:
         if not reasoning or len(reasoning) < 50:
             return ""
         
+        if self._is_reasoning_content(reasoning):
+            return ""
+        
         code_blocks = re.findall(r'```[\w]*\n([\s\S]*?)```', reasoning)
         if code_blocks:
             for block in code_blocks:
@@ -589,6 +600,9 @@ class LLMClient:
             (r'^import\s+', 'py'),
             (r'^export\s+', 'js'),
             (r'version:', 'yaml'),
+            (r'^\|.*\|.*\|', 'table'),
+            (r'^-\s+\*\*', 'list'),
+            (r'^\d+\.\s+\*\*', 'numbered'),
         ]
         
         for indicator, content_type in content_indicators:
