@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auto-Learner 学习管理系统 - 管理面板登录">
+    <title>登录 - Auto-Learner</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .login-card {
+            background: #16213e;
+            border-radius: 16px;
+            padding: 40px;
+            width: 100%;
+            max-width: 400px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        .login-card h1 {
+            color: #667eea;
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 1.8em;
+        }
+        .login-card p {
+            color: #888;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            color: #aaa;
+            margin-bottom: 8px;
+            font-size: 0.9em;
+        }
+        .form-group input {
+            width: 100%;
+            padding: 12px 16px;
+            background: #0f3460;
+            border: 2px solid transparent;
+            border-radius: 8px;
+            color: #fff;
+            font-size: 1em;
+            transition: border-color 0.3s;
+        }
+        .form-group input:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+        .error {
+            background: rgba(231, 76, 60, 0.2);
+            border: 1px solid #e74c3c;
+            color: #e74c3c;
+            padding: 12px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .btn {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+        .btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+            font-size: 0.8em;
+        }
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            padding: 12px 20px;
+            background: #16213e;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            border-left: 4px solid #e74c3c;
+            color: #fff;
+            opacity: 0;
+            transform: translateX(100%);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    </style>
+</head>
+<body>
+    <div class="login-card">
+        <h1>Auto-Learner</h1>
+        <p>管理面板登录</p>
+        
+        {% if error %}
+        <div class="error" id="errorMessage">{{ error | e }}</div>
+        {% endif %}
+        
+        <form id="loginForm" novalidate>
+            <div class="form-group">
+                <label for="username">用户名</label>
+                <input type="text" id="username" name="username" required autocomplete="username">
+            </div>
+            <div class="form-group">
+                <label for="password">密码</label>
+                <input type="password" id="password" name="password" required autocomplete="current-password">
+            </div>
+            <button type="submit" class="btn" id="submitBtn">登录</button>
+        </form>
+        
+        <div class="footer">
+            Auto-Learner Dashboard v9.0
+        </div>
+    </div>
+    
+    <div class="toast" id="toast"></div>
+    
+    <script>
+(function() {
+    'use strict';
+    
+    console.log('Login page loaded');
+    
+    var form = document.getElementById('loginForm');
+    var submitBtn = document.getElementById('submitBtn');
+    var toast = document.getElementById('toast');
+    var usernameInput = document.getElementById('username');
+    var passwordInput = document.getElementById('password');
+    
+    function showToast(message, type) {
+        toast.textContent = message;
+        toast.style.borderLeftColor = type === 'error' ? '#e74c3c' : '#27ae60';
+        toast.classList.add('show');
+        setTimeout(function() { toast.classList.remove('show'); }, 3000);
+    }
+    
+    function getUrlParam(name) {
+        var params = new URLSearchParams(window.location.search);
+        return params.get(name);
+    }
+    
+    function doLogin(username, password) {
+        console.log('Attempting login with:', username);
+        submitBtn.disabled = true;
+        submitBtn.textContent = '登录中...';
+        
+        var xhr = new XMLHttpRequest();
+        xhr.open('POST', '/api/login', true);
+        xhr.setRequestHeader('Content-Type', 'application/json');
+        xhr.withCredentials = true;
+        
+        xhr.onreadystatechange = function() {
+            if (xhr.readyState === 4) {
+                console.log('Response status:', xhr.status);
+                if (xhr.status === 200) {
+                    var data = JSON.parse(xhr.responseText);
+                    console.log('Response data:', data);
+                    if (data.success) {
+                        console.log('Login successful, redirecting...');
+                        window.location.href = '/';
+                    } else {
+                        showToast(data.error || '登录失败', 'error');
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = '登录';
+                    }
+                } else {
+                    showToast('登录失败', 'error');
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = '登录';
+                }
+            }
+        };
+        
+        xhr.onerror = function() {
+            console.error('Network error');
+            showToast('网络错误', 'error');
+            submitBtn.disabled = false;
+            submitBtn.textContent = '登录';
+        };
+        
+        xhr.send(JSON.stringify({ username: username, password: password }));
+    }
+    
+    var urlUsername = getUrlParam('username');
+    var urlPassword = getUrlParam('password');
+    
+    console.log('URL params - username:', urlUsername ? 'present' : 'missing', 'password:', urlPassword ? 'present' : 'missing');
+    
+    if (urlUsername && urlPassword) {
+        usernameInput.value = urlUsername;
+        passwordInput.value = urlPassword;
+        setTimeout(function() { doLogin(urlUsername, urlPassword); }, 100);
+    }
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        var username = usernameInput.value.trim();
+        var password = passwordInput.value;
+        if (!username || !password) {
+            showToast('请输入用户名和密码', 'error');
+            return;
+        }
+        doLogin(username, password);
+    });
+    
+    window.onerror = function(msg, url, line, col, error) {
+        console.error('Page error:', msg);
+        return false;
+    };
+})();
+    </script>
+</body>
+</html>

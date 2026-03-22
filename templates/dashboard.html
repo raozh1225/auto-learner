@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Auto-Learner 学习管理系统 - 管理面板">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Auto-Learner">
+    <link rel="manifest" href="/static/manifest.json">
+    <link rel="icon" type="image/png" href="/static/icon-192.png">
+    <link rel="apple-touch-icon" href="/static/icon-192.png">
+    <title>Auto-Learner 管理面板 v9.0</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+    <div class="app">
+        <!-- 侧边栏 -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h1>Auto-Learner</h1>
+                <span class="version">v{{ version }}</span>
+            </div>
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-section="dashboard">
+                    <span class="icon">📊</span>
+                    <span>仪表盘</span>
+                </button>
+                <button class="nav-item" data-section="config">
+                    <span class="icon">⚙️</span>
+                    <span>配置信息</span>
+                </button>
+                <button class="nav-item" data-section="knowledge">
+                    <span class="icon">🧠</span>
+                    <span>知识图谱</span>
+                </button>
+                <button class="nav-item" data-section="topics">
+                    <span class="icon">📚</span>
+                    <span>学习主题</span>
+                </button>
+                <button class="nav-item" data-section="logs">
+                    <span class="icon">📝</span>
+                    <span>执行日志</span>
+                </button>
+                <button class="nav-item" data-section="skills">
+                    <span class="icon">🎯</span>
+                    <span>技能生成</span>
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <span class="user-icon">👤</span>
+                    <span>{{ user }}</span>
+                </div>
+                <button class="logout-btn" id="logoutBtn">退出</button>
+            </div>
+        </aside>
+        
+        <!-- 主内容区 -->
+        <main class="main-content">
+            <!-- 顶部栏 -->
+            <header class="topbar">
+                <div class="page-title" id="pageTitle">仪表盘</div>
+                <div class="topbar-actions">
+                    <span class="uptime" id="uptime">运行时间: -</span>
+                    <button class="refresh-btn" id="refreshBtn" title="刷新数据">⟳</button>
+                </div>
+            </header>
+            
+            <!-- 内容区域 -->
+            <div class="content">
+                <!-- 仪表盘 -->
+                <section id="dashboard" class="section active">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon">📚</div>
+                            <div class="stat-info">
+                                <div class="stat-value" id="stat-topics">-</div>
+                                <div class="stat-label">已学习主题</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">💡</div>
+                            <div class="stat-info">
+                                <div class="stat-value" id="stat-concepts">-</div>
+                                <div class="stat-label">知识概念</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-info">
+                                <div class="stat-value" id="stat-practices">-</div>
+                                <div class="stat-label">最佳实践</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">🎯</div>
+                            <div class="stat-info">
+                                <div class="stat-value" id="stat-skills">-</div>
+                                <div class="stat-label">已生成技能</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card progress-card">
+                        <h2>学习进度</h2>
+                        <div class="progress-container">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="progressFill"></div>
+                            </div>
+                            <div class="progress-text" id="progressText">- / - 主题</div>
+                        </div>
+                    </div>
+                    
+                    <div class="card">
+                        <h2>最近活动</h2>
+                        <div class="activity-list" id="activityList">
+                            <div class="loading">加载中...</div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 配置信息 -->
+                <section id="config" class="section">
+                    <div class="card">
+                        <h2>LLM 配置 <span class="badge badge-success">运行中</span></h2>
+                        <div class="config-grid" id="llmConfig"></div>
+                    </div>
+                    <div class="card">
+                        <h2>搜索配置 <span class="badge badge-success">运行中</span></h2>
+                        <div class="config-grid" id="searchConfig"></div>
+                    </div>
+                    <div class="card">
+                        <h2>学习配置</h2>
+                        <div class="config-grid" id="learningConfig"></div>
+                    </div>
+                    <div class="card">
+                        <h2>质量阈值</h2>
+                        <div class="config-grid" id="qualityConfig"></div>
+                    </div>
+                </section>
+                
+                <!-- 知识图谱 -->
+                <section id="knowledge" class="section">
+                    <div class="card">
+                        <h2>知识图谱概览</h2>
+                        <div class="stats-grid stats-grid-4" id="knowledgeStats"></div>
+                    </div>
+                    <div class="card">
+                        <h2>图谱可视化</h2>
+                        <div class="graph-container" id="graphContainer">
+                            <div class="graph-placeholder">点击分类查看详情</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h2>分类统计</h2>
+                        <table class="data-table" id="categoryTable">
+                            <thead>
+                                <tr>
+                                    <th>分类</th>
+                                    <th>主题</th>
+                                    <th>概念</th>
+                                    <th>实践</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </section>
+                
+                <!-- 学习主题 -->
+                <section id="topics" class="section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>主题列表</h2>
+                            <div class="search-box">
+                                <input type="text" id="topicSearch" placeholder="搜索主题...">
+                                <button class="btn-small" id="topicSearchBtn">搜索</button>
+                            </div>
+                        </div>
+                        <table class="data-table" id="topicsTable">
+                            <thead>
+                                <tr>
+                                    <th>主题名称</th>
+                                    <th>学习次数</th>
+                                    <th>质量分数</th>
+                                    <th>最后学习</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                        <div class="pagination" id="topicsPagination"></div>
+                    </div>
+                </section>
+                
+                <!-- 执行日志 -->
+                <section id="logs" class="section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>执行日志</h2>
+                            <div class="log-filters">
+                                <select id="logLevel">
+                                    <option value="all">全部级别</option>
+                                    <option value="DEBUG">DEBUG</option>
+                                    <option value="INFO">INFO</option>
+                                    <option value="WARNING">WARNING</option>
+                                    <option value="ERROR">ERROR</option>
+                                </select>
+                                <input type="text" id="logSearch" placeholder="搜索日志...">
+                                <button class="btn-small" id="logSearchBtn">搜索</button>
+                            </div>
+                        </div>
+                        <div class="log-list" id="logList"></div>
+                        <div class="pagination" id="logsPagination"></div>
+                    </div>
+                </section>
+                
+                <!-- 技能生成 -->
+                <section id="skills" class="section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2>已生成技能</h2>
+                        </div>
+                        <table class="data-table" id="skillsTable">
+                            <thead>
+                                <tr>
+                                    <th>技能名称</th>
+                                    <th>类型</th>
+                                    <th>创建时间</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                        <div class="pagination" id="skillsPagination"></div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Toast 通知 -->
+    <div class="toast-container" id="toastContainer"></div>
+    
+    <!-- 加载遮罩 -->
+    <div class="loading-overlay" id="loadingOverlay">
+        <div class="spinner"></div>
+    </div>
+    
+    <!-- 主题详情弹窗 -->
+    <div class="modal" id="topicModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">主题详情</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <div class="topic-meta">
+                    <span class="meta-item"><strong>分类:</strong> <span id="modalCategory">-</span></span>
+                    <span class="meta-item"><strong>学习次数:</strong> <span id="modalLearnedCount">-</span></span>
+                    <span class="meta-item"><strong>质量分数:</strong> <span id="modalQualityScore">-</span></span>
+                    <span class="meta-item"><strong>最后学习:</strong> <span id="modalLastLearned">-</span></span>
+                </div>
+                <div class="topic-section">
+                    <h4>知识概念</h4>
+                    <div class="concept-list" id="modalConcepts"></div>
+                </div>
+                <div class="topic-section">
+                    <h4>最佳实践</h4>
+                    <div class="practice-list" id="modalPractices"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Service Worker 注册 -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/static/js/sw.js')
+                    .then(function(registration) {
+                        console.log('SW registered:', registration.scope);
+                    })
+                    .catch(function(error) {
+                        console.log('SW registration failed:', error);
+                    });
+            });
+        }
+    </script>
+    
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>
